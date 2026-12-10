@@ -18,7 +18,7 @@ Work between parties who bring different contexts goes through common ground: a 
 
 **Work between parties has three parts: the contexts they bring, an artifact both can read, and a ceremony that moves it between them.**
 
-A *context* is what a party brings: intent, experience, a way of computing on the problem. An *artifact* is something more than one context can read. A *ceremony* is how the artifact moves between them. The product-owner and engineer relationship is one instance: the participants in a ceremony stand for context spaces, and the ceremony exists to move information between them through an artifact.
+A *context* is what a party brings: intent, experience, a way of computing on the problem. An *artifact* is something more than one context can read: each context projects what it means onto the same thing, and the thing stays coherent for all of them. A *ceremony* is how the artifact moves between them. The product-owner and engineer relationship is one instance: the participants in a ceremony stand for context spaces, and the ceremony exists to move information between them through an artifact. A user story is an example of such an artifact. The product owner speaks in it in terms of human intent, the engineer reads it for an implementation, and one text holds both.
 
 That this describes both sprint planning and prompting an agent is the reason to think it is structural.
 
@@ -26,7 +26,7 @@ That this describes both sprint planning and prompting an agent is the reason to
 
 **The space between the parties where they can meet meaningfully is the *common ground*.**
 
-Each side puts its context into a form the other can read, and something is lost on the way. Meeting meaningfully means making the right trade-offs: what is lost, and what it costs each side to write and to read. One user story for it, seen through the artifact: to be able to speak in terms of human intent and to read in terms of implementation, with both remaining coherent. It is an example, not the definition.
+Meeting meaningfully means making the right trade-offs: what each projection loses, and what it costs each side to write and to read.
 
 ### a-sign-not-the-thing
 
