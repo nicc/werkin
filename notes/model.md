@@ -26,7 +26,7 @@ That this describes both sprint planning and prompting an agent is the reason to
 
 **The space between the parties where they can meet meaningfully is the *common ground*.**
 
-Each side puts its context into a form the other can read, and something is lost on the way. Meeting meaningfully means making the right trade-offs: what is lost, and what it costs each side to write and to read. Nic's user story for it: to be able to speak in terms of human intent and to read in terms of implementation, with both remaining coherent.
+Each side puts its context into a form the other can read, and something is lost on the way. Meeting meaningfully means making the right trade-offs: what is lost, and what it costs each side to write and to read. One user story for it, seen through the artifact: to be able to speak in terms of human intent and to read in terms of implementation, with both remaining coherent. It is an example, not the definition.
 
 ### a-sign-not-the-thing
 
