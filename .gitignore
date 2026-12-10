@@ -5,3 +5,9 @@
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+
+# Harness state (sessions, backups, plugin store)
+.claude-100/
+
+# OS / editor
+.DS_Store

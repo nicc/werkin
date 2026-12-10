@@ -1,6 +1,36 @@
-# Project Instructions for AI Agents
+# werkin
 
-This file provides instructions and context for AI coding agents working on this project.
+A knowledge base of Nic's ideas about agentic engineering and engineering practice in general. Nic talks through ideas from several angles; Claude synthesises them into one coherent model and maintains the notes. There is no code.
+
+It has two intended outputs, both derived from the knowledge held here and neither built yet ([notes/outputs.md](notes/outputs.md)). The knowledge is the source; the notes are its current implementation.
+
+1. **Starting a new project.** A discussion in which an agent draws practices from here as they are needed. Not a generator, a menu or a questionnaire.
+2. **Exploring the topic space.** Mainly in dialogue with Claude; possibly later as something visual.
+
+## Where things are
+
+| For | Read |
+|---|---|
+| The model so far, each claim marked agreed, proposed or open | [notes/model.md](notes/model.md) |
+| Practices from Nic's other projects, each a rule or a candidate, with sources | [notes/practices.md](notes/practices.md) |
+| A contained discussion that is not settled yet | [rfcs/](rfcs/README.md) |
+| What the two outputs are meant to be like, and what follows | [notes/outputs.md](notes/outputs.md) |
+| Terms, with which are settled | [GLOSSARY.md](GLOSSARY.md) |
+| Unedited source material | [sources/](sources/) |
+| Open threads and what is next | `bd ready` |
+
+## Ground rules
+
+- **The notes are a synthesis, not a log.** When the conversation changes something, rewrite the affected text in place so each note reads as one current statement. Git keeps the history. Don't append dated entries.
+- **Mark who said it.** A claim is *agreed* only when Nic has said or confirmed it. Anything Claude inferred is *proposed* until he reacts to it specifically. Agreement with a summary is not agreement with every word in it.
+- **Use the glossary.** Propose a term before relying on it, and mark it *(proposed)*. The adopted words are *common ground* (the space), *meaning* (the central model stated in it) and *reading* (anything derived from the meaning). "Jig" is narrow: the reading Nic plays with in a browser to dial in defaults, distributions and ranges. Don't use it for readings in general.
+- **Sources are not edited.** `sources/` holds transcripts and other starting material as received. Nic's own prose anywhere is left alone unless he asks for a change.
+- **Sibling projects are read-only.** The practices come from `../generative-morphology`, `../synesthetica`, `../mcnoose-dot-com` and `../mpc-stumbler`. Read them; change nothing there.
+- **No structure ahead of content.** Plain Markdown with slug headings and links. No schema, graph or tooling until a shape repeats and a use asks for it.
+- **Open questions go in bd**, not in TODO lists or a questions file. Notes cite the issue id.
+- **A discussion that needs its own scope gets an RFC.** It stays in `rfcs/` until Nic accepts it, and only then changes the notes. Don't spread an unsettled discussion across the other files.
+- **Plain register.** No hype. Say what a thing is.
+- **Commit only when asked.** The repo is local, with no remote yet.
 
 <!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:1105d646 -->
 ## Beads Issue Tracker
@@ -56,22 +86,3 @@ This protocol applies when ending a Beads implementation workflow. It is subordi
 - Do not commit or push without clear authority from the active profile or the current user request.
 - If a required sync or push is blocked, stop and report the exact command and error.
 <!-- END BEADS INTEGRATION -->
-
-
-## Build & Test
-
-_Add your build and test commands here_
-
-```bash
-# Example:
-# npm install
-# npm test
-```
-
-## Architecture Overview
-
-_Add a brief overview of your project architecture_
-
-## Conventions & Patterns
-
-_Add your project-specific conventions here_
