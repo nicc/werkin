@@ -5,7 +5,7 @@ Date: 2026-12-10
 
 ### Related
 
-- [model.md](../notes/model.md): jig-is-narrow, one-meaning-several-readings, the-checking-strategy-comes-first
+- [model.md](../notes/model.md): jig-is-narrow, checkability-belongs-to-the-pair, the-checking-strategy-comes-first
 - [practices.md](../notes/practices.md): form-affecting-values-live-in-the-jig, settled-controls-leave-the-jig, replay-beside-the-jig, determinism-by-seed
 - bd: werkin-afw
 
@@ -26,12 +26,13 @@ This is what would move into [practices.md](../notes/practices.md), as one group
 > **When to raise one.** He describes a feel. The output is perceptual. Or you are about to choose a value you have no way to judge.
 >
 > 1. **Don't guess a value you can't judge.** If you cannot say why one value is better than another, that is the sign of a lever. Propose it as one. He chooses most levers; either of you can suggest one.
-> 2. **Every tunable value is a named constant**, with its unit in the name or a comment, never an inline literal. The jig shows a chosen subset of those constants. A constant can be raised into the jig, and a settled lever can be put back out of sight, without losing its value either way.
-> 3. **A lever is a quantity of the thing being made, in that thing's units** (light in kelvin, a width in centimetres, an amount of decay). It changes the model, and every part of the output follows. Never a lever on one piece of the drawing.
-> 4. **What the jig drives has to be worth playing with.** The same settings give the same result. A control changes only what it governs. A small move gives a small change. The result comes back fast enough to stay in the loop.
-> 5. **A lever's value can be fixed, a curve over time, or a range with a distribution that is sampled.** For a continuous range he sets the bounds, the step and the shape of the curve. For a set of named values he sets the weights.
-> 6. **If the work responds to live input, add a way to replay input.** He cannot play and turn the controls at once.
-> 7. **If he cannot reach the feeling with the levers there are, the answer is a new lever**, not more tuning. Say so. It means the model is missing something.
+> 2. **Every tunable value is a named constant**, with its unit in the name or a comment, never an inline literal. That makes it cheap to raise one into the jig as a lever, which either of you can ask for.
+> 3. **The jig has a hidden set.** He shows and hides levers himself with a toggle in the panel, as often as he likes: to put one aside, to bring it back, or to clear away everything but what he is working on. A hidden lever keeps its value and still applies.
+> 4. **A lever is a quantity of the thing being made, in that thing's units** (light in kelvin, a width in centimetres, an amount of decay). It changes the model, and every part of the output follows. Never a lever on one piece of the drawing.
+> 5. **What the jig drives has to be worth playing with.** The same settings give the same result. A control changes only what it governs. A small move gives a small change. The result comes back fast enough to stay in the loop.
+> 6. **A lever's value can be fixed, a curve over time, or a range with a distribution that is sampled.** For a continuous range he sets the bounds, the step and the shape of the curve. For a set of named values he sets the weights.
+> 7. **If the work responds to live input, add a way to replay input.** He cannot play and turn the controls at once.
+> 8. **If he cannot reach the feeling with the levers there are, the answer is a new lever**, not more tuning. Say so. It means the model is missing something.
 
 ## Settled before this RFC
 
@@ -74,6 +75,16 @@ Paraphrased closely; his words where quoted. All 2026-12-10.
 **Distributions (proposal 4).** Not a third use. A specialism of dialling in. A value can be static, or change over time along a curve, or be a range with a distribution that is sampled, where he controls the sampling. He wants to shape the distribution in the jig: for a continuous range (0 to 1, 0 to 127) its bounds, the curve over it and its fidelity (one decimal place, whole numbers); for a set of nominal values, a curve over them, which when they are unordered is a set of weightings and is easier to see drawn as a curve. There are interface mechanics he will bring to this.
 
 **Who chooses the levers.** He would choose most of them, and the agent can propose them. An agent finding that it cannot choose a value can read that as a sign it has no insight into the thing, and propose a control instead of guessing. "Not knowing how to choose a value is probably a good indicator that there is a lever." A rule that serves this: any constant is always a named constant, so it is easy to raise into the jig. He does not think this needs deciding or codifying in much detail; it is fuzzy and that feels right.
+
+### Third round, on hiding
+
+**A hidden lever is not the same as a constant outside the jig.** He wants a layer between the two: a hidden panel inside the jig, with a toggle on each lever. Three reasons.
+
+- He can pull a lever back out of the retired pile in the interface if he changes his mind.
+- Hiding is then "not such a commitment".
+- He can hide everything except what he is working on, when he is working on one aspect of a design.
+
+He describes it as not a large thing, and one that makes a difference to quality of life.
 
 ## Proposals
 
@@ -133,20 +144,28 @@ So choosing a jig as part of the checking strategy is an architectural commitmen
 ### 7. Controls end differently depending on the use
 
 - When calibrating, a control settles on its own, and can then leave the panel.
-- When sculpting, controls settle as a set, because they interact. Hiding one while its neighbours still move can be a false settlement. What needs keeping is the whole configuration, named.
+- When sculpting, controls settle as a set, because they interact. What needs keeping is the whole configuration, named. An earlier version warned that hiding one control while its neighbours still move is a false settlement. With hiding as a cheap toggle (proposal 8) it claims nothing about being settled, so the warning is dropped.
 - At 200 controls the working level has to rise. generative-morphology's principle 5 already has the device: a macro that drives several parameters along independent curves and stays inspectable. "Decay in general" is a macro over grime, stains and tears.
 
-### 8. Raising a constant and hiding a lever are one mechanism
+### 8. A value is in one of three places
 
-*New, from Nic's answer on who chooses the levers.*
+*Rewritten to Nic's answer. The earlier version said raising a constant and hiding a lever were one move in two directions, with the constants file as the archive. He wants a layer between.*
 
-He wants every constant named so that it can be raised into the jig. He also wants a settled control hidden, kept, and restorable. These are the same move in two directions. Every tunable value is a named constant, and the jig shows a chosen subset of them. Raising puts a constant in the subset; hiding takes it out. The constants file is the archive, so nothing separate has to store hidden values.
+| Where | Who moves it | How |
+|---|---|---|
+| In the code only, as a named constant | Either can ask | A code change raises it into the jig |
+| In the jig, shown | Nic | A toggle in the panel |
+| In the jig, hidden | Nic | The same toggle |
 
-This also supplies the word he was looking for in place of "deprecate": a lever is *raised* and *lowered*, or shown and hidden. It replaces two existing practice entries with one.
+The two boundaries cost different amounts and that is the point. Raising is a change to the code and happens occasionally. Showing and hiding is his, immediate, and carries no commitment, so it serves two purposes: putting a settled lever aside, and clearing the panel down to the part of the design being worked on.
+
+What is kept from the earlier version: every tunable value is a named constant, so raising one is cheap.
+
+Not decided: where the shown and hidden state is kept so that it survives a reload, and whether a set of shown levers can be saved and named (a view for "the lighting", a view for "the decay").
 
 ### Words used here
 
-*Lever* for a jig control (Nic's word). *Calibrating* and *sculpting* for the two uses. *Raise* and *lower* for moving a value into and out of the jig. None is in the glossary.
+*Lever* for a jig control (Nic's word). *Calibrating* and *sculpting* for the two uses. *Raise* for moving a constant from the code into the jig; *show* and *hide* for the toggle inside it. None is in the glossary.
 
 ## What acceptance would change
 
@@ -158,6 +177,6 @@ This also supplies the word he was looking for in place of "deprecate": a lever 
 ## Open questions
 
 1. Is the brief the right amount? It leaves out proposals 1 and 2 entirely and reduces 7 to nothing.
-2. Is a hidden lever the same thing as a constant that is not in the jig (proposal 8)?
+2. Should a set of shown levers be saveable as a named view (proposal 8)?
 3. Does a jig that shapes a distribution need to show several samples at once?
 4. Can an agent make any use of a jig, or is it only for the person?

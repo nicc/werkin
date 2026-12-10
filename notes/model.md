@@ -1,138 +1,162 @@
-# The model so far
+# The model
 
-One coherent statement of the ideas, rewritten as the conversation moves. It is a synthesis, not a log: when something changes, the text changes in place and git keeps the history. The unedited starting point is [sources/2026-12-10-harnessing-transcript.md](../sources/2026-12-10-harnessing-transcript.md).
+A model of how parties who think differently, people or agents, work on the same thing. It is one current statement, rewritten in place when the thinking changes; git keeps the history.
 
-Each claim is marked:
+Claims are agreed by Nic unless marked **proposed** or **open**. An open claim cites the bd issue that tracks it. Each claim has a slug heading, which is how the other notes link to it. Terms are in [GLOSSARY.md](../GLOSSARY.md). The starting material is [sources/2026-12-10-harnessing-transcript.md](../sources/2026-12-10-harnessing-transcript.md).
 
-- **agreed**: Nic has said it or confirmed it.
-- **proposed**: Claude has said it and Nic has not reacted to it specifically.
-- **open**: undecided, with the bd issue that tracks it.
+## The idea
 
-Terms are in [GLOSSARY.md](../GLOSSARY.md). Last revised 2026-12-10.
+Two parties who think differently cannot hand each other what is in their heads. They work through something both can read. That thing is never the thing it stands for, so it goes out of date, and most of the practical work is deciding how that will be noticed.
 
 ## In one paragraph
 
-Work between parties who bring different contexts goes through common ground: a space where they can meet meaningfully. In it they choose a meaning, a central model that is distinct from anything built from it, and everything else is a reading of that meaning: a diagram, a spec, a test, a jig, the code. Nothing symbolic holds the lived thing, so the meaning and its readings drift from what they stand for and from each other. The practical work is choosing, early, how that drift will be checked, because the choice shapes what gets built and in what order. With an agent the structure is the same as it was between people and the ceremony is different: cheaper, continuous, less linear, and without the consensus that used to come with it.
+Work between parties who bring different contexts goes through common ground: a space where they can meet meaningfully. In it they choose a meaning, a central model that is distinct from anything built from it, and everything else is a reading of that meaning: a diagram, a spec, a test, a jig, the code. Nothing symbolic holds the lived thing, so the meaning and its readings drift from what they stand for and from each other. The practical work is choosing, early, how that drift will be checked, because the choice shapes what gets built and in what order. With an agent the structure is the same as it was between people but the ceremony is different: cheaper, continuous, less linear, and without the consensus that used to come with it.
 
-## Claims
+## The setting
 
 ### contexts-artifact-ceremony
 
-**agreed.** Three parts. A *context* is what a party brings: intent, experience, a way of computing on the problem. An *artifact* is something more than one context can read. A *ceremony* is how the artifact moves between them. The product-owner and engineer relationship is one instance and is too narrow a picture: each "pig" in a ceremony stands for a context space, and the ceremony exists to move information between them, usually through an artifact.
+**Work between parties has three parts: the contexts they bring, an artifact both can read, and a ceremony that moves it between them.**
+
+A *context* is what a party brings: intent, experience, a way of computing on the problem. An *artifact* is something more than one context can read. A *ceremony* is how the artifact moves between them. The product-owner and engineer relationship is one instance: the participants in a ceremony stand for context spaces, and the ceremony exists to move information between them through an artifact.
 
 That this describes both sprint planning and prompting an agent is the reason to think it is structural.
 
+### common-ground
+
+**The space between the parties where they can meet meaningfully is the *common ground*.**
+
+Each side puts its context into a form the other can read, and something is lost on the way. Meeting meaningfully means making the right trade-offs: what is lost, and what it costs each side to write and to read. Nic's user story for it: to be able to speak in terms of human intent and to read in terms of implementation, with both remaining coherent.
+
 ### a-sign-not-the-thing
 
-**agreed.** The artifact is a sign for something that has to hold meaning in each context separately. It is not the thing and will not become it. Nic's reference is Bergson: the lived thing is an infinity, and a symbolic representation is an asymptotic approximation to it. Making the artifact complete is not the aim.
+**An artifact is a sign for the thing. It is not the thing and will not become it.**
+
+It has to hold meaning in each context separately. Nic's reference is Bergson: the lived thing is an infinity, and a symbolic representation is an asymptotic approximation to it. Making the artifact complete is not the aim.
 
 What the artifact is for: moving the problem into a different context space, which means a different computation on it and a different mentality about how to approach it.
 
-No representation is fully objective. Each is chosen for how close it comes. Mathematics comes very close; the incidental language used to describe, say, an accounting application may be an ill-considered form of the same thing (Nic, 2026-12-10).
-
-### common-ground
-
-**agreed.** The space between the parties where they can meet meaningfully is the *common ground* (adopted 2026-12-10; this is what was first called the midpoint, which was never geometric). Meeting meaningfully means making the right trade-offs: what each projection loses, and what it costs each side to write and to read. Nic's user story for it: to be able to speak in terms of human intent and to read in terms of implementation, with both remaining coherent.
+## The meaning and its readings
 
 ### one-meaning-several-readings
 
-**agreed** (accepted 2026-12-10). In the common ground there is a stated *meaning*, and everything else is a *reading* of it. The source is Conal Elliott's denotational design as used in generative-morphology (RFC 001, principle 7): a meaning is an object simpler than the code that makes no reference to an implementation, and draw, schedule, inspect, count and the jig are each a reading. Labelled diagrams and a plain-words account of the laws are readings for the person.
+**In the common ground the parties state one *meaning*. Everything else is a *reading* of it.**
 
-"Reading" is the adopted word for the class that was earlier over-called "jigs". A jig is the reading a person plays with.
+The meaning is the central model of the project: the simplest statement of what the thing is, with no reference to how it is built. A reading is anything derived from the meaning that a party can read and point at: a labelled diagram, a spec, a lint rule, a test, the code. When two readings disagree, the meaning settles which is wrong.
 
-Two consequences.
+The idea is Conal Elliott's denotational design, as used in generative-morphology (its RFC 001 and principle 7). There the meaning is a mathematical object simpler than the code, and drawing, scheduling, inspecting and counting are each a reading of it. Labelled diagrams and a plain-words account of the laws are readings made for the person.
 
-**A drift test.** RFC 001: "an observation that can tell apart two values with the same meaning is a bug in the abstraction." For this model: a reading that shows a difference the meaning does not contain has drifted. Nic notes that this is a matter of equality comparisons across readings. Not unpacked yet (werkin-a1n).
-
-**Checkability belongs to the pair, not to the meaning alone.** Nic's correction to an earlier version of this claim, which put checkability in the meaning only: a reading is also chosen for its checkability, because whether it applies the meaning correctly has to be checkable too. A JavaScript jig with JavaScript unit tests is the crude case.
-
-**agreed** (2026-12-10), in answer to that:
-
-- The meaning says *what there is to check*: what counts as equal, which laws hold. The form of a reading sets *what the check costs*. Both are chosen.
-- generative-morphology already chose a reading's form on these grounds. Its structures are plain data, not functions, because data "can be compared, generated by fast-check, and shown in an inspector", and its representation keeps the shape of the meaning so that "structural equality is semantic equality". The alternative closer to Elliott's own style was rejected for being harder to check.
-- It is recursive, since the check on a reading is itself a reading that could be wrong. The regress stops in one of three places: at a reference reading shaped so closely like the meaning that checking it is trivial; at agreement between two independent readings (generative-morphology's plan to keep a plain version as the reference for any fast one); or at a person looking.
-- This is why a jig has to be a faithful reading. If the jig can show something the meaning does not determine, what the person feels in it tells them nothing about the meaning.
+Readings differ in who they are for. Some are for a machine to run and some are for a person to look at. A *jig* is the reading a person plays with ([jig-is-narrow](#jig-is-narrow)).
 
 ### every-project-chooses-a-meaning
 
-**agreed** (2026-12-10). To agree on a central model and derive from it is not inherently algebraic. Every project should choose a model that plays the central role, distinct from every reading. An algebra makes it more checkable and is not required. Two qualifications come with that, and the reasoning is kept here because it is part of the claim.
+**Every project should choose a model to play that central role, whether or not its domain has an algebra.**
 
-What holds without an algebra. A stated meaning gives three things that do not depend on laws: a definition of when two things are the same, a place to settle which of two disagreeing readings is wrong, and the drift test. mpc-stumbler shows the weaker form working: "Stumble at 0 plays exactly the unstumbled groove" and "the output does not depend on block size" are equations about behaviour with tests beside them. Its scaffold dropped the meaning-and-laws section, but it did not drop the idea. It would be easy to conclude from that scaffold that the method holds only where the domain has an algebra. It does not.
+The idea comes from mathematics, so it could be taken to apply only where the domain can be stated as an algebra with laws. It applies more widely. An algebra makes the meaning more checkable and is not required.
 
-Qualification one: "distinct from every reading" is a role, not a substance. In mathematics the meaning is distinct because it is stated in something that is not an implementation. An accounting model is stated in words and diagrams, and those are symbolic too. What makes a statement the meaning is that it is the simplest one, refers to no implementation, and wins when readings disagree. Nic's projects already do this in words: "specs are canonical", and a reading aid that says "where the two disagree, the RFC is right and this file is stale". So the media form a gradient of checkability and not two kinds: mathematics with laws, then invariants with tests, then worked examples, then definitions in prose. BDD tried to make the last executable and failed at the cost of the human-side check.
+**What a stated meaning gives without laws.** Three things: a definition of when two things are the same, a place to settle which of two disagreeing readings is wrong, and a test for drift ([drift-is-the-game](#drift-is-the-game)). mpc-stumbler shows this weaker form working. It was set up from generative-morphology's documents and has no algebra. The section on meaning and laws was dropped and the idea was kept as invariants, each with a test beside it: "Stumble at 0 plays exactly the unstumbled groove"; "the output does not depend on block size".
 
-Qualification two: the meaning is often not available first. generative-morphology started without its algebra and got it on a second pass through the same design. synesthetica found its visual language by climbing from Unicode to SVG to Canvas to WebGL. "Meaning before representation" is a rule for once there is a meaning. Before that, cheap low-fidelity readings are how it is found (see the next claim).
+**Being the meaning is a role, not a substance.** In mathematics the meaning is distinct from every reading because it is stated in something that is not an implementation. An e-commerce model is stated in words and diagrams, and those are symbolic too. What makes a statement the meaning is that it is the simplest one, refers to no implementation, and wins when readings disagree. Nic's projects already do this in words: "specs are canonical", and a reading aid that says "where the two disagree, the RFC is right and this file is stale". So the media form a gradient of checkability and not two kinds: mathematics with laws, then invariants with tests, then worked examples, then definitions in prose. Behaviour-driven development tried to make the last of these executable; why that failed is under [drift-is-the-game](#drift-is-the-game).
 
-One reason the answer is yes more strongly now than before agents: Naur's objection is that the theory of a program lives in heads and no artifact captures it. A team can lean on that. An agent has no head that persists between sessions, so whatever part of the theory is not stated is rebuilt, differently, each time. This is where the human/agent asymmetry (werkin-gus) bears on the model.
+**The meaning is often not available first.** generative-morphology started without its algebra and got it on a second pass through the same design. synesthetica found its visual language by climbing from Unicode to SVG to Canvas to WebGL. generative-morphology's principle "Meaning before representation" is a rule for once there is a meaning. Before that, cheap low-fidelity readings are how it is found ([the-checking-strategy-comes-first](#the-checking-strategy-comes-first)).
+
+**Agents make it more necessary.** Naur's objection to relying on any stated model is that the theory of a program lives in the heads of the people who built it, and no artifact captures it. A team can lean on that. An agent has no head that persists between sessions, so whatever part of the theory is not stated is rebuilt, differently, each time ([agents-change-the-ceremony](#agents-change-the-ceremony)).
+
+## Drift and checking
 
 ### drift-is-the-game
 
-**agreed.** Drift between a representation and what it stands for is the heart of the problem, and handling it is the puzzle, not something that needs a final answer. Two things are done about it: enforce the representation structurally with tools, and design the model so that it lends itself to verification.
+**The meaning and its readings move apart from what they stand for. Handling that is the work, not a problem waiting for a final answer.**
 
-- Drift is the default state. The question is how cheaply each side can notice and repair it, not how to prevent it.
-- It has two directions and each needs its own checker. Against the implementation, machines check: types, static analysis, fitness functions, property tests. Against the intent, only the person can check, and a jig is how that check is made cheap.
-- BDD failed on the second check. Its human-side check was reading prose specifications, which is expensive and dull, so people stopped.
-- So representations are chosen for checkability, not only for expressiveness.
-- Drift is also a signal. Sometimes the implementation is right and the representation is stale. A good loop lets either side win.
+Drift is the default state: the lived thing keeps moving and the symbols stay still. The question is how cheaply each side can notice and repair it, not how to prevent it. Two things are done about it: enforce the readings structurally with tools, and design the model so that it lends itself to verification.
 
-**agreed** restatement in the adopted words (2026-12-10): the two directions are intent against meaning (does the meaning still say what I want; checked by a person, through readings made for perception) and meaning against readings (is each reading faithful; checked by machines where the form of the reading allows).
+Drift has two directions, and each needs its own checker.
+
+- **Intent against meaning.** Does the meaning still say what I want? Only a person can check this, through readings made for perception. A jig is how that check is made cheap.
+- **Meaning against readings.** Is each reading faithful? Machines check this where the form of the reading allows: types, static analysis, fitness functions, property tests.
+
+What follows:
+
+- **A test for drift.** A reading that shows a difference the meaning does not contain has drifted. This is generative-morphology's rule applied here: "an observation that can tell apart two values with the same meaning is a bug in the abstraction." Nic notes that it comes down to equality comparisons across readings, which has not been worked out (**open**, werkin-a1n).
+- **Readings are chosen for how cheaply they can be checked, not only for what they can express.** Behaviour-driven development is the cautionary case. Its check on the person's side was reading prose specifications, which is expensive and dull, so people stopped.
+- **Drift is also a signal.** Sometimes the implementation is right and the meaning is stale. A good loop lets either side win.
+
+**proposed.** That last point does not contradict the meaning winning when readings disagree. A disagreement can show that the meaning was wrong. The meaning is then changed on purpose, and the readings follow it again. A reading never overrules it silently.
+
+### checkability-belongs-to-the-pair
+
+**How checkable a project is depends on the meaning and a reading together, not on the meaning alone.**
+
+Whether a reading applies the meaning correctly has to be checkable too, so a reading is also chosen for its checkability. A JavaScript jig with JavaScript unit tests is the crude case.
+
+- The meaning says *what there is to check*: what counts as equal, which laws hold. The form of a reading sets *what the check costs*. Both are chosen.
+- generative-morphology chose a reading's form on these grounds. Its structures are plain data, not functions, because data "can be compared, generated by fast-check, and shown in an inspector", and its representation keeps the shape of the meaning so that "structural equality is semantic equality". The alternative closer to Elliott's own style was rejected for being harder to check.
+- It is recursive, since the check on a reading is itself a reading that could be wrong. The regress stops in one of three places: at a reference reading shaped so closely like the meaning that checking it is trivial; at agreement between two independent readings (generative-morphology plans to keep a plain version as the reference for any fast one); or at a person looking.
+- This is why a jig has to be a faithful reading. If a jig can show something the meaning does not determine, what the person feels in it tells them nothing about the meaning.
 
 ### the-checking-strategy-comes-first
 
-**agreed** (Nic, 2026-12-10). The specific strategies used to check drift are a top-level decision, and they carry their consequences early in a project. He named three.
+**How drift will be checked is decided at the start of a project, because the decision shapes what is built.**
 
-- **A jig, where the check is aesthetic and made by a person.** A jig works statically. For anything real-time it is hard to operate the jig and produce input at once, so the jig has to be paired with a way to replay input.
-- **Developing the language.** When the work is design-led, the meaning in the common ground is being developed, and that process warrants its own approach. In synesthetica he went from Unicode to SVG to HTML Canvas to WebGL. The reason was not to keep implementations cheap and iterate. It was to develop a language, and the low fidelity of each representation was important and helpful.
-- **Structural verifiability.** Can the problem be expressed in a structure that is easy to verify? Can it be an algebra? Can the meaning be stated mathematically? Are there laws, are they verifiable, will they be property-tested?
+A *checking strategy* is a project's answers to three questions. They are not alternatives; a project needs an answer to each. The answers below are the ones Nic's projects have used. Whether the list is complete, and what decides each answer, is **open** (werkin-sh2).
 
-**agreed** framing (2026-12-10; what remains is in werkin-sh2):
+1. **How is the meaning found?** By developing a language through low-fidelity readings. When the work is design-led the meaning is still being developed, and that warrants its own approach. In synesthetica Nic went from Unicode to SVG to HTML Canvas to WebGL. The reason was not to keep implementations cheap and iterate. It was to develop a language, and the low fidelity helped: a rough reading cannot be judged on its surface, so attention stays on what it says.
+2. **How are readings checked against the meaning by machine?** By structure. Can the problem be expressed in a structure that is easy to verify? Can it be an algebra? Can the meaning be stated mathematically? Are there laws, and will they be property-tested?
+3. **How is the meaning checked against intent by a person?** With a jig, where the check is aesthetic. A jig works statically. For anything real-time it is hard to operate the jig and produce input at once, so the jig is paired with a way to replay input.
 
-- The three are not alternatives. They answer three different questions: how the meaning is *found* (low-fidelity readings), how readings are checked against it by *machine* (structure and laws), and how it is checked against intent by a *person* (a jig). A project needs an answer to each.
-- Low fidelity helps in finding the meaning because a rough reading cannot be judged on its surface, so attention stays on what it says.
-- Several practices that are costly to add later are preconditions of a strategy and not independent choices. A jig with replay needs determinism. Laws need a stated meaning. Pointing at a structure needs stable ids. So the first conversation in a new project is this decision, and the early practices follow from it.
-
-### agents-change-the-ceremony
-
-**agreed** in outline. With people, the different mindsets a problem needs (design, review, specialist views) are split across heads, so the work is sequenced and the sequence is orchestrated. An agent can hold more of those at once, so less of the linear process is needed. Reviews and specialist passes still happen; from the person's side they are internalised by the agent.
-
-**agreed** refinement (2026-12-10): what changed is the cost of ceremony, now close to zero and continuous. The structure did not change.
-
-**Consensus is a casualty, and that cuts both ways** (Nic, 2026-12-10; **open**, werkin-ynj). Consensus can be ineffective and time-consuming, so losing the need for it is partly a gain. But shared intent, and a check that intent is still shared, is important, and ceremonies between people supplied it. What does that now, and what benefits and dangers the new arrangement introduces, is to be unpacked.
-
-**The two readers are not alike** (**open**, werkin-gus; unparked by Nic 2026-12-10). For a person the artifact supplements their context. For an agent it more or less is the context, rebuilt each time.
+Several practices that are costly to add later are preconditions of an answer and not independent choices. A jig with replay needs determinism. Laws need a stated meaning. Pointing at a structure needs stable ids. So *the first conversation in a new project is this decision*, and the early practices follow from it.
 
 ### jig-is-narrow
 
-**agreed** (Nic, 2026-12-10). A jig is the thing he plays with in a browser to dial in the experience: defaults, distributions, ranges. It is one kind of reading, not a name for readings in general.
+**A jig is the thing Nic plays with in a browser to dial in the experience: defaults, distributions, ranges.**
+
+It is one kind of reading, not a name for readings in general.
 
 What makes a good jig is under discussion in its own document, [RFC 001](../rfcs/rfc_001_what_makes_a_good_jig.md) (werkin-afw). Nothing from it is settled here until it is accepted there.
 
+## With an agent
+
+### agents-change-the-ceremony
+
+**With an agent the structure is the same as it was between people. The ceremony is different.**
+
+Between people, the different mindsets a problem needs (design, review, specialist views) are split across heads, so the work is sequenced and the sequence is orchestrated. An agent can hold more of those at once, so less of the linear process is needed. Reviews and specialist passes still happen; from the person's side they are internalised by the agent.
+
+What changed is the cost of ceremony, which is now close to zero and continuous. The structure did not change.
+
+Two parts of this are not worked out.
+
+- **Consensus is a casualty, and that cuts both ways** (**open**, werkin-ynj). Consensus can be ineffective and time-consuming, so losing the need for it is partly a gain. But shared intent, and a check that intent is still shared, is important, and ceremonies between people supplied it. What does that now, and what benefits and dangers the new arrangement introduces, is to be unpacked.
+- **The two readers are not alike** (**open**, werkin-gus). For a person the artifact supplements their context. For an agent it more or less is the context, rebuilt each time.
+
+## Applied to this knowledge base
+
 ### the-knowledge-is-the-source
 
-**agreed.** What a new project receives is derived from this knowledge base, not kept as a separate set of templates beside it, so there is one thing to drift and not two.
+**The knowledge is the source. These notes are an implementation of it.**
 
-**agreed** (Nic's correction, 2026-12-10): the knowledge is the source. The notes are an implementation of it: one reading, in the model's own terms, which a graph or something visual could sit beside or replace. Detail in [outputs.md](outputs.md).
+In the model's own terms the notes are one reading, which a graph or something visual could sit beside or replace. What a new project receives is derived from the knowledge and not kept as a separate set of templates beside it, so there is one thing to drift and not two. Detail in [outputs.md](outputs.md).
 
 ## Prior art
 
-Raised in the transcript; none read closely yet in this project.
+References the model draws on or resembles. None has been read closely for this project yet.
 
 | Reference | Bears on |
 |---|---|
 | Star and Griesemer, boundary objects (1989) | [contexts-artifact-ceremony](#contexts-artifact-ceremony): artifacts flexible enough for each community, robust enough to keep one identity. Closest match. |
 | Galison, trading zones | The pidgin that forms between contexts. |
 | Clark, common ground | [common-ground](#common-ground): the source of the name. |
-| Evans, domain-driven design | [every-project-chooses-a-meaning](#every-project-chooses-a-meaning): the domain model as the non-algebraic case. Ubiquitous language, bounded contexts. |
-| Specification by Example, BDD | [drift-is-the-game](#drift-is-the-game): the cautionary case. |
-| Naur, "Programming as Theory Building" | [every-project-chooses-a-meaning](#every-project-chooses-a-meaning): the theory lives in heads. |
 | Bergson, lived versus symbolic | [a-sign-not-the-thing](#a-sign-not-the-thing). Nic's reference. |
 | Peirce, the sign triad; Korzybski, map and territory | One sign, two interpretants. |
+| Elliott, denotational design | [one-meaning-several-readings](#one-meaning-several-readings). In use in generative-morphology. |
+| Evans, domain-driven design | [every-project-chooses-a-meaning](#every-project-chooses-a-meaning): the domain model as the non-algebraic case. Ubiquitous language, bounded contexts. |
+| Naur, "Programming as Theory Building" | [every-project-chooses-a-meaning](#every-project-chooses-a-meaning): the theory lives in heads. |
+| Alloy, TLA+ | Lightweight formal models as meanings. |
+| Specification by Example, BDD | [drift-is-the-game](#drift-is-the-game): the cautionary case. |
 | Lenses (bidirectional transformations), compiler IRs | Formal versions of two views kept consistent. |
 | Ford, Parsons, Kua, fitness functions | Architecture as executable checks. |
 | Victor, explorable explanations, "Up and Down the Ladder of Abstraction" | Jigs; and the fidelity ladder in [the-checking-strategy-comes-first](#the-checking-strategy-comes-first). |
 | Schön, *The Reflective Practitioner* | "Conversation with the materials". |
-| Alloy, TLA+ | Lightweight formal models as meanings. |
-| Elliott, denotational design | [one-meaning-several-readings](#one-meaning-several-readings). In use in generative-morphology. |
 
 ## Open threads
 

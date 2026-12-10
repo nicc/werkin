@@ -11,7 +11,7 @@ It has two intended outputs, both derived from the knowledge held here and neith
 
 | For | Read |
 |---|---|
-| The model so far, each claim marked agreed, proposed or open | [notes/model.md](notes/model.md) |
+| The model so far; claims are agreed unless marked proposed or open | [notes/model.md](notes/model.md) |
 | Practices from Nic's other projects, each a rule or a candidate, with sources | [notes/practices.md](notes/practices.md) |
 | A contained discussion that is not settled yet | [rfcs/](rfcs/README.md) |
 | What the two outputs are meant to be like, and what follows | [notes/outputs.md](notes/outputs.md) |
@@ -22,6 +22,7 @@ It has two intended outputs, both derived from the knowledge held here and neith
 ## Ground rules
 
 - **The notes are a synthesis, not a log.** When the conversation changes something, rewrite the affected text in place so each note reads as one current statement. Git keeps the history. Don't append dated entries.
+- **A note reads standalone.** Write for a person who was not in the conversation. State the claim; don't answer an earlier version of it, and don't say what a word used to be or who corrected what. The model in particular opens with a small idea and unpacks in order, each claim leading with one plain sentence.
 - **Mark who said it.** A claim is *agreed* only when Nic has said or confirmed it. Anything Claude inferred is *proposed* until he reacts to it specifically. Agreement with a summary is not agreement with every word in it.
 - **Use the glossary.** Propose a term before relying on it, and mark it *(proposed)*. The adopted words are *common ground* (the space), *meaning* (the central model stated in it) and *reading* (anything derived from the meaning). "Jig" is narrow: the reading Nic plays with in a browser to dial in defaults, distributions and ranges. Don't use it for readings in general.
 - **Sources are not edited.** `sources/` holds transcripts and other starting material as received. Nic's own prose anywhere is left alone unless he asks for a change.
@@ -30,7 +31,7 @@ It has two intended outputs, both derived from the knowledge held here and neith
 - **Open questions go in bd**, not in TODO lists or a questions file. Notes cite the issue id.
 - **A discussion that needs its own scope gets an RFC.** It stays in `rfcs/` until Nic accepts it, and only then changes the notes. Don't spread an unsettled discussion across the other files.
 - **Plain register.** No hype. Say what a thing is.
-- **Commit only when asked.** The repo is local, with no remote yet.
+- **Commit after each round of Nic's feedback has been applied.** The notes are rewritten in place, so this is the only history. The repo is local, with no remote yet; don't push.
 
 <!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:1105d646 -->
 ## Beads Issue Tracker
