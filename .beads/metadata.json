@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "werkin",
+  "project_id": "922b27e5-002f-4909-ae37-2183ef369608"
+}
