@@ -15,6 +15,24 @@ A jig is the thing Nic plays with in a browser to dial in an experience. This RF
 
 The position so far, in two sentences. A jig serves a creative act, not an approval step: it is how the part of intent that will never go into words gets into the work. Most of what makes a jig good is a property of what it is attached to, not of the panel.
 
+What is being decided now is how much of this an agent in a future project needs. The proposed answer is the [brief](#the-brief-for-an-agent-proposed-text) below: one screen. The rest of this document is the reasoning behind it and stays here.
+
+## The brief for an agent (proposed text)
+
+This is what would move into [practices.md](../notes/practices.md), as one group. Everything else in the RFC is background that an agent does not need in order to act.
+
+> **A jig** is a panel in the browser where Nic sets the values that decide how the work looks, sounds or feels. It is where he creates, not where he approves. Some of what he wants will never be put into words, and the jig is how it gets into the work.
+>
+> **When to raise one.** He describes a feel. The output is perceptual. Or you are about to choose a value you have no way to judge.
+>
+> 1. **Don't guess a value you can't judge.** If you cannot say why one value is better than another, that is the sign of a lever. Propose it as one. He chooses most levers; either of you can suggest one.
+> 2. **Every tunable value is a named constant**, with its unit in the name or a comment, never an inline literal. The jig shows a chosen subset of those constants. A constant can be raised into the jig, and a settled lever can be put back out of sight, without losing its value either way.
+> 3. **A lever is a quantity of the thing being made, in that thing's units** (light in kelvin, a width in centimetres, an amount of decay). It changes the model, and every part of the output follows. Never a lever on one piece of the drawing.
+> 4. **What the jig drives has to be worth playing with.** The same settings give the same result. A control changes only what it governs. A small move gives a small change. The result comes back fast enough to stay in the loop.
+> 5. **A lever's value can be fixed, a curve over time, or a range with a distribution that is sampled.** For a continuous range he sets the bounds, the step and the shape of the curve. For a set of named values he sets the weights.
+> 6. **If the work responds to live input, add a way to replay input.** He cannot play and turn the controls at once.
+> 7. **If he cannot reach the feeling with the levers there are, the answer is a new lever**, not more tuning. Say so. It means the model is missing something.
+
 ## Settled before this RFC
 
 Agreed by Nic on 2026-12-10 and already in the notes.
@@ -24,9 +42,11 @@ Agreed by Nic on 2026-12-10 and already in the notes.
 3. It works statically. Real-time work needs input replay beside it.
 4. Settled controls leave the panel and can be brought back.
 
-## What Nic said (2026-12-10)
+## What Nic said
 
-Paraphrased closely; his words where quoted.
+Paraphrased closely; his words where quoted. All 2026-12-10.
+
+### First round
 
 **It is a creative act, not a check.** Calling the jig an "aesthetic check by a person" is too reductive. It is "very much a creative and design act". A feedback loop and the ability to check are entailed, but what is happening is crafting.
 
@@ -39,51 +59,63 @@ Paraphrased closely; his words where quoted.
 
 **Making a jig is a statement about consensus.** It says: here are things we will never agree on by building meaning in the common ground through language, so build a structure that lets me find, explore and dial them in. The choice of that structure is "a kind of meta-design on meaning itself".
 
-**A caution he attached to that.** This may be a different sense of "meaning": human experience, not the meaning as a representative model. On the surface the meaning looks like the control set, the constants and how they are manipulated; but when the jig is out, "we're nowhere near the meaning we actually intend". The jig serves co-creatively alongside the definition of meaning. He does not want the definition of meaning in the common ground complicated by it, and would accept a lossier model over a comprehensive one. This is not a push to make the jig definable within the model.
+**A caution he attached to that.** This may be a different sense of "meaning": human experience, not the meaning as a representative model. On the surface the meaning looks like the control set, the constants and how they are manipulated; but when the jig is out, "we're nowhere near the meaning we actually intend". The jig serves co-creatively alongside the definition of meaning. He does not want the definition of meaning in the common ground complicated by it, and would accept a lossier model over a comprehensive one.
 
 **Laws in the meaning serve the jig.** In generative-morphology, sampling the same time renders the same image, so he can scrub; changing one control leaves everything else intact. These are good architecture for robustness and are also "entwined with the jig as a kind of mode of operation towards meaning".
 
 **A jig is good when it serves that purpose.**
 
-## Responses and proposals
+### Second round, on the proposals below
 
-All Claude's, all unreviewed. Numbered so they can be accepted, changed or dropped one at a time.
+**How much structure.** He likes the proposals and thinks they are worth having at the level of an RFC. He does not think the relation between a jig and meaning needs shaping concretely as a practice, and finds the description possibly more detailed than necessary. What matters is the context handed to the agent that will make these choices and carry out these practices. For the model, the requirement is only that this does not break it.
+
+**The levers and values split (proposal 2).** "I like it. I think that's cool."
+
+**Distributions (proposal 4).** Not a third use. A specialism of dialling in. A value can be static, or change over time along a curve, or be a range with a distribution that is sampled, where he controls the sampling. He wants to shape the distribution in the jig: for a continuous range (0 to 1, 0 to 127) its bounds, the curve over it and its fidelity (one decimal place, whole numbers); for a set of nominal values, a curve over them, which when they are unordered is a set of weightings and is easier to see drawn as a curve. There are interface mechanics he will bring to this.
+
+**Who chooses the levers.** He would choose most of them, and the agent can propose them. An agent finding that it cannot choose a value can read that as a sign it has no insight into the thing, and propose a control instead of guessing. "Not knowing how to choose a value is probably a good indicator that there is a lever." A rule that serves this: any constant is always a named constant, so it is easy to raise into the jig. He does not think this needs deciding or codifying in much detail; it is fuzzy and that feels right.
+
+## Proposals
+
+Claude's. Numbered so they can be taken one at a time. Nic's reaction is noted where he gave one; where none is noted he has liked the set in general and not confirmed the item.
 
 ### 1. The model overweighted checking, and the correction is specific
 
-The model says the person checks against intent and the jig makes that check cheap. That assumes the intent exists before the jig and is compared with the result. In the second use it does not. The intent becomes specific in the jig. Schön's "conversation with the materials" is the fit: the work answers back and the answer changes what is wanted.
+The model says the person checks against intent and the jig makes that check cheap. That assumes the intent exists before the jig and is compared with the result. When sculpting it does not. The intent becomes specific in the jig. Schön's "conversation with the materials" is the fit: the work answers back and the answer changes what is wanted.
 
 I would not drop checking altogether. The same jig does two jobs at different times. While something is being made it is where the intent forms. Once a configuration is settled it is how a later change is noticed to have moved it. mcnoose-dot-com's screenshots before and after every visual change are the second job. The model described only the second.
 
 ### 2. It fits the model without touching "meaning", if three things are kept apart
 
+*Liked by Nic. To stay at this level, not become a practice.*
+
 - **The levers**: which things can be varied. Colour temperature, decay, tearing. Choosing them is a statement about what dimensions the experience has. That statement can be made in words and agreed, so it belongs to the meaning in the model's ordinary sense. This is the "meta-design".
 - **The values**: where the levers are set. These are the part of intent that never passes through language. They are found by hand and eye and kept as numbers.
 - **The felt experience**: the lived thing. Outside the model, as it always was.
 
-So language carries the structure and the jig carries the values. A control set without its values is a space; the intent is a point in it. That is my reading of "when the jig is out we're nowhere near the meaning we actually intend": the levers alone do not say where to stand.
+So language carries the structure and the jig carries the values. A control set without its values is a space; the intent is a point in it.
 
-This asks nothing new of the definition of meaning. It adds one sentence to the model: some of the intent reaches the work as values a person set, not as anything stated.
-
-It also gives the consensus point a precise form. The two parties do not need to agree on what dusk feels like. They need to agree on the levers. The agent's job is to make the levers faithful; the person's is to set them. That is a division of labour which needs no shared understanding of the thing that cannot be said.
+It also gives the consensus point a precise form. The two parties do not need to agree on what dusk feels like. They need to agree on the levers. The agent's job is to make the levers faithful; the person's is to set them.
 
 ### 3. Not being able to get there is a finding about the meaning
 
-Sculpting sometimes fails: no setting of the existing levers reaches the feeling. That is evidence the meaning is missing a dimension, and the remedy is a new lever, which is a change to the meaning. "It needs grime around the frame" is this. So the jig is also how the meaning grows, and the loop between playing and redefining is the co-creation Nic describes.
+Sculpting sometimes fails: no setting of the existing levers reaches the feeling. That is evidence the meaning is missing a dimension, and the remedy is a new lever, which is a change to the meaning. "It needs grime around the frame" is this.
 
 It is worth distinguishing from the other failure, where the lever exists and behaves wrongly. That one is an unfaithful reading.
 
-### 4. A third use: shaping a distribution
+### 4. A lever's value has three kinds
 
-Nic's first description of a jig included dialling in "distributions or ranges". The two uses above both end at a point: a value, or a configuration. In generative work the thing being shaped is the set of possible outputs: how often a trait appears, how wide a range runs. generative-morphology's new-seed button with locks is this use, and its weight tables are what gets shaped.
+*Rewritten to Nic's answer. The earlier version called shaping a distribution a third use; he sees it as a kind of value.*
 
-It needs something the other two do not. A distribution cannot be judged from one sample, so the jig has to show many at once.
+Fixed; a curve over time; or a range with a distribution that is sampled. The third has two forms: a continuous range with bounds, a step and a curve, and a set of named values with weights. generative-morphology's weight tables are the second form.
+
+One thing left open from the earlier version: a distribution cannot be judged from one sample, so a jig that shapes one may need to show several results at once.
 
 ### 5. A lever acts on the meaning, in the meaning's units
 
 The helpful levers in mcnoose-dot-com are quantities of the room: light in kelvin, sun elevation in degrees, sizes in centimetres, an amount of decay. None is a quantity of the drawing code. One lever then changes every surface coherently, because the change goes through the room. A lever on the reading (the opacity of one surface's highlight) would allow scenes the room could not produce. That project's rule "never paint highlights or shadows by hand" is the same thing said about code.
 
-This is the faithful-reading point seen from the control side. Proposed as the main criterion for what belongs in a jig, beside the one generative-morphology already has (varying it visibly changes the form).
+This is the faithful-reading point seen from the control side.
 
 ### 6. Most of what makes a jig good is underneath it
 
@@ -94,30 +126,38 @@ The panel is a library. What makes it usable is a set of properties of the thing
 - **Continuous**: a small move gives a small change. A control that jumps cannot be dialled by feel.
 - **Live**: the result arrives fast enough to stay in the loop. mcnoose-dot-com renders its wallpaper live in development and bakes it for production, which is this property paid for.
 
-The first two are laws in generative-morphology (RFC 001 there: "a control changes only what it governs, the scrubber shows the same frame for the same time"). The third and fourth I have not seen written down in the projects.
+The first two are laws in generative-morphology. The third and fourth I have not seen written down in the projects.
 
-So choosing a jig as part of the checking strategy is an architectural commitment. This is why it belongs in the first conversation of a project.
+So choosing a jig as part of the checking strategy is an architectural commitment.
 
 ### 7. Controls end differently depending on the use
 
-- In the first use a control settles on its own, and can then leave the panel.
-- In the second, controls settle as a set, because they interact. Hiding one while its neighbours still move can be a false settlement. What needs keeping is the whole configuration, named, so there is something to return to and compare against.
+- When calibrating, a control settles on its own, and can then leave the panel.
+- When sculpting, controls settle as a set, because they interact. Hiding one while its neighbours still move can be a false settlement. What needs keeping is the whole configuration, named.
 - At 200 controls the working level has to rise. generative-morphology's principle 5 already has the device: a macro that drives several parameters along independent curves and stays inspectable. "Decay in general" is a macro over grime, stains and tears.
+
+### 8. Raising a constant and hiding a lever are one mechanism
+
+*New, from Nic's answer on who chooses the levers.*
+
+He wants every constant named so that it can be raised into the jig. He also wants a settled control hidden, kept, and restorable. These are the same move in two directions. Every tunable value is a named constant, and the jig shows a chosen subset of them. Raising puts a constant in the subset; hiding takes it out. The constants file is the archive, so nothing separate has to store hidden values.
+
+This also supplies the word he was looking for in place of "deprecate": a lever is *raised* and *lowered*, or shown and hidden. It replaces two existing practice entries with one.
 
 ### Words used here
 
-*Lever* for a jig control (Nic's word). *Calibrating*, *sculpting* and *shaping* for the three uses. None is in the glossary.
+*Lever* for a jig control (Nic's word). *Calibrating* and *sculpting* for the two uses. *Raise* and *lower* for moving a value into and out of the jig. None is in the glossary.
 
-## Where this would land if accepted
+## What acceptance would change
 
-- [model.md](../notes/model.md): rewrite jig-is-narrow as a fuller claim; adjust the person-side bullet in drift-is-the-game so it does not describe the jig only as a checker; add the sentence from proposal 2.
-- [practices.md](../notes/practices.md): add the lever criterion and the four properties as candidates; note in settled-controls-leave-the-jig which use it applies to.
-- [GLOSSARY.md](../GLOSSARY.md): lever, if kept.
+- [practices.md](../notes/practices.md): the brief becomes one group of rules. It absorbs form-affecting-values-live-in-the-jig, settled-controls-leave-the-jig and replay-beside-the-jig.
+- [model.md](../notes/model.md): one sentence under jig-is-narrow (some of the intent reaches the work as values a person set, not as anything stated), and the person-side bullet in drift-is-the-game stops describing the jig only as a checker. Nothing else. The model is not asked to account for the jig further.
+- [GLOSSARY.md](../GLOSSARY.md): lever.
+- This RFC: marked Accepted and left as the record of the reasoning.
 
 ## Open questions
 
-1. Are calibrating and sculpting two uses or two ends of one? Nic called the second "a specialization of the first", then said it is different.
-2. Is shaping a distribution a third use, or outside what he means by a jig?
-3. Does proposal 2 keep enough? It deliberately leaves out his "factory for meaning" thought, on his own caution.
-4. Who chooses the levers? If the agent proposes them, it is proposing the dimensions of something it cannot perceive.
-5. Can an agent make any use of a jig, or is it only for the person?
+1. Is the brief the right amount? It leaves out proposals 1 and 2 entirely and reduces 7 to nothing.
+2. Is a hidden lever the same thing as a constant that is not in the jig (proposal 8)?
+3. Does a jig that shapes a distribution need to show several samples at once?
+4. Can an agent make any use of a jig, or is it only for the person?
