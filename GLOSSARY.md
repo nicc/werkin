@@ -1,6 +1,6 @@
 # Glossary
 
-Terms as we use them in this project. Alphabetical. The convention is the one from the sibling projects: a term Nic has not yet confirmed is marked *(proposed)* and may change or be dropped.
+Terms as we use them in this project. Alphabetical. A new term is added here in the same pull request that first relies on it.
 
 ```
 **term** — definition, in our usage. (Distinguish from a related term if the two could be confused.)
@@ -8,38 +8,44 @@ Terms as we use them in this project. Alphabetical. The convention is the one fr
 
 ## Words to keep apart
 
-**Common ground**, **meaning** and **reading** (agreed 2026-12-10). The common ground is the space. The meaning is the central model the parties choose to state in it. A reading is anything derived from the meaning. The lived thing is none of these and is never held by any of them.
+**Artifact**, **meaning** and **reading**. An artifact is anything more than one context can read. A meaning is an artifact given the role of saying what the thing is. A reading is any other artifact. The lived thing is none of these and is never held by any of them.
 
-**Jig** and **reading**. A jig is one kind of reading: the one a person plays with. It is not a name for readings in general.
+**Computation** and **checking**. Checking is one computation among many.
 
-**Retired.** *Midpoint*: Nic's first word for the common ground. Never geometric. Replaced 2026-12-10. *Representation*: used as a placeholder for the class now called readings. Still fine as an ordinary word.
+**Jig** and **reading**. A jig is one example of a reading. It is not a name for readings in general.
+
+**Retired.** *Midpoint*: the first word for the common ground. Never geometric. *Representation*: once a placeholder for the class now called readings. Still fine as an ordinary word, as in "a symbolic representation of the thing".
 
 ## Terms
 
-**ceremony** — the mechanism by which an artifact is moved between contexts and the gap between its readers is repaired. Sprint planning is one; a turn of conversation with an agent is another. Between people a ceremony also produced consensus; what is gained and lost without that is open (werkin-ynj).
+**artifact** — anything more than one context can read and point at. Meanings and readings are all artifacts. Each is a sign for the thing, leaves most of it out, and makes some computations cheap.
 
-**candidate** *(proposed)* — a practice worth trying that Nic has not decided to carry into new projects. (Distinguish from **rule**.)
+**candidate** — a practice worth trying that has not been decided on for new projects. (Distinguish from **rule**.)
 
-**checker** *(proposed)* — whatever notices drift in one direction. Machines check readings against the meaning (types, lint, property tests). Only a person can check the meaning against intent, and a jig is one way to make that check cheap.
+**ceremony** — how an artifact is moved between contexts and the gap between its readers is repaired. Sprint planning is one; a turn of conversation with an agent is another. Between people a ceremony also produced consensus; what is gained and lost without that is open (werkin-ynj).
 
-**checking strategy** — a project's answers to three questions: how the meaning is found, how readings are checked against it by machine, and how it is checked against intent by a person. Chosen early, because it shapes what is built. (Agreed 2026-12-10.) See [model.md](notes/model.md#the-checking-strategy-comes-first).
+**checker** — whatever notices drift in one direction. Machines check readings against a meaning (types, lint, property tests). Only a person can check a meaning against what is wanted, through readings made for perception.
 
-**common ground** — the abstract space where two contexts meet meaningfully. Herbert Clark's term. (Adopted by Nic, 2026-12-10.)
+**checking strategy** — a project's answers to three questions: how the meaning is found, how a machine checks readings against it, and how a person checks it against what they want. Part of the first conversation in a project, because it shapes what is built. See [model.md](notes/model.md#the-first-conversation).
 
-**context** — what one party brings to the work: intent, experience, knowledge, a way of computing on the problem. A person, a role and an agent each have one.
+**common ground** — the space where contexts meet meaningfully. Shared artifacts are what it is made of. Herbert Clark's term.
 
-**cue** — the situation in a project that makes a practice relevant. From Nic's "cue in approaches suited to that project". (Adopted for now, 2026-12-10. The cues written against each practice are still Claude's inference.)
+**computation** — any operation a party performs on an artifact: checking, perceiving, feeling whether something is right, searching, executing, inferring. An artifact makes some computations cheap and others expensive, and parties differ in which they do cheaply. See [model.md](notes/model.md#an-artifact-makes-some-computations-cheap).
 
-**drift** — a meaning or a reading and what it stands for moving apart. The default state, not a failure: the lived thing keeps moving and the symbols stay still. It has two directions, each with its own checker.
+**context** — what one party brings to the work: intent, experience, knowledge, and the computations it does cheaply. A person, a role, an agent and a program each have one.
 
-**jig** — the thing Nic plays with, in a browser, to dial in the experience: default settings, distributions, ranges. (Nic, 2026-12-10. Matches generative-morphology's glossary: "the dev-time control panel and what it drives".)
+**cue** — the situation in a project that makes a practice relevant.
 
-**meaning** — the central model of a project: the statement that is simplest, refers to no implementation, and wins when readings disagree. From Elliott's denotational design by way of generative-morphology principle 7. With an algebra it has laws that can be tested; without one it is still chosen and stated. What makes it the meaning is its role, not what it is made of. (Agreed 2026-12-10.)
+**drift** — artifacts moving apart from the thing and from each other. The default state, not a failure: the lived thing keeps moving and the symbols stay still. It has two directions, each with its own checker.
 
-**practice** — an approach from one of Nic's projects, stated as a rule, with where it was seen. The unit of [notes/practices.md](notes/practices.md). Each is a *rule* or a *candidate*.
+**jig** — a panel in the browser for dialling in the experience by feel: default settings, distributions, ranges. A reading made for finding out what is wanted. (Matches generative-morphology's glossary: "the dev-time control panel and what it drives".) See [RFC 001](rfcs/rfc_001_what_makes_a_good_jig.md).
 
-**reading** — anything derived from the meaning that a party can read and point at: a labelled diagram, a spec, a lint rule, a test, a jig, the code. Chosen for what it lets its reader do and for how cheaply it can be checked against the meaning. (Adopted by Nic, 2026-12-10.)
+**meaning** — an artifact given the role of saying what the thing is: the simplest statement, with no reference to an implementation, that wins when readings disagree. From Elliott's denotational design by way of generative-morphology principle 7. With an algebra it has laws that can be tested; without one it is still written down. A project can have several, each authoritative for different questions. See [model.md](notes/model.md#meaning-and-readings).
 
-**rule** *(proposed)* — a practice Nic carries into a new project where its cue applies. It is a rule in the sense his projects use: a violation must be explicit, intentional and justified. (Distinguish from **candidate**.)
+**practice** — an approach from one of the source projects, stated as a rule, with where it was seen. The unit of [notes/practices.md](notes/practices.md). Each is a *rule* or a *candidate*.
 
-**scaffold** — the first output: what starts a new project with practices drawn from this knowledge base. A discussion with an agent, not a generator or a questionnaire, and not operated from a menu (Nic, 2026-12-10). See [notes/outputs.md](notes/outputs.md).
+**reading** — any shared artifact that is not a meaning: a labelled diagram, a spec, a lint rule, a test, a jig, the code. Chosen for the computations it makes cheap. Readings are how a meaning is found, and once it is written down they are derived from it and checked against it.
+
+**rule** — a practice carried into a new project where its cue applies. It is a rule in the sense the source projects use: a violation must be explicit, intentional and justified. (Distinguish from **candidate**.)
+
+**scaffold** — the first output: what starts a new project with practices drawn from this knowledge base. A discussion with an agent, not a generator or a questionnaire, and not operated from a menu. See [notes/outputs.md](notes/outputs.md).

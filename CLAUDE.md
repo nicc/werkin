@@ -11,11 +11,11 @@ It has two intended outputs, both derived from the knowledge held here and neith
 
 | For | Read |
 |---|---|
-| The model so far; claims are agreed unless marked proposed or open | [notes/model.md](notes/model.md) |
+| The model: an intent and a set of blocks | [notes/model.md](notes/model.md) |
 | Practices from Nic's other projects, each a rule or a candidate, with sources | [notes/practices.md](notes/practices.md) |
-| A contained discussion that is not settled yet | [rfcs/](rfcs/README.md) |
+| A contained discussion that is not settled yet, or the exact version of something the notes say plainly | [rfcs/](rfcs/README.md) |
 | What the two outputs are meant to be like, and what follows | [notes/outputs.md](notes/outputs.md) |
-| Terms, with which are settled | [GLOSSARY.md](GLOSSARY.md) |
+| Terms | [GLOSSARY.md](GLOSSARY.md) |
 | Unedited source material | [sources/](sources/) |
 | Open threads and what is next | `bd ready` |
 
@@ -23,15 +23,16 @@ It has two intended outputs, both derived from the knowledge held here and neith
 
 - **The notes are a synthesis, not a log.** When the conversation changes something, rewrite the affected text in place so each note reads as one current statement. Git keeps the history. Don't append dated entries.
 - **A note reads standalone.** Write for a person who was not in the conversation. State the claim; don't answer an earlier version of it, and don't say what a word used to be or who corrected what. The model in particular opens with a small idea and unpacks in order, each claim leading with one plain sentence.
-- **Mark who said it.** A claim is *agreed* only when Nic has said or confirmed it. Anything Claude inferred is *proposed* until he reacts to it specifically. Agreement with a summary is not agreement with every word in it.
-- **Use the glossary.** Propose a term before relying on it, and mark it *(proposed)*. The adopted words are *common ground* (the space), *meaning* (the central model stated in it) and *reading* (anything derived from the meaning). "Jig" is narrow: the reading Nic plays with in a browser to dial in defaults, distributions and ranges. Don't use it for readings in general.
+- **Review happens in pull requests, not in the text.** The notes carry no *agreed* or *proposed* marks. Put a change on a branch, open a pull request, and say in its description what is new and what is your own inference. What is on `main` has been through that. Agreement with a summary is not agreement with every word in it, so point Nic at the specific sentences that need his view.
+- **The notes and RFCs have no named authors.** They are written as co-authored: no "Nic said", no dated attributions, no names of the people whose ideas are in them. Where a role is needed, say "the person" or "the project's owner". Public projects can be named. A private project is described without its name or its owner. `sources/` is the exception: it keeps material as received.
+- **Use the glossary.** A new term goes into it in the same pull request that first relies on it. The central words are *artifact*, *computation*, *meaning* and *reading*. A jig is one example of a reading; don't use the word for readings in general, and don't build the model around it.
 - **Sources are not edited.** `sources/` holds transcripts and other starting material as received. Nic's own prose anywhere is left alone unless he asks for a change.
 - **Sibling projects are read-only.** The practices come from `../generative-morphology`, `../synesthetica`, `../mcnoose-dot-com` and `../mpc-stumbler`. Read them; change nothing there.
 - **No structure ahead of content.** Plain Markdown with slug headings and links. No schema, graph or tooling until a shape repeats and a use asks for it.
 - **Open questions go in bd**, not in TODO lists or a questions file. Notes cite the issue id.
 - **A discussion that needs its own scope gets an RFC.** It stays in `rfcs/` until Nic accepts it, and only then changes the notes. Don't spread an unsettled discussion across the other files.
 - **Plain register.** No hype. Say what a thing is.
-- **Commit after each round of Nic's feedback has been applied.** The notes are rewritten in place, so this is the only history. The repo is local, with no remote yet; don't push.
+- **Commit after each round of Nic's feedback has been applied.** The notes are rewritten in place, so this is the only history. The remote is `github.com/nicc/werkin` and it is public. Anything beyond a small fix goes on a branch with a pull request; don't push to `main` unasked. Nothing from a third party's private work goes in by name.
 
 <!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:1105d646 -->
 ## Beads Issue Tracker
