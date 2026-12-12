@@ -2,6 +2,19 @@
 
 What each reference behind [the model](model.md) says, how the model uses it, and where the model departs from it. An entry is short on purpose. It is here so that someone who follows a citation finds the model saying what the source says, or saying plainly that it differs.
 
+## By idea
+
+| Idea | Draws on | Where the model departs |
+|---|---|---|
+| [a-sign-not-the-thing](model.md#a-sign-not-the-thing) | Bergson; Korzybski | Bergson counts what a sign leaves out as loss. Here it is also the value. |
+| [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap) | Simon; Larkin and Simon; Shannon | Computation is wider than theirs: feeling and reframing are included. |
+| [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony) | Clark; Star and Griesemer; Galison | All are about people who persist. A party that forgets is this model's case. |
+| [meaning-and-readings](model.md#meaning-and-readings) | Elliott; Lamport; Jackson | Elliott requires mathematics. A meaning in prose is this model's extension. |
+| [few-meanings-or-many](model.md#few-meanings-or-many) | Evans; the ViewPoints papers | They divide by team or owner. Here the division is by question. |
+| [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down) | Naur, as the opposing case; Clark and Brennan | Naur says the theory cannot be written. Here writing narrows the rebuilds. |
+| [finding-and-using-meaning](model.md#finding-and-using-meaning) | Schön; Victor; Simon | Schön's practitioner answers with another move. Writing it down is added here. |
+| [drift-is-the-game](model.md#drift-is-the-game) | Elliott; Adzic and the BDD accounts; Ford, Parsons and Kua | Lenses prevent drift by construction. The model chooses noticing. |
+
 ## How these were read
 
 Each reference was read in one pass on 2026-12-12, from the primary text where it could be reached. A second pass then went back to the sources behind every finding that would change the model and tried to refute it. *Read* on each entry says how much was read:

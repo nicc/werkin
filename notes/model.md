@@ -179,18 +179,7 @@ The same conversation recurs at every size of work, as five questions. What can 
 
 ## Prior art
 
-Each reference has been read. [prior-art.md](prior-art.md) records what each says, how it was read, and where the model departs from it.
-
-| Idea | Draws on | Where the model departs |
-|---|---|---|
-| a-sign-not-the-thing | Bergson; Korzybski | Bergson counts what a sign leaves out as loss. Here it is also the value. |
-| an-artifact-makes-some-computations-cheap | Simon; Larkin and Simon; Shannon | Computation is wider than theirs: feeling and reframing are included. |
-| contexts-artifact-ceremony | Clark; Star and Griesemer; Galison | All are about people who persist. A party that forgets is this model's case. |
-| meaning-and-readings | Elliott; Lamport; Jackson | Elliott requires mathematics. A meaning in prose is this model's extension. |
-| few-meanings-or-many | Evans; the ViewPoints papers | They divide by team or owner. Here the division is by question. |
-| the-meaning-has-to-be-written-down | Naur, as the opposing case; Clark and Brennan | Naur says the theory cannot be written. Here writing narrows the rebuilds. |
-| finding-and-using-meaning | Schön; Victor; Simon | Schön's practitioner answers with another move. Writing it down is added here. |
-| drift-is-the-game | Elliott; Adzic and the BDD accounts; Ford, Parsons and Kua | Lenses prevent drift by construction. The model chooses noticing. |
+Every reference has been read. [prior-art.md](prior-art.md) records what each one says, how it was read, and where the model departs from it, with a table by idea at the top.
 
 ## Open threads
 
