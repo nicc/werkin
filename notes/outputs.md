@@ -66,11 +66,11 @@ The practices are part of what is explored. It should be possible to list them, 
 
 ### What follows
 
-- **Addressable pieces.** Blocks in [model.md](model.md) and entries in [practices.md](practices.md) each have a slug heading and link to each other by it. That is as much structure as the content has earned so far. No graph, schema or tooling until a shape repeats and a use asks for it.
+- **Addressable pieces.** Ideas in [model.md](model.md) and entries in [practices.md](practices.md) each have a slug heading and link to each other by it. That is as much structure as the content has earned so far. No graph, schema or tooling until a shape repeats and a use asks for it.
 - **A record of use.** Asking why a practice is not coming up needs a record of where each was adopted and when its cue fired. Nothing records that yet (werkin-ibq).
 - **A practice is a rule or a candidate.** A rule is carried into a new project where its cue applies. A candidate is worth trying and not yet decided. Where it has been seen is recorded separately and does not set which of the two it is.
 - **The visual form is not started** (werkin-dxm).
 
 ## Two outputs, one source
 
-Both outputs read the same knowledge. The link between its two kinds of content is meant to be what makes them more than two lists: which block of the model a practice serves, and in what situation it applies. The first is recorded per practice as *Serves*. The second is the cue. Whether the first link does any work is untested (werkin-l7u).
+Both outputs read the same knowledge. The link between its two kinds of content is meant to be what makes them more than two lists: which idea in the model a practice serves, and in what situation it applies. The first is recorded per practice as *Serves*. The second is the cue. Whether the first link does any work is untested (werkin-l7u).

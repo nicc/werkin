@@ -2,7 +2,7 @@
 
 Approaches already established in four source projects, extracted on 2026-12-10. This is the material the scaffold draws on ([outputs.md](outputs.md)).
 
-**How to read an entry.** The opening statement is quoted or closely paraphrased from the source. *Seen in* gives the files, as paths under `~/source/play/`. *Serves* links to the block in [model.md](model.md) the practice acts on. *Cue* is the situation that makes it relevant. *Varies* is what changed between projects.
+**How to read an entry.** The opening statement is quoted or closely paraphrased from the source. *Seen in* gives the files, as paths under `~/source/play/`. *Serves* links to the idea in [model.md](model.md) the practice acts on. *Cue* is the situation that makes it relevant. *Varies* is what changed between projects.
 
 **Rule or candidate.** An entry opens with one of two words, and that word is its standing. A **Rule** is a practice carried into a new project where its cue applies. A **Candidate** is worth trying and not yet decided; it is followed by what keeps it from being a rule. How often a practice has been seen is evidence, recorded under *Seen in*, and does not set the standing. An entry starts with the standing it has in the project it came from: written there as a principle or ground rule, it is a Rule here.
 
