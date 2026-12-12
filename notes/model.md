@@ -12,6 +12,18 @@ One of those artifacts is the meaning: a plain statement of what the thing is. B
 
 The model is a few building blocks that work together. None of them comes first.
 
+## In brief
+
+**proposed**, adapted from Brandon's synthesis.
+
+> Engineering is choosing, building and relating artifacts so that the questions that matter become cheap to ask, answer and act on.
+>
+> Each artifact keeps some distinctions, forgets others on purpose, and makes some kinds of reasoning cheap.
+>
+> As the thing changes, the work is finding which artifacts are missing, which have become misleading, which relationships deserve enforcing, and which knowledge should outlive the implementation.
+
+And for now: as artifacts get cheaper to produce, recognising which one would unlock a problem is worth more.
+
 ## Building blocks
 
 ### a-sign-not-the-thing
@@ -20,7 +32,7 @@ The model is a few building blocks that work together. None of them comes first.
 
 Nic's reference is Bergson: the lived thing is an infinity, and a symbolic representation is an asymptotic approximation to it. Making an artifact complete is not the aim. Every artifact, the code included, leaves most of the thing out.
 
-**proposed.** What an artifact leaves out is as much a part of its value as what it holds. A model of a recording app's navigation that ignores the marks a user makes can be searched for dead ends; one that also held every mark, timestamp and transcript segment could not. What it leaves out also limits what may be concluded from it.
+**proposed.** The value of an artifact comes as much from what it forgets on purpose as from what it expresses. A model of a recording app's navigation that ignores the marks a user makes can be searched for dead ends; one that also held every mark, timestamp and transcript segment could not. What it leaves out also limits what may be concluded from it.
 
 ### an-artifact-makes-some-computations-cheap
 
@@ -34,7 +46,26 @@ What follows:
 
 - **An artifact can be worth having with no new information in it.** A diagram derived entirely from the code is worth drawing if it makes a needed computation cheap.
 - **Moving a problem into another artifact is moving it into another context.** A different artifact means a different computation on the problem and a different mentality about it. That is what an artifact is for.
-- **proposed.** Three separate questions describe an artifact: which distinctions it can make, what it costs to make them, and which distinctions matter for the work. More information does not mean more use. A complete execution trace holds everything a statechart does and is far worse for seeing a dead end.
+
+### what-an-artifact-can-tell-apart
+
+**proposed. What an artifact can tell apart can be stated exactly, and it is only one of three things that make an artifact useful.**
+
+Take the set $X$ of ways the thing could be; for software, its possible executions. An artifact is an observation $r : X \to R$. What it can tell apart is the equivalence it induces: $x \sim_r y$ exactly when $r(x) = r(y)$.
+
+One artifact $B$ is at least as informative as another $A$ when $A = f \circ B$ for some $f$: every difference $A$ sees, $B$ sees too. Ordered this way, observations form a lattice, Shannon's lattice of information. The join of two combines what each can tell apart; the meet keeps what both can. Many pairs are incomparable. A screen recording and a database snapshot each see what the other cannot.
+
+The lattice answers only the first of three questions.
+
+| | Question |
+|---|---|
+| Information | Which distinctions can this artifact make? |
+| Cost | What does it cost to make them, or to draw an inference from them? |
+| Relevance | Which distinctions matter for the work? |
+
+A full execution trace sits above a statechart in the lattice and is far worse for finding a dead end. Choosing an artifact is choosing on all three.
+
+**The meaning in these terms.** The meaning is an observation $m : X \to M$ too, chosen so that it tells apart exactly what matters. Two things are the same when their meanings are. A reading $r$ is faithful when it factors through the meaning: $r = f \circ m$ for some $f$. A reading that does not factor through it shows a difference the meaning does not contain. That is generative-morphology's test for drift, and it may be the shape of the open question on equality across readings (werkin-a1n). That a reading factors has to be established, by construction or by an argument such as a refinement mapping. It does not follow from the reading being more detailed.
 
 ### contexts-artifact-ceremony
 
@@ -74,7 +105,7 @@ A stated meaning is also worth more than a tacit one because more can be compute
 
 **Computations on readings are how a meaning is found, and a stated meaning is what makes further computations possible. The two run together.**
 
-The meaning is often not available first. generative-morphology started without its algebra and got it on a second pass through the same design. synesthetica found its visual language by climbing from Unicode to SVG to Canvas to WebGL. The low fidelity was deliberate and it helped: a rough reading cannot be judged on its surface, so attention stays on what it says. That is a reading chosen for the computation of finding a meaning, not for being cheap to build.
+The meaning is often not available first. generative-morphology started without its algebra and got it on a second pass through the same design. synesthetica found its visual language by climbing from Unicode to SVG to Canvas to WebGL. The low fidelity was deliberate and it helped: a rough reading cannot be judged on its surface, so attention stays on what it says. That is a reading chosen for the computation of finding a meaning, not for being cheap to build. A jig, where Nic dials in defaults, distributions and ranges in a browser, is another reading of this kind: it is for finding out what is wanted. What makes a good one is in [RFC 001](../rfcs/rfc_001_what_makes_a_good_jig.md) (werkin-afw).
 
 Once a meaning is stated, the direction reverses: readings are derived from it and checked against it. generative-morphology's principle "Meaning before representation" is a rule for that phase.
 
@@ -88,22 +119,16 @@ Drift is the default state: the lived thing keeps moving and the symbols stay st
 
 Drift has two directions, and each is noticed by a different context.
 
-- **Intent against meaning.** Does the meaning still say what I want? Only a person can check this, through readings made for perception. A jig is how that check is made cheap.
+- **Intent against meaning.** Does the meaning still say what I want? Only a person can check this, through readings made for perception: a chart, a prototype, a jig, the running thing.
 - **Meaning against readings.** Is each reading faithful? Machines check this where the form of the reading allows: types, static analysis, fitness functions, property tests.
 
 What follows:
 
-- **A test for drift.** A reading that shows a difference the meaning does not contain has drifted. This is generative-morphology's rule applied here: "an observation that can tell apart two values with the same meaning is a bug in the abstraction." Nic notes that it comes down to equality comparisons across readings, which has not been worked out (**open**, werkin-a1n).
+- **A test for drift.** A reading that shows a difference the meaning does not contain has drifted ([what-an-artifact-can-tell-apart](#what-an-artifact-can-tell-apart)). This is generative-morphology's rule applied here: "an observation that can tell apart two values with the same meaning is a bug in the abstraction." Nic notes that it comes down to equality comparisons across readings, which has not been worked out (**open**, werkin-a1n).
 - **The cost of a check belongs to the meaning and the reading together.** The meaning says what there is to check: what counts as equal, which laws hold. The form of a reading sets what the check costs. generative-morphology keeps its structures as plain data, not functions, because data "can be compared, generated by fast-check, and shown in an inspector". Behaviour-driven development is the cautionary case: its check on the person's side was reading prose specifications, which is expensive and dull, so people stopped.
-- **The regress stops somewhere.** The check on a reading is itself a reading that could be wrong. It stops at a reference reading shaped so closely like the meaning that checking it is trivial, at agreement between two independent readings, or at a person looking. This is why a jig has to be a faithful reading: if it can show something the meaning does not determine, what the person feels in it says nothing about the meaning.
+- **The regress stops somewhere.** The check on a reading is itself a reading that could be wrong. It stops at a reference reading shaped so closely like the meaning that checking it is trivial, at agreement between two independent readings, or at a person looking. This is why a reading made for a person has to be faithful: if it can show something the meaning does not determine, what the person feels in it says nothing about the meaning. **proposed.** A derived reading can still check what it was derived from. A statechart generated from code can expose a flaw in that code, because the person looking brings an independent expectation. The independence is in the judgment, not in the reading.
 - **Drift is also a signal.** Sometimes the implementation is right and the meaning is stale. The meaning is then changed on purpose, and the readings follow it again. A reading never overrules it silently.
 - **proposed.** An artifact can show what should be checked, not only check it. In one of Brandon's projects a model checker found several violations of stated promises, but a state with no way out was seen on a chart of the same model. Nobody had thought to ask the checker. The chart led to a new promise, and the model gained a check.
-
-### jig-is-narrow
-
-**A jig is the thing Nic plays with in a browser to dial in the experience: defaults, distributions, ranges.**
-
-It is one kind of reading, not a name for readings in general. What makes a good jig is under discussion in its own document, [RFC 001](../rfcs/rfc_001_what_makes_a_good_jig.md) (werkin-afw). Nothing from it is settled here until it is accepted there.
 
 ### agents-change-the-ceremony
 
@@ -111,7 +136,7 @@ It is one kind of reading, not a name for readings in general. What makes a good
 
 Between people, the different mindsets a problem needs (design, review, specialist views) are split across heads, so the work is sequenced and the sequence is orchestrated. An agent can hold more of those at once, so less of the linear process is needed. What changed is the cost of ceremony, which is now close to zero and continuous. Fast ceremony is the second reason the meaning has to be stated ([every-project-chooses-a-meaning](#every-project-chooses-a-meaning)).
 
-**proposed.** Agents also make artifacts cheap to produce. A reading can be made for the question being asked now, looked at for thirty seconds and thrown away. The durable investment is then often the ability to produce a reading again: stable ids that let readings refer to the same things, deterministic replay, structured data, reusable generators, recorded examples. Whether to keep an artifact depends on how stable the knowledge in it is and how costly it would be to recover, not on its medium. A spec can hold yesterday's misunderstanding as firmly as code can.
+**proposed.** Agents also make artifacts cheap to produce. A reading can be made for the question being asked now, looked at for thirty seconds and thrown away. The durable investment is then often the ability to produce a reading again, not the reading: stable ids that let readings refer to the same things, deterministic replay, structured data, reusable generators, recorded examples. Whether to keep an artifact depends on how stable the knowledge in it is and how costly it would be to recover, not on its medium. A spec can hold yesterday's misunderstanding as firmly as code can.
 
 Two parts of this are not worked out.
 
@@ -128,9 +153,9 @@ Part of that answer is the *checking strategy*: a project's answers to three que
 
 1. **How is the meaning found?** By developing a language through low-fidelity readings ([finding-and-using-meaning](#finding-and-using-meaning)).
 2. **How are readings checked against the meaning by machine?** By structure. Can the problem be expressed in a structure that is easy to verify? Can it be an algebra? Are there laws, and will they be property-tested?
-3. **How is the meaning checked against intent by a person?** With a jig, where the check is aesthetic. For anything real-time it is hard to operate the jig and produce input at once, so the jig is paired with a way to replay input.
+3. **How is the meaning checked against intent by a person?** With readings a person can perceive and play with, where the check is often aesthetic; in Nic's projects, usually a jig. Anything operated by hand is hard to use on something real-time while also producing its input, so it is paired with a way to replay input.
 
-Several practices that are costly to add later are preconditions of an answer and not independent choices. A jig with replay needs determinism. Laws need a stated meaning. Pointing at a structure needs stable ids. So the early practices follow from this conversation.
+Several practices that are costly to add later are preconditions of an answer and not independent choices. Replay needs determinism. Laws need a stated meaning. Pointing at a structure needs stable ids. So the early practices follow from this conversation.
 
 **proposed.** The same questions recur through a project, not only at its start, and can be asked of any piece of work: What can I not see? What artifact would make it obvious? What does that artifact leave out? How will I know when it disagrees with the thing or with another artifact? Should it be kept, regenerated, or thrown away?
 
@@ -163,7 +188,7 @@ References the model draws on or resembles. None has been read closely for this 
 | Specification by Example, BDD | [drift-is-the-game](#drift-is-the-game): the cautionary case. |
 | Lenses (bidirectional transformations), compiler IRs | Formal versions of two artifacts kept consistent. |
 | Ford, Parsons, Kua, fitness functions | Architecture as executable checks. |
-| Victor, explorable explanations, "Up and Down the Ladder of Abstraction" | Jigs; the fidelity ladder in [finding-and-using-meaning](#finding-and-using-meaning). |
+| Victor, explorable explanations, "Up and Down the Ladder of Abstraction" | Readings for discovery; the fidelity ladder in [finding-and-using-meaning](#finding-and-using-meaning). |
 | Schön, *The Reflective Practitioner* | "Conversation with the materials". |
 
 ## Open threads

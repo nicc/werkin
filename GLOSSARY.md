@@ -12,8 +12,6 @@ Terms as we use them in this project. Alphabetical. The convention is the one fr
 
 **Computation** and **checking**. Checking is one computation among many. (Nic, 2026-12-12.)
 
-**Jig** and **reading**. A jig is one kind of reading: the one a person plays with. It is not a name for readings in general.
-
 **Retired.** *Midpoint*: Nic's first word for the common ground. Never geometric. Replaced 2026-12-10. *Representation*: used as a placeholder for the class now called readings. Still fine as an ordinary word, as in "an artifact is a representation of the thing".
 
 ## Terms
@@ -38,7 +36,7 @@ Terms as we use them in this project. Alphabetical. The convention is the one fr
 
 **drift** — a meaning or a reading and what it stands for moving apart. The default state, not a failure: the lived thing keeps moving and the symbols stay still. It has two directions, each with its own checker.
 
-**jig** — the thing Nic plays with, in a browser, to dial in the experience: default settings, distributions, ranges. (Nic, 2026-12-10. Matches generative-morphology's glossary: "the dev-time control panel and what it drives".)
+**jig** — the thing Nic plays with, in a browser, to dial in the experience: default settings, distributions, ranges. One example of a reading made for discovery. (Nic, 2026-12-10. Matches generative-morphology's glossary: "the dev-time control panel and what it drives".)
 
 **meaning** — the central model of a project: the statement that is simplest, refers to no implementation, and wins when readings disagree. From Elliott's denotational design by way of generative-morphology principle 7. With an algebra it has laws that can be tested; without one it is still chosen and stated. What makes it the meaning is its role, not what it is made of. (Agreed 2026-12-10.)
 

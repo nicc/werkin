@@ -156,7 +156,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** A parameter that visibly changes the result when varied is exposed as tweakable, with a unit, a default and a range, and never an inline literal. Curated over exhaustive: values that only affect numerical stability or performance stay as named constants with units in the name. Related parameters can be bundled into a macro, and a macro stays inspectable. Parameters can be locked while the rest are re-drawn.
 **Seen in.** GM principle 5, `CLAUDE.md` (Code conventions), glossary (jig, lock); SYN principle 7, `docs/tunables.md`; MCN `CLAUDE.md` (Constants: about 200 values in `src/config.ts`, a dev panel whose save rewrites them in place) and README ("Most of the design happened this way"); MPC glossary ("found by ear in the jig").
-**Serves.** [jig-is-narrow](model.md#jig-is-narrow); [drift-is-the-game](model.md#drift-is-the-game), intent side.
+**Serves.** [finding-and-using-meaning](model.md#finding-and-using-meaning); [drift-is-the-game](model.md#drift-is-the-game), intent side.
 **Cue.** A value is being chosen by describing how it should feel.
 **Varies.** Tweakpane in GM, lil-gui in MCN, a manifest-generated panel in SYN. MCN writes tuned values back to source; GM does not say. Whether MPC builds one is open.
 
@@ -164,7 +164,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** By default a jig lets a control be hidden once its value is settled. The value is kept and the control can be brought back and changed again. The purpose is to limit how much is in front of the person at one time. "Deprecate" is the wrong word for it (Nic, 2026-12-10).
 **Seen in.** Not built yet; approved by Nic 2026-12-10. The need is from MCN, which reached about 200 controls. Its panel groups them into folders that start closed (`src/dev/panel.ts`) and has no way to put a settled one away.
-**Serves.** [jig-is-narrow](model.md#jig-is-narrow): keeps the intent-side check cheap as the project grows.
+**Serves.** [finding-and-using-meaning](model.md#finding-and-using-meaning): keeps the intent-side check cheap as the project grows.
 **Cue.** A value has been tuned and left alone for a while; the panel needs scrolling.
 
 ### replay-beside-the-jig
