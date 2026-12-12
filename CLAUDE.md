@@ -33,6 +33,7 @@ It has two intended outputs, both derived from the knowledge held here and neith
 - **Open questions go in bd**, not in TODO lists or a questions file. Notes cite the issue id.
 - **A discussion that needs its own scope gets an RFC.** It stays in `rfcs/` until Nic accepts it, and only then changes the notes. Don't spread an unsettled discussion across the other files.
 - **Plain register.** No hype. Say what a thing is.
+- **Comprehensible before brief.** There is no word budget. Density is good; terseness that makes a reader stop is not. Prefer the plain phrase ("while it is being found", not "meanwhile"). Say how each sentence follows from the one before, and check that a "so" really follows. Use examples anyone would recognise, not ones that need a particular project explained. Where a question is answered with examples, say that they are examples.
 - **Commit after each round of Nic's feedback has been applied.** The notes are rewritten in place, so this is the only history. The remote is `github.com/nicc/werkin` and it is public. Anything beyond a small fix goes on a branch with a pull request; don't push to `main` unasked. Nothing from a third party's private work goes in by name.
 
 <!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:1105d646 -->
