@@ -28,7 +28,7 @@ Room to make each project bespoke is part of the requirement, not a concession.
 
 Cues are adopted for now. They will need to work on an ongoing basis in every project and not only at the start; the cost of that has not been thought through and Nic considers it too early to do so (werkin-ye7).
 
-**Agreed** (2026-12-10). The early conversation is about the project's checking strategy ([model.md](model.md#the-checking-strategy-comes-first)). The practices that are costly to add later are mostly preconditions of a strategy, so the early list follows from that decision. Which practice is a precondition of which strategy has not been written out (werkin-sh2).
+**Agreed** (2026-12-10). The early conversation is about the project's checking strategy ([model.md](model.md#the-first-conversation)). The practices that are costly to add later are mostly preconditions of a strategy, so the early list follows from that decision. Which practice is a precondition of which strategy has not been written out (werkin-sh2).
 
 ### What follows for the notes
 

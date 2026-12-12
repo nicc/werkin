@@ -75,7 +75,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** Before designing a control or behaviour, describe what the person does and perceives, in order. If that cannot be written, the intent is not known yet: ask. RFC summaries start with what someone using the work will notice; commit messages lead with the product change.
 **Seen in.** MPC `CLAUDE.md` (ground rule), `rfcs/README.md` (The player's experience); GM `rfcs/README.md` (Summary); SYN `CLAUDE.md` (commit messages); Nic's global instructions.
-**Serves.** [common-ground](model.md#common-ground): speak in intent, read in implementation.
+**Serves.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): speak in intent, read in implementation.
 **Cue.** Experience, feel or flow language, especially repeated.
 
 ### meaning-before-representation
@@ -115,7 +115,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 **Candidate.** When the work is design-led and the meaning is still being developed, make readings at deliberately low fidelity and raise the fidelity in steps. The purpose is to develop a language, not to keep implementations cheap. Nic, 2026-12-10: "The low fidelity of the representation was important. It was helpful."
 **Not yet a rule because.** It was done deliberately once, and its general form is stated here for the first time.
 **Seen in.** SYN: Unicode, then SVG, then HTML Canvas, then WebGL (Nic's account). In the repo: `lenses/README.md` (ASCII diagrams for intent, then SVG snapshots), SVG prototypes of the progression clock in April 2026 before the WebGL version, an `AsciiRenderer` kept on its own branch (`renderers/README.md`).
-**Serves.** [the-checking-strategy-comes-first](model.md#the-checking-strategy-comes-first); [every-project-chooses-a-meaning](model.md#every-project-chooses-a-meaning).
+**Serves.** [finding-and-using-meaning](model.md#finding-and-using-meaning); [the-first-conversation](model.md#the-first-conversation).
 **Cue.** The project's central words are not defined yet and the output is perceptual.
 
 ## Checking against the implementation
@@ -171,7 +171,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** A jig works statically. Where the thing being tuned responds to input in real time, the person cannot operate the jig and produce the input at once, so the jig is paired with a way to replay input.
 **Seen in.** Not built yet; stated and approved by Nic 2026-12-10. Nearest cases: MCN's dev panel has a replay control for the loading drawing, with a simulated load time; SYN tests beat detection against simulated MIDI (principle 8). Neither is recorded input replayed under a jig.
-**Serves.** [the-checking-strategy-comes-first](model.md#the-checking-strategy-comes-first). Depends on [determinism-by-seed](#determinism-by-seed).
+**Serves.** [the-first-conversation](model.md#the-first-conversation). Depends on [determinism-by-seed](#determinism-by-seed).
 **Cue.** The output depends on live input: playing, dragging, audio.
 
 ### every-stage-is-inspectable
