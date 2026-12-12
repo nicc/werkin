@@ -164,12 +164,6 @@ Several practices that are costly to add later are preconditions of an answer, n
 
 The same conversation recurs at every size of work, as five questions. What can I not see? What artifact would make it obvious? What does that artifact leave out? How will I know when it disagrees with the thing or with another artifact? Should it be kept, regenerated or thrown away?
 
-### the-knowledge-is-the-source
-
-**The knowledge is the source. These notes are one reading of it.**
-
-A graph or something visual could sit beside the notes or replace them. What a new project receives is derived from the knowledge and not kept as a separate set of templates beside it, so there is one thing to drift and not two. Detail in [outputs.md](outputs.md).
-
 ## Prior art
 
 References the model draws on or resembles. None has been read closely for this project yet.
