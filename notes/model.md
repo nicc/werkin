@@ -2,194 +2,212 @@
 
 A model of how parties who think differently, people or agents, work on the same thing. It is one current statement, rewritten in place when the thinking changes. Changes are reviewed in pull requests and git keeps the history.
 
-Each block has a slug heading, which is how the other notes link to it. Terms are in [GLOSSARY.md](../GLOSSARY.md). A question that is still open cites the bd issue that tracks it. The starting material is in [sources/](../sources/).
+Each idea has a slug heading, which is how the other notes link to it. Terms are in [GLOSSARY.md](../GLOSSARY.md). What each reference says, and where the model departs from it, is in [prior-art.md](prior-art.md). A question that is still open cites the bd issue that tracks it. The starting material is in [sources/](../sources/).
 
 ## The intent
 
-Two parties who think differently cannot hand each other what is in their heads. They work through artifacts both can read. Between people, much of what the work meant could stay in heads and settle slowly. With agents it cannot: some collaborators remember nothing between sessions, and the work moves too fast for an understanding to settle unaided.
+Two parties who think differently cannot hand each other what is in their heads. They work through artifacts both can read, and each builds an understanding from them. Between people who stayed on the same work, much of what the work meant could stay in heads. With agents it cannot: an agent starts each session with only what is written, and it produces faster than a person can read.
 
-The model is for working in that condition. It is a set of blocks that describe what is going on at any moment, not a procedure. In six lines:
+The person is still the one who knows what is wanted. So the work is to write down enough that an agent's understanding lands close each time, and to make a misfit cheap for the person to catch. The model is a set of ideas describing what is going on at any moment in that work, not a procedure. In seven lines:
 
 1. An artifact is a sign for the thing, never the thing.
-2. Each artifact makes some computations cheap and others expensive.
+2. An artifact makes some computations cheap, for a reader who has learned to use it.
 3. Parties differ in what they compute cheaply, so they work through artifacts they share.
 4. Some shared artifacts are given the role of meaning: they say what the thing is and settle disagreements. The rest are readings.
-5. Meaning is found by computing on readings, and once written down it lets more be computed.
-6. All of it drifts, and noticing drift is one more computation.
+5. A written meaning is not yet a shared one. A reading shown back is the evidence that it was understood.
+6. Meaning is found by computing on readings, and once written down it lets more be computed.
+7. All of it drifts, and noticing drift is one more computation.
 
-## The blocks
+## The ideas
 
 ### a-sign-not-the-thing
 
 **An artifact is a sign for the thing. It is not the thing and will not become it.**
 
-The reference is Bergson: the lived thing is an infinity, and a symbolic representation approaches it without arriving. So completeness is not the aim. Every artifact, the code included, leaves most of the thing out.
+The image is Bergson's. Every symbolic account of a thing is a view of it from somewhere, and views are not pieces: no number of them adds up to the thing. So completeness is not the aim of an artifact.
 
-What an artifact leaves out is part of its value. A navigation model of a recording app that ignores the marks a user makes can be searched for dead ends. One that also held every mark, timestamp and transcript segment could not. What it leaves out also limits what may be concluded from it.
+Bergson says this about knowing what a thing is, and he allows that symbols serve practical ends well. In a product, the part his point applies to is what the thing is like to use and what is wanted of it. That part is never fully captured. For the rest, symbols do well enough.
+
+What an artifact leaves out is part of its value. A subway map leaves out distances and streets, and that is why a route can be read off it at a glance. What it leaves out also limits what may be concluded from it: nobody should judge a walk between two stations from the map.
+
+Leaving something out is different from getting it wrong. An artifact is right when what it does keep has the same structure as the thing. A subway map that draws a station on the wrong line is not sparse. It is wrong.
 
 ### an-artifact-makes-some-computations-cheap
 
-**An artifact makes some computations cheap. Choosing an artifact is choosing which.**
+**An artifact makes some computations cheap, for a reader who has learned to use it. Choosing an artifact is choosing which.**
 
-2,310 and 2 × 3 × 5 × 7 × 11 hold the same information. One answers "is it more than 2,000?" at a glance; the other answers "is it divisible by seven?". Larkin and Simon call this informational equivalence without computational equivalence.
+2,310 and 2 × 3 × 5 × 7 × 11 hold the same information. One answers "is it more than 2,000?" at a glance; the other answers "is it divisible by seven?". The distinction is Simon's, worked out by Larkin and Simon: two representations can hold the same information and still differ in what is easy to work out from them.
 
-*Computation* is meant widely. Checking is one. So are perceiving that a transition is awkward, feeling whether an animation is right, searching for a counterexample, executing, and noticing that the wrong problem is being solved.
+So an artifact can be worth making with no new information in it. A chart drawn entirely from the code earns its place if it makes something easy to see that was hard to see in the code.
 
-So an artifact can be worth making with no new information in it. A chart drawn entirely from the code earns its place if it makes a needed computation cheap.
+*Computation* is meant more widely here than in that work. Checking is one computation. So are perceiving that a transition is awkward, feeling whether an animation is right, searching for a counterexample, executing, and noticing that the wrong problem is being solved.
 
-Three questions can be asked of any artifact, and their answers are independent.
+Cheapness is not a property of the artifact alone. It belongs to a use: an artifact, a reader and a question together. A diagram helps only someone who has learned to read that kind of diagram, and only when what it makes easy to see is what they need to see.
 
-| Question | What it turns on |
+Three questions can be asked of any artifact.
+
+| Question | What the answer depends on |
 |---|---|
 | What can it tell apart? | Two states that look the same in an artifact cannot be distinguished by anything computed from it. |
 | What does it cost to use? | The same information can be cheap in one form and expensive in another, and the cost depends on who is computing. |
 | Does it say what matters? | Showing more does not say which differences matter or what should happen. That has to be stated. |
 
-A full execution trace tells apart more than a statechart and is far worse for finding a dead end. The exact version of this is in [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md).
+The three answers are separate: knowing one does not give the others. A full execution trace tells apart more than a statechart does, and it is far worse for finding a dead end. They are linked in one direction, though. An artifact cannot make cheap what it cannot tell apart at all. And leaving things out, which reduces what it can tell apart, is the usual way to make a search cheap. The exact version is in [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md).
 
 ### contexts-artifact-ceremony
 
 **Parties differ in what they can compute cheaply, so they work through artifacts they share.**
 
-A *context* is what a party brings: intent, experience, and the computations it does cheaply. A person can feel whether a design is right. An agent can read a whole codebase in one pass. A model checker can search every state. An artifact is chosen for the context that will compute on it. Moving a problem into another artifact moves it into another context: a different computation on it, and a different mentality about it.
+A *context* is what a party brings: intent, experience, and the computations it does cheaply. A person can feel whether a design is right. An agent can read a whole codebase in one pass. A model checker can search every state of a small model. These abilities are learned and tied to a notation. They are not fixed by the kind of party.
 
-The space where contexts meet meaningfully is the *common ground*, and shared artifacts are what it is made of. Meeting meaningfully means making the right trade-offs: what each artifact loses, and what it costs each side to write and to read. A user story is an example. The product owner writes it in terms of intent, the engineer reads it for an implementation, and one text holds both.
+So an artifact is chosen for whoever will compute on it, and putting a problem into a different artifact can hand it to a different party. A rule written as a table can be checked by a person reading it. The same rule written as a type can be checked by a compiler.
 
-A *ceremony* is how an artifact moves between contexts and how the gap between its readers is repaired. Sprint planning is one. A turn of conversation with an agent is another. The same three parts describe both, which is the reason to think the structure is general.
+*Common ground* is what the parties each take to be shared. A shared artifact is the basis for it: something both can point to. It is not the common ground itself, because two parties who have read the same text have not necessarily understood the same thing.
+
+A shared artifact usually says less than either party needs, and each builds a stricter version of their own from it. A user story is an example. The product owner writes it in terms of intent, the engineer works out an implementation from it, and the story itself commits to less than either of them has in mind.
+
+A *ceremony* is how an artifact moves between contexts, and how each side gets evidence that the other understood it well enough for the purpose. Sprint planning is one. A turn of conversation with an agent is another.
 
 ### meaning-and-readings
 
 **Some shared artifacts are given the role of *meaning*. The rest are *readings*.**
 
-A meaning answers the third question above. It says what the thing is, which differences matter and what should happen. It is the simplest such statement, it refers to no implementation, and when two readings disagree it settles which is wrong. A reading is any other artifact: a labelled diagram, a spec, a test, a lint rule, a prototype, the code. Meaning and readings are all artifacts, and each makes different computations cheap.
+A meaning answers the third question above, "does it say what matters?". It says what the thing is, which differences matter and what should happen. It is the simplest statement that does this, it says what the thing does without saying how it is built, and when two readings disagree it settles which is wrong. A reading is any other artifact: a labelled diagram, a spec, a test, a prototype, the code.
 
-The idea is Conal Elliott's denotational design, as used in generative-morphology (its RFC 001 and principle 7). There the meaning is a mathematical object simpler than the code, and drawing, scheduling, inspecting and counting are each a reading of it.
+Readings relate to the meaning in one of two ways. Some are derived from it and show part of it: a diagram, a table of cases, a panel of controls. Others are the thing the meaning describes, or records of that thing, and they carry more detail than the meaning does: the code, a trace, the running program. The difference matters when checking for drift ([drift-is-the-game](#drift-is-the-game)).
 
-**Being a meaning is a role, not a substance.** In mathematics a meaning is stated in something that is not an implementation. An e-commerce model is stated in words and diagrams, and those are symbolic too. What makes either one a meaning is the role it plays. Projects already do this in plain words: "specs are canonical"; "where the two disagree, the RFC is right and this file is stale".
+The idea comes from Conal Elliott's denotational design, as used in generative-morphology (its RFC 001 and principle 7). In Elliott's method the meaning has to be a mathematical object. Whether two values are the same is defined through it, and laws follow from it. This model uses the word more widely than he does. It also calls a list of invariants or a paragraph of prose a meaning, when that statement plays the same role in a project.
 
-**An algebra helps and is not required.** The media form a gradient of how much can be computed from them: mathematics with laws, then invariants with tests, then worked examples, then definitions in prose. Even at the prose end a stated meaning gives a definition of when two things are the same, a place to settle a disagreement, and a test for drift. mpc-stumbler has no algebra. Its meaning is a list of invariants, each with a test beside it: "Stumble at 0 plays exactly the unstumbled groove"; "the output does not depend on block size".
+**Being a meaning is a role, and the role is held only while it is used.** Projects assign it in plain words: "specs are canonical"; "where the two disagree, the RFC is right and this file is stale". But assigning it is not enough. A document called the specification that nobody consults when two things disagree is not the meaning. Whatever they do consult is.
+
+**How much a meaning can do depends on how precisely it is stated.**
+
+- Mathematics with laws defines sameness for every case.
+- Invariants with tests name particular things that must hold. They say nothing about the rest, so the code decides it. mpc-stumbler's meaning is a list of this kind: "Stumble at 0 plays exactly the unstumbled groove".
+- Prose gives a place to argue from. A useful test for a meaning written in prose: could someone act correctly from it without reading the code?
+
+A loosely stated meaning settles a question only once someone has interpreted it. An agent interprets it again in every session, and may interpret it differently each time. So precision matters more with agents than it did between people. Other shared artifacts can say less than either party needs. The meaning is the one that cannot, because disagreements are taken to it.
 
 ### few-meanings-or-many
 
 **A project can have more than one meaning. How many is a trade-off.**
 
-Take a mark in a recording app. A product principle says why marks exist. The recorded data says when someone tapped. A grouping rule says which marks belong to one moment. The person listening says whether the moment caught what mattered. No single artifact is authoritative for all four.
+Take the total shown at an online checkout. The catalogue says what each item costs. A pricing policy says which discounts apply. The tax rules say what must be added. The customer says whether the total is what they expected. No single artifact is authoritative for all four.
 
-- **Too few.** One statement is written in one sign system, and every sign system has limits. A statechart cannot say how a gesture should feel, and prose cannot be searched for dead ends. Whatever the one meaning cannot say, the readings end up deciding, and nothing checks them.
-- **Too many.** Several meanings triangulate the thing better. But meaning spread over many artifacts is easy to overlook, nobody holds all of it, and two meanings that overlap can contradict each other with nothing above them to settle it. An agent meets this first, because it knows only the ones it was pointed at.
+- **Too few.** One statement is written in one notation, and every notation has limits. A statechart cannot say how a gesture should feel, and prose cannot be searched for dead ends. Whatever the one meaning cannot say, the readings end up deciding, and nothing checks them.
+- **Too many.** Several meanings describe the thing better between them. But meaning spread over many artifacts is easy to overlook, and two meanings can contradict each other with nothing above them to settle it. An agent meets this first, because it knows only the meanings it was pointed at.
 
 What keeps several workable:
 
-- **One authority per question.** Each meaning says what it is authoritative for. What has to be kept is one place that settles any given question, not one meaning.
-- **Overlaps are stated.** Where two meanings speak about the same thing, one is named as winning or the two are reconciled.
-- **A short index** says which meaning answers what, small enough to read at the start of every session.
+- **Each meaning says what it is authoritative for.** The aim is that any one question has one place that settles it.
+- **Overlaps are found, not planned.** That aim cannot be fully arranged in advance. Two meanings overlap wherever what one says limits what the other can say, and this is rarely visible until they give different answers to the same question. So what is needed is a habit for that moment: write down how the two relate.
+- **There are several ways two meanings can relate.** One wins. The two are reconciled. One is translated into the other's terms. They are declared unconnected. Or the disagreement is left open on purpose, with a note of what to do on meeting it. A disagreement between two meanings is information about what is wanted, and settling it by rule too early throws that away.
+- **A short index** says which meaning answers what. It has to be small enough to read at the start of every session.
 - **An artifact that is authoritative for nothing is a reading**, however useful it is.
 
-The nearest existing practice is domain-driven design's bounded contexts with a context map.
+The nearest existing practices are domain-driven design's context map and the ViewPoints work on living with inconsistency. Both rely on people who remember, and who restore consistency by talking to each other. Here the written statements of authority and the index have to do that job.
 
 ### the-meaning-has-to-be-written-down
 
-**Between people the meaning could stay in heads. With agents it has to be an artifact.**
+**With agents the meaning has to be written down. Writing it down does not yet share it.**
 
-People communicated through readings and let the meaning emerge through the process. That worked because people remember and the process was slow. Naur described it: the theory of a program lives in the heads of those who built it. With agents neither condition holds. Some collaborators have no memory between sessions, and the ceremony is too fast for an understanding to settle unaided. Whatever part of the meaning is not written down is rebuilt, differently, each time.
+Between people the meaning could stay in heads, for as long as the same people stayed. Naur described this arrangement and how it fails. The theory of a program lives in the people who built it, and in his cases newcomers who were handed full documentation still got it wrong. He concluded that the theory cannot be written down. This model accepts his description and not his conclusion, because with agents there is no alternative. An agent is that newcomer in every session, so whatever can be written has to be.
 
-Writing it down is not the same as knowing it first. A meaning is still found gradually ([finding-and-using-meaning](#finding-and-using-meaning)). What changes is that it cannot stay tacit while it is being found. Each piece is written down when it is found, rough and provisional if need be, and revised as it moves.
+Writing a meaning down does not transfer an understanding. Nobody receives an understanding from a text. Each reader builds their own from it. What a more precise text does is make those understandings come out closer together, whether they belong to different readers or to one agent in different sessions. That is the whole of what writing achieves, and it is enough to be worth doing.
 
-A written meaning is also worth more than a tacit one, because more can be computed from it. Readings can be derived from it, checked against it and compared through it.
+A written meaning also does not carry everything. It says what the thing is. It does not say why each part of the code is as it is. Where that remainder is kept is open (werkin-gus).
+
+A written meaning is not yet a shared one. It is shared when there is evidence that it was understood. The evidence is a reading derived from it and shown back, which the person can accept or reject. Between people that evidence came cheaply, as a by-product of working side by side. With an agent it has to be asked for.
+
+Writing it down is also not the same as knowing it first. A meaning is still found gradually ([finding-and-using-meaning](#finding-and-using-meaning)). What changes is that it cannot stay unwritten while it is being found. Each piece is written down when it is found, rough and provisional if need be, and revised as the understanding moves.
 
 ### finding-and-using-meaning
 
 **Meaning is found by computing on readings, and a written meaning lets more be computed. The two run together.**
 
-The loop: make a reading, compute on it (often by looking), notice something, write it into the meaning, then derive and check from there. Four forms it has taken:
+The loop goes like this. Make a reading, with some expectation of what it will show. Look at it. Notice where it differs from the expectation. Write what that shows into the meaning. Then derive new readings from the meaning and check them against it. The expectation matters: without one there is nothing to be surprised by. Four forms the loop has taken:
 
-- **Rough readings, to find a language.** synesthetica found its visual language by climbing from Unicode to SVG to Canvas to WebGL. The low fidelity was deliberate. A rough reading cannot be judged on its surface, so attention stays on what it says. The purpose was to find a language, not to save effort.
-- **A second pass.** generative-morphology started without its algebra and got it on a second pass through the same design.
-- **A reading that shows what to ask.** In one project a model checker found several violations of stated promises, but a state with no way out was seen on a chart drawn from the same model. Nobody had thought to ask the checker. The chart led to a new promise, and the model gained a check.
+- **Rough readings, to find a language.** synesthetica found its visual language by climbing from Unicode to SVG to Canvas to WebGL. The low fidelity was deliberate. A rough reading cannot be judged on its surface, so attention stays on what it says.
+- **A second pass.** generative-morphology's first design was written without an algebra. Working through that design showed what the algebra should be, and the design was then redone from it. The first design was the reading.
+- **A reading that shows what to ask.** In one project a model checker found several violations of stated promises, but a state with no way out was seen on a chart drawn from the same model. Nobody had thought to ask the checker about it. The chart led to a new promise, and the model gained a check.
 - **A reading to play with.** A jig is a panel in the browser for dialling in values by feel. It is for finding out what is wanted, including the part that will never go into words ([RFC 001](../rfcs/rfc_001_what_makes_a_good_jig.md), werkin-afw).
 
-A reading can also change what is wanted, not only reveal it. The thing is partly made through its readings.
+A reading can also change what is wanted, not only reveal it. The thing is partly made through its readings, so "found" is partly "invented". That raises a question: if what is wanted moves, what is the change judged against? The answer is that what a person values changes far more slowly than what they want from one piece of work. The slower thing is what lets them judge the faster one.
 
-At any moment a project holds meaning in three states: written down and computed from, being found through readings, and not yet noticed. Working with agents means moving between them many times an hour. generative-morphology's "Meaning before representation" is a rule for the first state, not a rule about the order of a whole project.
+At any moment a project holds meaning in three states: written down and computed from, being found through readings, and not yet noticed. Working with agents means moving between these many times an hour. generative-morphology's principle "Meaning before representation" applies to the part that is already written down. It is not a rule about the order of a whole project.
 
 ### drift-is-the-game
 
 **Artifacts move apart from the thing and from each other. The work is noticing it cheaply, not preventing it.**
 
-Drift is the default state: the lived thing keeps moving and the symbols stay still. Noticing it is a computation like any other, so it needs artifacts that make it cheap.
+Drift is the default state: the lived thing keeps moving and the symbols stay still. Noticing drift is a computation like any other. So it needs an artifact that makes it cheap, and something that prompts it.
 
-It has two directions, and each is noticed by a different context.
+Drift has two directions, and each is noticed by a different party.
 
-- **Intent against meaning.** Does the meaning still say what is wanted? Only a person can tell, through readings made for perception: a chart, a prototype, a jig, the running thing.
-- **Meaning against readings.** Does each reading say what the meaning says? Machines check this where the form of the reading allows: types, static analysis, fitness functions, property tests.
+- **Intent against meaning.** Does the meaning still say what is wanted? Only a person can tell, through readings made for perception: a chart, a prototype, a jig, the running program.
+- **Meaning against readings.** Does each reading say what the meaning says? Machines check this where the form of the reading allows: types, static analysis, property tests.
 
 What follows:
 
-- **Either side can be wrong.** The meaning settles a disagreement between two readings. It does not settle one between itself and what is wanted. When a reading shows that the meaning is stale, the meaning is changed on purpose and the readings follow it again. A reading never overrules it silently.
-- **A test for drift.** A reading that shows a difference the meaning does not contain has drifted. generative-morphology's version: "an observation that can tell apart two values with the same meaning is a bug in the abstraction". It matters most for a reading made for a person, because what they feel in it then says nothing about the meaning. The test is necessary and not sufficient: a reading that shows nothing passes it, so a reading also has to show what the meaning says it should ([RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md)). Comparing readings with each other is open (werkin-a1n).
-- **The cost of a check belongs to the meaning and the reading together.** The meaning says what there is to check, and the form of the reading sets what checking costs. generative-morphology keeps its structures as plain data because data "can be compared, generated by fast-check, and shown in an inspector". Behaviour-driven development is the cautionary case: its check on the person's side was reading prose specifications, which is dull, so people stopped.
-- **The regress stops somewhere.** A check is itself a reading that could be wrong. It stops at a reference reading shaped so closely like the meaning that checking it is trivial, at agreement between two independent readings, or at a person looking.
-- **Independence can be in the judgment.** A statechart generated from code can expose a flaw in that code, because the person looking brings their own expectation to it.
+- **Either side can be wrong.** The meaning settles a disagreement between two readings. It does not settle a disagreement between itself and what is wanted. When a reading shows that the meaning is out of date, the meaning is changed on purpose and the readings then follow it again. A reading never overrules the meaning silently.
+- **A reading should not show a difference the meaning does not make.** Suppose the meaning says two baskets holding the same items are the same basket, and a summary page shows them differently because it lists items in the order they were added. Either the page has drifted, or the order matters and the meaning should say so. Both are worth finding out. This matters most for a reading that a person judges by feel: if it can show something the meaning does not decide, what they feel about it tells them nothing about the meaning.
+- **That test has two limits.** It applies only to readings derived from the meaning. The code and a trace always carry more detail than the meaning does, and that is not drift. And passing it is not enough on its own, since a blank page shows no differences at all. The exact version is in [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md). How to compare two readings with each other is open (werkin-a1n).
+- **The cost of a check belongs to the meaning and the reading together.** The meaning says what there is to check, and the form of the reading sets what checking costs. So choosing a form for a reading is partly choosing how cheaply it can be checked. generative-morphology keeps its structures as plain data because data "can be compared, generated by fast-check, and shown in an inspector".
+- **A check needs a trigger as well as a low cost.** Machine checks last because something runs them on every change. A person's check lapses unless something puts it in front of them, in a place where they already work.
+- **A check written from the thing it checks agrees with it by construction.** Behaviour-driven development is the cautionary case. Its scenarios were meant to record a conversation held before the code was written. Many teams kept the scenarios, dropped the conversation and wrote the scenarios after the code. An agent that writes the meaning, the code and the tests in one turn does the same thing. When they agree, that is one author agreeing with itself.
+- **Independence can come from the person looking.** This is the way out of the previous point. A chart generated from the code agrees with the code, but the person looking at it brings their own expectation, and the chart can contradict that.
+- **The chain of checks stops somewhere.** A check is itself a reading that could be wrong, so it could be checked too. This stops in one of three places: at a reference reading shaped so much like the meaning that checking it is trivial, at agreement between readings made by separate routes, or at a person looking.
 
 ### agents-change-the-ceremony
 
-**With an agent the parts are the same as between people. The ceremony and the cost of an artifact are different.**
+**With an agent the parts are the same as between people. What changes is who pays.**
 
-Between people, the mindsets a problem needs (design, review, specialist views) are split across heads, so the work is sequenced and the sequence is orchestrated. An agent holds more of them at once, so less of the line is needed. Reviews and specialist passes still happen, mostly inside the agent's turn. Ceremony is now close to free and continuous.
+Between people, the mindsets a problem needs (design, review, specialist views) are split across heads. So the work is arranged in a sequence, and someone orchestrates the sequence. An agent holds more of those mindsets at once, so less of the work has to be arranged that way. Reviews and specialist passes still happen, mostly inside the agent's turn.
 
-Artifacts are cheap too. A reading can be made for the question being asked now, looked at for thirty seconds and thrown away. Three things follow.
+Producing is now close to free, and that saving is on the agent's side. Reading and understanding are not free, and that cost is on the person's side, where there is now more to read. The person's attention is what the arrangement runs on. It is also where a check gets skipped.
 
-- **The durable investment is often the ability to produce a reading again**, not the reading: stable ids that let readings refer to the same things, deterministic replay, structured data, reusable generators, recorded examples.
+Because producing is cheap, a reading can be made for the question being asked now, looked at for thirty seconds and thrown away. Three things follow.
+
+- **The durable investment is often the ability to produce a reading again**, not the reading itself: stable ids that let readings refer to the same things, deterministic replay, structured data, reusable generators, recorded examples.
 - **Whether to keep an artifact depends on how stable the knowledge in it is** and what it would cost to recover, not on its medium. A spec can hold yesterday's misunderstanding as firmly as code can.
-- **Recognising which artifact would unlock a problem is worth more** than being able to produce it.
+- **Choosing the reading is now the skill, because making it is cheap.** The measure for the choice is the person's attention. A reading is worth making when it saves the person more attention than it costs them to read.
 
-Two parts are not worked out.
+Two parts of this are not worked out.
 
-- **Consensus is a casualty, and that cuts both ways** (werkin-ynj). Consensus can be slow and ineffective, so losing the need for it is partly a gain. But shared intent, and a check that it is still shared, matters, and ceremonies between people supplied it.
-- **The two readers are not alike** (werkin-gus). For a person an artifact supplements their context. For an agent it more or less is the context, rebuilt each time.
+- **What supplies the check that intent is still shared** (werkin-ynj). Ceremonies between people were slow partly because they aimed at agreement, and it is tempting to say that consensus is what agents take away. But cooperation between unlike parties does not depend on consensus, and losing slow consensus-making is partly a gain. What working side by side did supply was a cheap, continuous check that intent was still shared. With an agent that check has to be asked for. What form it should take, and how often, is open.
+- **The two readers are not alike** (werkin-gus). For a person an artifact supplements what they already know. For an agent it more or less is the context, rebuilt each time. An agent can check a reading against a written meaning. It cannot check the meaning against what is wanted.
 
-## Using the blocks
+## In use
 
 ### the-first-conversation
 
-**A project's first conversation is about which computations it needs to be cheap, because the answer shapes what is built.**
+**A project's first conversation is about which computations it needs to be cheap, and for whom, because the answer shapes what is built.**
 
-Three questions have come up in every project so far, and a project needs an answer to each. Together the answers are its *checking strategy*. What decides them, and whether the list is complete, is open (werkin-sh2).
+Three questions have come up in every project so far, and a project needs an answer to each. Together the answers are its *checking strategy*. The answers listed are the ones used so far, not a complete set. What decides between them, and whether there are more than three questions, is open (werkin-sh2).
 
-1. **How will the meaning be found?** For design-led work, by developing a language through low-fidelity readings ([finding-and-using-meaning](#finding-and-using-meaning)).
-2. **How will a machine check readings against the meaning?** By structure. Can the problem be put in a form that is easy to verify? Can it be an algebra? Are there laws, and will they be property-tested?
-3. **How will a person check the meaning against what they want?** With readings to perceive and play with, often a jig. Where the thing responds to live input, a person cannot play it and adjust it at once, so input is recorded and replayed.
+1. **How will the meaning be found?** An answer names the readings the project will use to find it.
+   - *Rough readings raised in steps*, when the work is design-led and the words for it do not exist yet (synesthetica).
+   - *A design pass, then a second pass that states it formally*, when the structure is only visible after a first attempt (generative-morphology).
+   - *Written down at the start*, when the domain already supplies it.
+2. **How will a machine check readings against the meaning?** An answer names the form the meaning and the readings will take so that a machine can compare them.
+   - *An algebra with laws*, tested by property tests. This is the strongest.
+   - *Invariants*, each with a test beside it.
+   - *Types and lint rules* that enforce structure.
+3. **How will a person check the meaning against what they want, and what will prompt them to?** An answer names what the person will look at or play with, and when.
+   - *The running program.* This is the simplest reading: use it and see whether it does what was wanted. It is enough when that can be judged by using it once.
+   - *Before-and-after captures*, such as screenshots, when the question is what a change did.
+   - *A jig*, when the result depends on values that have to be dialled in by feel. The person then needs the controls in front of them, not a rebuild for every guess.
+   - *Recorded input, replayed*, when the thing responds to live input. A person cannot play it and adjust it at the same time.
+   - The prompt is usually a rule about when a change counts as done: someone has looked at it or listened to it.
 
-Several practices that are costly to add later are preconditions of an answer, not independent choices. Replay needs determinism. Laws need a written meaning. Pointing at a structure needs stable ids. So the early practices follow from this conversation.
+Several practices that are costly to add later are preconditions of an answer, not independent choices. Replay needs determinism. Laws need a written meaning. Pointing at a structure needs stable ids. Checking against a meaning that refers to the past needs the past recorded. So the early practices follow from this conversation.
 
-The same conversation recurs at every size of work, as five questions. What can I not see? What artifact would make it obvious? What does that artifact leave out? How will I know when it disagrees with the thing or with another artifact? Should it be kept, regenerated or thrown away?
+The same conversation recurs at every size of work, as five questions. What can I not see? What artifact would make it obvious, and to whom? What does that artifact leave out? How will I know when it disagrees with the thing or with another artifact? Should it be kept, regenerated or thrown away?
 
 ## Prior art
 
-References the model draws on or resembles. None has been read closely for this project yet.
-
-| Reference | Bears on |
-|---|---|
-| Bergson, lived versus symbolic | [a-sign-not-the-thing](#a-sign-not-the-thing). |
-| Peirce, the sign triad; Korzybski, map and territory | One sign, several interpretants. |
-| Cheng Lou, a higher-dimensional object seen through rotating projections | [a-sign-not-the-thing](#a-sign-not-the-thing). Amended here: the object is partly made through its projections. |
-| Larkin and Simon, "Why a Diagram is (Sometimes) Worth Ten Thousand Words" (1987) | [an-artifact-makes-some-computations-cheap](#an-artifact-makes-some-computations-cheap): informational against computational equivalence. |
-| Shannon, the lattice of information; Hunt, Sands and Stucki (POPL 2023) | Ordering artifacts by what they can tell apart. [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md). |
-| Abadi and Lamport, refinement mappings (1991) | That a detailed reading satisfies a meaning has to be established by a mapping, not assumed. |
-| Star and Griesemer, boundary objects (1989) | [contexts-artifact-ceremony](#contexts-artifact-ceremony): artifacts flexible enough for each community, robust enough to keep one identity. |
-| Galison, trading zones | The pidgin that forms between contexts. |
-| Clark, common ground | [contexts-artifact-ceremony](#contexts-artifact-ceremony): the source of the name. |
-| Elliott, denotational design | [meaning-and-readings](#meaning-and-readings). In use in generative-morphology. |
-| Alloy, TLA+, Quint | Lightweight formal models as meanings, and as artifacts that make search cheap. |
-| Evans, domain-driven design | [few-meanings-or-many](#few-meanings-or-many): bounded contexts and the context map. Also the domain model as a meaning with no algebra. |
-| Finkelstein et al., ViewPoints (1994) | [few-meanings-or-many](#few-meanings-or-many): overlapping, partial, sometimes contradictory specifications in different notations. |
-| Naur, "Programming as Theory Building" | [the-meaning-has-to-be-written-down](#the-meaning-has-to-be-written-down): the theory lives in heads. |
-| Victor, explorable explanations, "Up and Down the Ladder of Abstraction" | [finding-and-using-meaning](#finding-and-using-meaning): readings for discovery. |
-| Schön, *The Reflective Practitioner* | [finding-and-using-meaning](#finding-and-using-meaning): "conversation with the materials". |
-| Specification by Example, BDD | [drift-is-the-game](#drift-is-the-game): the cautionary case. |
-| Lenses (bidirectional transformations), compiler IRs | Formal versions of two artifacts kept consistent. |
-| Ford, Parsons, Kua, fitness functions | Architecture as executable checks. |
+Every reference has been read. [prior-art.md](prior-art.md) records what each one says, how it was read, and where the model departs from it, with a table by idea at the top.
 
 ## Open threads
 
-`bd ready` is the current list. As of this revision: what makes a good jig (werkin-afw, RFC 001); the formal account (RFC 002) and equality across readings (werkin-a1n); what remains of the first conversation (werkin-sh2); consensus (werkin-ynj); asymmetry (werkin-gus).
+`bd ready` is the current list. As of this revision: what makes a good jig (werkin-afw, RFC 001); the formal account (werkin-lde, RFC 002) and equality across readings (werkin-a1n); what remains of the first conversation (werkin-sh2); the check that intent is still shared (werkin-ynj); the two readers (werkin-gus); whether the model selects practices (werkin-l7u).

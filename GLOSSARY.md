@@ -10,6 +10,8 @@ Terms as we use them in this project. Alphabetical. A new term is added here in 
 
 **Artifact**, **meaning** and **reading**. An artifact is anything more than one context can read. A meaning is an artifact given the role of saying what the thing is. A reading is any other artifact. The lived thing is none of these and is never held by any of them.
 
+**Written** and **shared**. A meaning that has been written down is not yet shared. It is shared when there is evidence that it was understood.
+
 **Computation** and **checking**. Checking is one computation among many.
 
 **Jig** and **reading**. A jig is one example of a reading. It is not a name for readings in general.
@@ -22,17 +24,17 @@ Terms as we use them in this project. Alphabetical. A new term is added here in 
 
 **candidate** — a practice worth trying that has not been decided on for new projects. (Distinguish from **rule**.)
 
-**ceremony** — how an artifact is moved between contexts and the gap between its readers is repaired. Sprint planning is one; a turn of conversation with an agent is another. Between people a ceremony also produced consensus; what is gained and lost without that is open (werkin-ynj).
+**ceremony** — how an artifact is moved between contexts and how each side gets evidence that the other understood it well enough for the purpose. Sprint planning is one; a turn of conversation with an agent is another. Between people that evidence came as a by-product of working side by side; what supplies it with an agent is open (werkin-ynj).
 
 **checker** — whatever notices drift in one direction. Machines check readings against a meaning (types, lint, property tests). Only a person can check a meaning against what is wanted, through readings made for perception.
 
 **checking strategy** — a project's answers to three questions: how the meaning is found, how a machine checks readings against it, and how a person checks it against what they want. Part of the first conversation in a project, because it shapes what is built. See [model.md](notes/model.md#the-first-conversation).
 
-**common ground** — the space where contexts meet meaningfully. Shared artifacts are what it is made of. Herbert Clark's term.
+**common ground** — what the parties each take to be shared. A shared artifact is the basis for it, not the common ground itself: reading the same text is not understanding the same thing. The notion is Stalnaker's; the account of how it is built up is Clark's.
 
-**computation** — any operation a party performs on an artifact: checking, perceiving, feeling whether something is right, searching, executing, inferring. An artifact makes some computations cheap and others expensive, and parties differ in which they do cheaply. See [model.md](notes/model.md#an-artifact-makes-some-computations-cheap).
+**computation** — any operation a party performs on an artifact: checking, perceiving, feeling whether something is right, searching, executing, inferring. An artifact makes some computations cheap and others expensive, for a reader who has learned to use it, and parties differ in which they do cheaply. See [model.md](notes/model.md#an-artifact-makes-some-computations-cheap).
 
-**context** — what one party brings to the work: intent, experience, knowledge, and the computations it does cheaply. A person, a role, an agent and a program each have one.
+**context** — what one party brings to the work: intent, experience, knowledge, and the computations it does cheaply, which are learned and tied to a notation. A person, a role, an agent and a program each have one. (Not Evans's "bounded context", which is the setting that fixes what a term means.)
 
 **cue** — the situation in a project that makes a practice relevant.
 
@@ -40,11 +42,11 @@ Terms as we use them in this project. Alphabetical. A new term is added here in 
 
 **jig** — a panel in the browser for dialling in the experience by feel: default settings, distributions, ranges. A reading made for finding out what is wanted. (Matches generative-morphology's glossary: "the dev-time control panel and what it drives".) See [RFC 001](rfcs/rfc_001_what_makes_a_good_jig.md).
 
-**meaning** — an artifact given the role of saying what the thing is: the simplest statement, with no reference to an implementation, that wins when readings disagree. From Elliott's denotational design by way of generative-morphology principle 7. With an algebra it has laws that can be tested; without one it is still written down. A project can have several, each authoritative for different questions. See [model.md](notes/model.md#meaning-and-readings).
+**meaning** — an artifact given the role of saying what the thing is: the simplest statement, saying nothing about how the level below it is built, that wins when readings disagree. The role is held only while questions are in fact settled there. From Elliott's denotational design by way of generative-morphology principle 7; Elliott requires mathematics, and using the word for invariants or prose is this model's extension. How much a meaning can do depends on how precisely it is stated. A project can have several, each authoritative for different questions. See [model.md](notes/model.md#meaning-and-readings).
 
 **practice** — an approach from one of the source projects, stated as a rule, with where it was seen. The unit of [notes/practices.md](notes/practices.md). Each is a *rule* or a *candidate*.
 
-**reading** — any shared artifact that is not a meaning: a labelled diagram, a spec, a lint rule, a test, a jig, the code. Chosen for the computations it makes cheap. Readings are how a meaning is found, and once it is written down they are derived from it and checked against it.
+**reading** — any shared artifact that is not a meaning: a labelled diagram, a spec, a lint rule, a test, a jig, the code. Chosen for the computations it makes cheap. Some readings are derived from the meaning and show part of it; others, such as the code, are what it is the meaning of and carry more than it does. Readings are how a meaning is found, and a reading shown back is the evidence that a written meaning was understood.
 
 **rule** — a practice carried into a new project where its cue applies. It is a rule in the sense the source projects use: a violation must be explicit, intentional and justified. (Distinguish from **candidate**.)
 
