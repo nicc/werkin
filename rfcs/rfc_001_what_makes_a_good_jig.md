@@ -5,7 +5,7 @@ Date: 2026-12-10
 
 ### Related
 
-- [model.md](../notes/model.md): jig-is-narrow, checkability-belongs-to-the-pair, the-checking-strategy-comes-first
+- [model.md](../notes/model.md): finding-and-using-meaning, drift-is-the-game, the-first-conversation
 - [practices.md](../notes/practices.md): form-affecting-values-live-in-the-jig, settled-controls-leave-the-jig, replay-beside-the-jig, determinism-by-seed
 - bd: werkin-afw
 
@@ -170,7 +170,7 @@ Not decided: where the shown and hidden state is kept so that it survives a relo
 ## What acceptance would change
 
 - [practices.md](../notes/practices.md): the brief becomes one group of rules. It absorbs form-affecting-values-live-in-the-jig, settled-controls-leave-the-jig and replay-beside-the-jig.
-- [model.md](../notes/model.md): one sentence under jig-is-narrow (some of the intent reaches the work as values a person set, not as anything stated), and the person-side bullet in drift-is-the-game stops describing the jig only as a checker. Nothing else. The model is not asked to account for the jig further.
+- [model.md](../notes/model.md): nothing more than it already says. finding-and-using-meaning gives the jig as a reading for finding out what is wanted, including the part that will never go into words. Nothing else. The model is not asked to account for the jig further.
 - [GLOSSARY.md](../GLOSSARY.md): lever.
 - This RFC: marked Accepted and left as the record of the reasoning.
 

@@ -43,7 +43,7 @@ The scaffold has been applied once already, by hand: mpc-stumbler was set up on 
 |---|---|
 | Carried over unchanged | RFC lifecycle and header; one concern per RFC; specs canonical; principle format and numbering; propose before building; plain register; bd for work and memory; the PR review loop |
 | Kept, with the words changed to the domain | "what someone looking at the work will see" became "what someone playing the instrument will hear or do"; "botanical words keep their botanical sense" became "musical words keep their musical sense"; "Look at it" became "Listen to it"; a learning records "what we heard or saw", with tempo and device beside seed and parameters |
-| Weakened | Meaning and laws became invariants, each with the test that checks it. The section and its order-of-work rule went; the idea stayed in a form that needs no algebra ([model.md](model.md#every-project-chooses-a-meaning)) |
+| Weakened | Meaning and laws became invariants, each with the test that checks it. The section and its order-of-work rule went; the idea stayed in a form that needs no algebra ([model.md](model.md#meaning-and-readings)) |
 | Added for this project | Platform rules (facts about the host, dated and sourced, marked where unverified); an "Experience before design" ground rule and a "player's experience" RFC section; an exception to "breaking changes are fine" once saved projects exist |
 | Left empty on purpose | Principles ("None adopted yet", candidates in bd); central glossary words listed as "not yet defined"; a "Planned, not set up" section naming the jig, the gates and the lint rules as absent |
 

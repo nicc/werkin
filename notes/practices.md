@@ -35,7 +35,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** A glossary term that names a structure is shown in a labelled diagram in the glossary. Two sets: the thing as it is seen, and the thing as the model composes it. One diagram showing several terms and how they nest is preferred to one per term. Diagrams are in the register of the work, with clarity first. A definition and its diagram change in the same commit. Reason given: "A structure described only in words gets read differently by each of us."
 **Seen in.** GM principle 8, `GLOSSARY.md` (Diagrams), `docs/diagrams/`; SYN `docs/vocabulary/chords/` (one SVG per chord shape, with an interactive page).
-**Serves.** [one-meaning-several-readings](model.md#one-meaning-several-readings); [drift-is-the-game](model.md#drift-is-the-game), intent side.
+**Serves.** [meaning-and-readings](model.md#meaning-and-readings); [drift-is-the-game](model.md#drift-is-the-game), intent side.
 **Cue.** A structural term has been explained in prose more than once and is still read differently.
 **Varies.** GM enforces it in PR review; SYN does it for the chord vocabulary only.
 
@@ -43,7 +43,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** Show the same content more than one way so that both parties have something to point at. "We'll build intermediate structures purely to have shared vocabulary to point at." A secondary representation says that it is secondary and which one wins when they disagree.
 **Seen in.** GM principle 6; GM `docs/growth-algebra.md` (the laws of RFC 002 as figures, plain words and "what it gives the work", headed as a reading aid that "adds nothing to the RFC and is not canonical"); SYN `lenses/README.md` (ASCII diagram, then SVG snapshot, then metrics, for one lens).
-**Serves.** [one-meaning-several-readings](model.md#one-meaning-several-readings).
+**Serves.** [meaning-and-readings](model.md#meaning-and-readings).
 **Cue.** A formal statement is correct and one of us cannot yet use it.
 
 ## Deciding
@@ -82,7 +82,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** Conal Elliott's denotational design. For each type, state a meaning (a mathematical object simpler than the code), a meaning function onto it, and each operation by what it does to the meaning. Two values are equal when their meanings are. Laws are derived from the meaning and tested with property tests over generated inputs, never assumed. Equations that look as if they should hold and do not are recorded with their smallest counterexample and a test that expects failure. A convention filling a gap ("in canonical order", "drawn once") is a sign the meaning was never stated. Representation is plain data with an evaluator, so it can be compared, generated and inspected.
 **Seen in.** GM principle 7, `rfcs/rfc_001_meaning_first.md`, `rfcs/README.md` (Order of work), `src/testing/laws.ts`.
-**Serves.** [one-meaning-several-readings](model.md#one-meaning-several-readings).
+**Serves.** [meaning-and-readings](model.md#meaning-and-readings).
 **Cue.** The domain has things that combine, and behaviour is being hoped for that could be a law.
 **Varies.** Weakened in MPC to "state the invariants the design must hold, each with the test that checks it": the same idea without an algebra. GM itself reached its algebra on a second pass, so "before" describes the order within a design once a meaning exists, not the order in which the project found one.
 
@@ -164,7 +164,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** By default a jig lets a control be hidden once its value is settled. The value is kept and the control can be brought back and changed again. The purpose is to limit how much is in front of the person at one time. "Deprecate" is the wrong word for it (Nic, 2026-12-10).
 **Seen in.** Not built yet; approved by Nic 2026-12-10. The need is from MCN, which reached about 200 controls. Its panel groups them into folders that start closed (`src/dev/panel.ts`) and has no way to put a settled one away.
-**Serves.** [finding-and-using-meaning](model.md#finding-and-using-meaning): keeps the intent-side check cheap as the project grows.
+**Serves.** [finding-and-using-meaning](model.md#finding-and-using-meaning): keeps a reading made for discovery usable as the project grows.
 **Cue.** A value has been tuned and left alone for a while; the panel needs scrolling.
 
 ### replay-beside-the-jig
@@ -178,7 +178,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** Every stage of the pipeline is visible to both parties, not only the final output. Feedback has an unambiguous channel: point at a specific structure, not describe it in words. That needs stable ids and provenance on what is generated. "We invest in tooling for this when the alternative is guessing what the other means."
 **Seen in.** GM principles 2 and 6, `CLAUDE.md` (stable ids); SYN `CLAUDE.md` (entity ids stable).
-**Serves.** [one-meaning-several-readings](model.md#one-meaning-several-readings); [drift-is-the-game](model.md#drift-is-the-game), intent side.
+**Serves.** [meaning-and-readings](model.md#meaning-and-readings); [drift-is-the-game](model.md#drift-is-the-game), intent side.
 **Cue.** Feedback is being given as "the third one from the left, sort of".
 
 ### determinism-by-seed
