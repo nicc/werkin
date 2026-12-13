@@ -28,9 +28,20 @@ The image is Bergson's. Every symbolic account of a thing is a view of it from s
 
 Bergson says this about knowing what a thing is, and he allows that symbols serve practical ends well. In a product, the part his point applies to is what the thing is like to use and what is wanted of it. That part is never fully captured. For the rest, symbols do well enough.
 
-What an artifact leaves out is part of its value. A subway map leaves out distances and streets, and that is why a route can be read off it at a glance. What it leaves out also limits what may be concluded from it: nobody should judge a walk between two stations from the map.
+What an artifact leaves out is part of its value. A subway map keeps the lines, the order of the stations and where to change. It leaves out the streets, and it does not keep distance or direction: the stations are spaced evenly and the lines are straightened. That is why a route can be read off it at a glance.
 
 Leaving something out is different from getting it wrong. An artifact is right when what it does keep has the same structure as the thing. A subway map that draws a station on the wrong line is not sparse. It is wrong.
+
+What an artifact leaves out limits what may be concluded from it, but only for a reader who can tell what was left out. The subway map shows this. It does not keep distance, yet it has to draw its stations some distance apart, so it shows distances that mean nothing. A reader has to know which features of an artifact carry something and which are only how it was drawn. Riders do not always know. In a study of journeys on the London Underground, the route people chose responded about twice as strongly to distance on the map as to travel time.
+
+Things are left out for two different reasons, and the two ask opposite things of a reader.
+
+- **Because they do not matter to the question.** The streets on a subway map are left out this way. The reader is meant to conclude nothing about them.
+- **Because the reader is expected to supply them.** Directions that say "turn left at the church" leave out everything a person walking that street will see for themselves. The reader is meant to fill the gap.
+
+The second kind works only when the writer and the reader share what is needed to fill the gap. Amy Hempel, whose stories are built on this kind of omission, says she writes for "people who don't need it all spelled out because they know it". She also reports what happens when a reader fills a gap without knowing it. Some reviewers of one story wrote of "the widowed father" and others of "the divorced father". The story never mentions the mother. Neither group reported a gap. Each reported a fact.
+
+So a gap is safe when the reader can see it is a gap, or when the reader already holds what fills it. What this means for a meaning written for an agent is in [the-meaning-has-to-be-written-down](#the-meaning-has-to-be-written-down).
 
 ### an-artifact-makes-some-computations-cheap
 
@@ -116,6 +127,8 @@ Between people the meaning could stay in heads, for as long as the same people s
 Writing a meaning down does not transfer an understanding. Nobody receives an understanding from a text. Each reader builds their own from it. What a more precise text does is make those understandings come out closer together, whether they belong to different readers or to one agent in different sessions. That is the whole of what writing achieves, and it is enough to be worth doing.
 
 A written meaning also does not carry everything. It says what the thing is. It does not say why each part of the code is as it is. Where that remainder is kept is open (werkin-gus).
+
+Every written meaning is silent about most things, and a reader cannot tell from the silence alone what kind it is ([a-sign-not-the-thing](#a-sign-not-the-thing)). It may be something that does not matter, something the writer assumed the reader knows, or something nobody has decided. A person who has been on the project fills the gap from the project. An agent has only what is usual in general to fill it with. It can fill the gap differently in each session, and it reports the result as if the text had said it. So a meaning written for an agent marks the silences that matter: this is left open on purpose, this is out of scope, this is assumed and written down elsewhere. The claim about how agents fill gaps is an inference from how people read. Nothing read for this model tests it on agents (werkin-dkf).
 
 A written meaning is not yet a shared one. It is shared when there is evidence that it was understood. The evidence is a reading derived from it and shown back, which the person can accept or reject. Between people that evidence came cheaply, as a by-product of working side by side. With an agent it has to be asked for.
 

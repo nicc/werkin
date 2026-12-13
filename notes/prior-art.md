@@ -6,7 +6,7 @@ What each reference behind [the model](model.md) says, how the model uses it, an
 
 | Idea | Draws on | Where the model departs |
 |---|---|---|
-| [a-sign-not-the-thing](model.md#a-sign-not-the-thing) | Bergson; Korzybski | Bergson counts what a sign leaves out as loss. Here it is also the value. |
+| [a-sign-not-the-thing](model.md#a-sign-not-the-thing) | Bergson; Korzybski; Monmonier; Grice; Hempel, as the contrasting case | Bergson counts what a sign leaves out as loss. Here it is also the value. Hempel wants each reader to fill a gap in their own way. Here a gap is safe only if readers fill it alike. |
 | [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap) | Simon; Larkin and Simon; Shannon | Computation is wider than theirs: feeling and reframing are included. |
 | [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony) | Clark; Star and Griesemer; Galison | All are about people who persist. A party that forgets is this model's case. |
 | [meaning-and-readings](model.md#meaning-and-readings) | Elliott; Lamport; Jackson | Elliott requires mathematics. A meaning in prose is this model's extension. |
@@ -24,6 +24,8 @@ Each reference was read in one pass on 2026-12-12, from the primary text where i
 - **secondary**: a summary or review, because the primary text could not be reached.
 
 Quotations are given only where the second pass confirmed them against the source. Several entries rest on a scanned or translated copy, and say so.
+
+The entries under [Leaving out](#leaving-out) were read the same way on 2026-12-13.
 
 ## Signs
 
@@ -66,6 +68,100 @@ Quotations are given only where the second pass confirmed them against the sourc
 **Departs.** A projection is a function of an object that exists first. The model's position is that for design this picture is incomplete, because the object is partly made through its projections.
 
 **Read.** Not read.
+
+## Leaving out
+
+Read to test one question: does the practice of making meaning by omission, in fiction, add anything to [a-sign-not-the-thing](model.md#a-sign-not-the-thing)? It adds one thing and corrects another. It adds a second kind of leaving out, where the reader is meant to fill the gap. It corrects the subway map example, which distorts as well as omits.
+
+### Hempel, interviews (BOMB, 1997; *The Believer*, 2007; *Vice*, 2010; Electric Literature, 2019); "The Harvest" (1990); "In the Cemetery Where Al Jolson Is Buried" (1983)
+
+**Says.** She leaves out what "the reader can fill in", and she writes for a chosen reader: "people who don't need it all spelled out because they know it". Her test for a sentence is "Is this essential?". A second reason is different: she does not want to limit what the story can be, and readers then bring their own material. Her example is reviewers who wrote of "the widowed father" and others of "the divorced father" in a story that never mentions the mother. She reports this without regret and repeats it twenty-two years later. "The Harvest" tells of an accident and then, in a second part that begins "I leave a lot out when I tell the truth", lists what the first part left out. About a third of that list is not omission. There was no other car, there were fewer stitches, the lawyer and the man's wife were invented, and the place was moved. The Jolson story never states the friend's death or the narrator's guilt. It marks those gaps in the text ("But do they ask? They do not ask"; "I keep my guesses to myself").
+
+**Used for.** [a-sign-not-the-thing](model.md#a-sign-not-the-thing): the second kind of leaving out, its dependence on a reader who already knows, and the reviewers as an example of a gap filled without the reader noticing.
+
+**Departs.** She is a contrasting case, in the way Naur is. She wants readers to differ and declines to correct them. The model wants a meaning's readers to land close together. "The Harvest" files substitution and invention under leaving out, and her test for a sentence is whether it is "emotionally true", not true in fact. The model separates leaving out from getting wrong. So she is not cited in support of "what an artifact leaves out is part of its value". The contrast between the unmarked gap that readers filled differently and the marked gaps in the Jolson story is this reading's inference from two cases. The reviews themselves were not checked. The owner of this project recalled a passage about the gift of a ladder in one of her interviews. It was not found in any text read.
+
+**Read.** Full (the four interviews named, both stories from online copies). Not read: *The Paris Review*, "The Art of Fiction No. 176" (2003), which could not be reached. A few passages of it were seen as quoted elsewhere.
+
+### Hemingway, *Death in the Afternoon* (1932), chapter 16; *A Moveable Feast* (1964)
+
+**Says.** A writer who knows enough may omit things he knows, and the reader "will have a feeling of those things as strongly as though the writer had stated them". Omitting what the writer does not know "only makes hollow places". Of the story whose real ending he left out, he adds: "now I have them so they do not understand them".
+
+**Used for.** Nothing directly. It is the usual source for omission as a method, and it was read to see what it claims.
+
+**Departs.** He claims the reader gets a feeling, not the omitted fact, and he reports that readers did not understand. That is no basis for leaving things out of a meaning. His condition that the writer must know what is omitted is not one Hempel states.
+
+**Read.** Part (both, the passages named).
+
+### Grice, "Logic and Conversation" (1975)
+
+**Says.** A hearer works out what was meant but not said by assuming the speaker is cooperating, and by relying on what both take to be available to both. A speaker can fall short of saying enough in different ways. He can do it quietly, in which case he is liable to mislead. He can do it openly, which is what invites the hearer to infer something. Or he can say that he is not going to say. What is inferred this way can be cancelled and can be false.
+
+**Used for.** [a-sign-not-the-thing](model.md#a-sign-not-the-thing): a gap is safe when the reader can see it is a gap. [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down): marking the silences that matter.
+
+**Departs.** Grice is about talk between people who can each model the other. A silence implies something only against a known standard of what the exchange called for, and a specification rarely has one. Applying this to a text read by an agent is the model's inference.
+
+**Read.** Full, from a scan with poor character recognition. One page was unreadable.
+
+### Sperber and Wilson, "Rhetoric and Relevance" (1990); Wilson and Sperber, "Relevance Theory" (2004)
+
+**Says.** Communication is not the copying of a meaning from one head to another. What is decoded is evidence, and understanding is inference from it. A hearer takes the first interpretation that makes the utterance worth the effort. Some of what is conveyed is essential and determinate. Some is weak: any of a range of conclusions would do, and for these "the audience must take some responsibility". Instructions work by the first kind and poetry by the second.
+
+**Used for.** Support for the sentence in [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down) that nobody receives an understanding from a text.
+
+**Departs.** By their own account the weak kind is unsuited to a meaning, since different readers reach different conclusions. The book *Relevance* (1986) was not read.
+
+**Read.** Full (both papers).
+
+### Iser, "The Reading Process: A Phenomenological Approach" (1972)
+
+**Says.** No story can be told in full, and the gaps are what make a reader connect things for themselves. Readers fill them differently, within limits that the written text sets.
+
+**Used for.** Nothing directly.
+
+**Departs.** Iser values the fact that each reader fills a gap in their own way. In a meaning that is the defect.
+
+**Read.** Secondary: long quotations in a section-by-section summary. The journal text was not reached.
+
+### McPhee, "Omission" (2015)
+
+**Says.** "Writing is selection." Most of the essay is about cutting to length so that nothing appears missing. He reads Hemingway as telling writers to let the reader do the creating.
+
+**Used for.** Nothing directly.
+
+**Departs.** He runs two things together that the model now separates: cutting what does not matter, and leaving something for the reader to supply. His criterion for what stays is the writer's interest. The model's is the reader's question.
+
+**Read.** Full.
+
+### Monmonier, *How to Lie with Maps* (1991; 3rd ed. 2018), chapters 1 and 3
+
+**Says.** A map has to distort to be usable. Only one of the five ways a mapmaker generalises a line is omission. The others simplify, move, smooth or add. He calls these "white lies" and says a map that did not tell them would be useless. Of subway maps he says geometric accuracy matters less than connections and relative position.
+
+**Used for.** [a-sign-not-the-thing](model.md#a-sign-not-the-thing): the subway map keeps lines, order and interchanges, and does not keep distance.
+
+**Departs.** He counts moving and adding as lying. The model's line is between leaving out and getting wrong, and it has no word for a deliberate falsehood that the reader is expected to know about. The model's answer is that the reader has to know which features carry something.
+
+**Read.** Part (the opening of chapter 1 and chapter 3).
+
+### Guo, "Mind the Map! The Impact of Transit Maps on Path Choice in Public Transit" (working paper, 2010)
+
+**Says.** On London Underground survey data, the route passengers chose responded to distance on the map about 2.14 times as strongly as to travel time. The effect was smaller for regular passengers and still present. Both effects are small in absolute terms.
+
+**Used for.** [a-sign-not-the-thing](model.md#a-sign-not-the-thing): readers take a drawn feature to mean something the artifact does not keep.
+
+**Departs.** It is one study of one system, about route choice within it. It does not show that people misjudge walking distances from the map.
+
+**Read.** Full (the 2010 working paper; the 2011 journal version was not compared).
+
+### Shannon, "Prediction and Entropy of Printed English" (1951)
+
+**Says.** A text with most of its letters removed holds the same information as the original for a reader who can predict the missing letters exactly as the writer would. Shannon's condition is "an identical twin of the individual who produced the sequence".
+
+**Used for.** [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md) section 2: what an artifact can tell apart is stated for the artifact alone, and a reader's prior knowledge adds to it.
+
+**Departs.** Shannon's recovery is of letters, from the statistics of the language. Extending it to unstated requirements recovered from knowledge of a project is an analogy.
+
+**Read.** Part (sections 1 and 3).
 
 ## Representation and computation
 
@@ -297,3 +393,5 @@ Candidates the close reading turned up, with why (werkin-6u2):
 - **Bergson, "The Possible and the Real".** Possibly the nearest thing in Bergson to the thing being made through its readings.
 - **Evans, the book itself**, chapter 14, in place of his summary of it.
 - **Star (2010) in English**, and Galison's 1999 abridgment.
+- **Hempel, "The Art of Fiction No. 176"**, *The Paris Review* (2003). The most likely place for a passage on the gift of a ladder, which was not found elsewhere.
+- **Meyer, "On Formalism in Specifications" (1985)**, on silence as a fault in a specification, and Reiter on the closed-world assumption. Both are nearer to a meaning's silences than fiction is (werkin-dkf).

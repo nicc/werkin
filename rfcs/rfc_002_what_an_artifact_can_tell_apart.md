@@ -41,6 +41,8 @@ The lattice is silent on cost because of how its order is defined. $A \preceq B$
 
 So the first question limits the second and does not settle it. What an artifact cannot tell apart, no computation on it will. What it can tell apart in principle, a given reader may still be unable to.
 
+That limit is for the artifact alone. A reader who already knows something can tell apart whatever the artifact and that knowledge tell apart together, which is their join. Shannon's 1951 experiment makes the point: a text with most of its letters removed holds the same information as the original, but only for a reader with exactly the writer's knowledge of the language. A reader who fills a gap by guessing is outside this account. A guess makes a distinction that rests on nothing, and no element of the lattice represents it.
+
 Cost is not a property of the artifact alone. It is a property of the artifact, the question and whoever is computing, including what they have learned. A drawn statechart is cheap for a person looking for a dead end. A model checker gets nothing from the drawing and wants the transition relation.
 
 This RFC offers no formal account of cost.
@@ -89,6 +91,8 @@ Condition 2 implies condition 1. Condition 1 is the half that can be tested with
 **When condition 1 fails**, there are two possibilities and the test does not choose between them. The reading has drifted, or the meaning is missing a difference that matters. In Elliott's examples the fix is as often to change the meaning.
 
 **Where the test does not apply.** A reading the meaning is abstracted from sits above it, not below. The code, a trace and the running thing all tell apart more than the meaning does, and nothing is wrong. Take $X = \{a, b, c\}$ with $m$ merging $a$ and $b$: the trace that reports every element fails condition 1 by design.
+
+**What neither condition covers.** Both are about how the reading varies as the meaning varies. Neither says which features of the reading a reader will take to carry meaning. A drawing has to put each thing somewhere, at some size, in some colour. If those are fixed by how it was drawn and not by the meaning, the reading is still a function of the meaning and passes both conditions. A reader who takes the spacing to mean something is still misled. A schematic subway map is the standard case: it passes as a picture of the connections, and riders read distance off it. So a reading that a person judges needs its reader to know which of its features are placeholders.
 
 There is a third question, which is not a condition of faithfulness: **does it show enough?** A reading may merge things with different meanings. That is forgetting on purpose, and it is fine when the merged differences do not matter to the computation the reading is for.
 
@@ -139,6 +143,7 @@ Nothing new in the notes. The plain-language statements are already in [model.md
 ## References
 
 - Shannon, "The lattice theory of information" (1953).
+- Shannon, "Prediction and Entropy of Printed English" (1951).
 - Landauer and Redmond, "A lattice of information" (1993). Cited through Hunt, Sands and Stucki; not read.
 - Hunt, Sands and Stucki, "Reconciling Shannon and Scott with a Lattice of Computable Information", POPL 2023, arXiv 2211.10099.
 - Larkin and Simon, "Why a Diagram is (Sometimes) Worth Ten Thousand Words" (1987).
