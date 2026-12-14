@@ -109,6 +109,14 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 **Serves.** [the-first-conversation](model.md#the-first-conversation): "What can I not see?", in a form that can be carried out.
 **Cue.** "That should be enough context", or a handoff is about to be written.
 
+### say-what-the-brief-did-not-settle
+
+**Candidate.** When an agent turns a short brief into something longer (a specification, a plan, an implementation), it hands back with it a list of what the brief did not settle and how each point was settled: what it assumed, what it decided, and what it left open. The list covers all of them, not the ones the agent judges important.
+**Not yet a rule because.** No project here has used it in this form. Whether an agent can list what it added, and whether a person can bear the length of the list, are both untested (werkin-dkf, werkin-8xi).
+**Seen in.** Not yet seen in the source projects. The nearest is [propose-before-building](#propose-before-building), which puts a plan in front of the person before the work and does not ask what the plan added.
+**Serves.** [elaboration-adds-meaning](model.md#elaboration-adds-meaning): what was added has to reach the person.
+**Cue.** A short requirement is about to become a long artifact, or just has.
+
 ### trial-with-a-review-date
 
 **Candidate.** A new process requirement is adopted on trial, with the date, the condition for reviewing it and the question the review will ask (did it catch anything the other checks did not), then kept, changed or dropped.
