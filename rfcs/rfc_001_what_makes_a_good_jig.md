@@ -151,12 +151,16 @@ Not decided: where the shown and hidden state is kept so that it survives a relo
 
 *Lever* for a jig control. *Calibrating* and *sculpting* for the two uses. *Raise* for moving a constant from the code into the jig; *show* and *hide* for the toggle inside it. None is in the glossary.
 
-## What acceptance would change
+## What this did for the model
 
-- [practices.md](../notes/practices.md): the brief becomes one group of rules. It absorbs form-affecting-values-live-in-the-jig, settled-controls-leave-the-jig and replay-beside-the-jig.
-- [model.md](../notes/model.md): nothing. finding-and-using-meaning already gives the jig as a reading for finding out what is wanted, including the part that will never go into words. The model is not asked to account for the jig further.
-- [GLOSSARY.md](../GLOSSARY.md): lever.
-- This RFC: marked Accepted and left as the record of the reasoning.
+This RFC is in Discussion, so these say what it would do.
+
+- **Introduced.** [practices.md](../notes/practices.md): the brief becomes one group of rules. It absorbs form-affecting-values-live-in-the-jig, settled-controls-leave-the-jig and replay-beside-the-jig.
+- **Introduced.** [GLOSSARY.md](../GLOSSARY.md): lever.
+- **Confirmed.** finding-and-using-meaning: a jig is a reading for finding out what is wanted, including the part that will never go into words. The model is not asked to account for the jig further.
+- **Not used.** Everything outside the brief. It is the reasoning behind the brief and stays here.
+
+On acceptance this RFC is marked Accepted and left as the record of that reasoning.
 
 ## Open questions
 
