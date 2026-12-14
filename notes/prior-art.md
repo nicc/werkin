@@ -120,7 +120,7 @@ The entries under [Distributed cognition](#distributed-cognition) were read the 
 
 **Departs.** The reply compares artifacts nobody reads to a compiler's intermediate forms. A compiler's translation preserves meaning, and the reply itself says an agent's does not. So the model treats what the reply calls a danger as the condition for the rest. The reply lists five separate properties of an artifact, and the model takes one distinction from the list: who reads an artifact is separate from what it settles. The reply asks for costs to be weighed across people and machines together, and the model offers no way to weigh them. The model takes no position on how much of a project a person should read. How what an agent adds reaches the person is open (werkin-8xi).
 
-**Read.** Full.
+**Read.** Full. Kept in [sources](../sources/2026-12-12-brandon-who-reads-which-artifact.md), with the project's name and the message times removed.
 
 ## Information and refinement
 
