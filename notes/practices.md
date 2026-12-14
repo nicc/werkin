@@ -1,6 +1,6 @@
 # Practices observed in existing projects
 
-Approaches already established in four source projects, extracted on 2026-12-10. This is the material the scaffold draws on ([outputs.md](outputs.md)).
+Approaches already established in four source projects, extracted on 2026-12-10. This file is the repository of practices ([outputs.md](outputs.md)): the scaffold draws on it, a practice is revised here after projects have used it, and it can be explored.
 
 **How to read an entry.** The opening statement is quoted or closely paraphrased from the source. *Seen in* gives the files, as paths under `~/source/play/`. *Serves* links to the idea in [model.md](model.md) the practice acts on. *Cue* is the situation that makes it relevant. *Varies* is what changed between projects.
 
