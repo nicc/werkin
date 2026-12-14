@@ -1,0 +1,65 @@
+# werkin
+
+A knowledge base of ideas about agentic engineering: how people and agents build software together, and which practices help. It holds a model, a set of practices drawn from real projects, and the reading and formal work behind both. There is no code.
+
+## What it is for
+
+Two things are meant to be derived from what is held here. Neither is built yet.
+
+1. **Starting a new project.** A discussion, like the start of any project, in which an agent draws on the practices here as they are needed. A practice arrives because the person asked for it, or because its cue turned up in the conversation. It is not a generator, a menu or a questionnaire.
+2. **Exploring the ideas.** Mainly by talking them through with an agent. Possibly later as something visual.
+
+Both read the same knowledge, and neither is kept beside it as a second copy. [notes/outputs.md](notes/outputs.md) says what each is meant to be like.
+
+## The model in short
+
+**Engineering is distributed cognition.** The thinking in a project is not done in one head. It is spread across people, agents and the artifacts between them, and that includes working out what is wanted as well as building it.
+
+The model follows that through in seven ideas.
+
+An artifact is [a sign for the thing and never the thing](notes/model.md#a-sign-not-the-thing), so completeness is not its aim. What an artifact does is [make some computations cheap](notes/model.md#an-artifact-makes-some-computations-cheap) for a reader who has learned to use it. Parties differ in what they compute cheaply, and that is why [they work through artifacts they share](notes/model.md#contexts-artifact-ceremony).
+
+Some shared artifacts are given the role of [meaning](notes/model.md#meaning-and-readings): they say what the thing is and settle disagreements. The rest are readings. [Writing a meaning down](notes/model.md#the-meaning-has-to-be-written-down) does not yet share it. A reading shown back is the evidence that it was understood. Meaning is [found by computing on readings](notes/model.md#finding-and-using-meaning), and once written down it lets more be computed. And [all of it drifts](notes/model.md#drift-is-the-game), so noticing drift cheaply is part of the work.
+
+Agents change how much of this can stay in heads. An agent starts each session with only what is written, and it produces faster than a person can read. So more has to be decided on purpose: which differences have to be kept, who needs to be able to see them and when, and what can safely be forgotten.
+
+The model itself is [notes/model.md](notes/model.md). It is a set of ideas describing what is going on at any moment in the work, not a procedure.
+
+## Where things are
+
+| For | Read |
+|---|---|
+| The model: an intent and a set of ideas | [notes/model.md](notes/model.md) |
+| Practices from four projects, each a rule or a candidate, with the cue that makes it relevant | [notes/practices.md](notes/practices.md) |
+| What each reference says, how it was read, and where the model departs from it | [notes/prior-art.md](notes/prior-art.md) |
+| The wider material the model is drawn from: explorations, exact accounts and formal checks | [rfcs/](rfcs/README.md) |
+| What the two outputs are meant to be like | [notes/outputs.md](notes/outputs.md) |
+| Terms | [GLOSSARY.md](GLOSSARY.md) |
+| Starting material, kept as received | [sources/](sources/) |
+| How the notes are written and reviewed | [CLAUDE.md](CLAUDE.md) |
+
+## What stands behind the model
+
+The model is written to be read alone. Two things support it.
+
+**Prior art.** Every reference the model relies on has been read. [prior-art.md](notes/prior-art.md) has a table by idea at the top.
+
+**RFCs.** An RFC goes further than the model does. It may hold a discussion that is not settled, an exact account of something the model says plainly, or a formal check. Each one ends by saying what it did for the model, so how far an idea was tested can be seen without reading the test.
+
+| RFC | What it is behind |
+|---|---|
+| [001, what makes a good jig](rfcs/rfc_001_what_makes_a_good_jig.md) | The jig in finding-and-using-meaning, and a group of practices |
+| [002, what an artifact can tell apart](rfcs/rfc_002_what_an_artifact_can_tell_apart.md) | The exact account of the three questions asked of any artifact, and of the test for drift |
+| [003, who needs which distinction, and when](rfcs/rfc_003_who_needs_which_distinction.md) | The model's opening line and its question, and the question of two cases that look alike |
+
+The starting material in [sources/](sources/) includes two contributions from Brandon Kase: a reply that RFC 002 starts from, and a formal study that RFC 003 tests.
+
+## How it is kept
+
+- **One current statement.** The notes are rewritten in place when the thinking changes. They are not a log. Git keeps the history.
+- **Reviewed in pull requests.** What is on `main` has been through one.
+- **Linked by slug.** Each idea and each practice has a slug heading, and the other notes link to it by that.
+- **Open questions are tracked as issues.** A note that leaves something open cites the issue's id, such as `werkin-gus`. The issues are kept with [beads](https://github.com/gastownhall/beads).
+- **The model is crafted, and the formal work supports it.** An idea earns its place in the model or the practices only when it changes what someone does.
+
+[CLAUDE.md](CLAUDE.md) has the full ground rules.

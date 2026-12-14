@@ -11,7 +11,7 @@ An RFC holds one discussion that needs its own scope while it is unsettled. It k
 
 ## How the RFCs relate to the model
 
-The RFCs are the wider material the model is drawn from. The model is not a summary of them and does not depend on them. It is written to be read alone, and it lists the RFCs once, under Background.
+The RFCs are the wider material the model is drawn from. The model is not a summary of them and does not depend on them. It is written to be read alone. The RFCs are listed in the [README](../README.md), with a line on what each is behind.
 
 Formal work in an RFC is a check on the model. It can show that a sentence in the model is wrong, that it holds, or where it stops holding. It can also turn up an idea the model lacks. That idea goes into the model only when the project's owner takes it up in review, and then in the model's own words.
 
