@@ -42,6 +42,8 @@ Terms as we use them in this project. Alphabetical. A new term is added here in 
 
 **drift** — artifacts moving apart from the thing and from each other. The default state, not a failure: the lived thing keeps moving and the symbols stay still. It has two directions, each with its own checker.
 
+**elaboration** — working a meaning out in more detail than it was given in: a requirement into a specification, a specification into code. It always adds, and what it adds is meaning that nobody has agreed to yet.
+
 **jig** — a panel in the browser for dialling in the experience by feel: default settings, distributions, ranges. A reading made for finding out what is wanted. (Matches generative-morphology's glossary: "the dev-time control panel and what it drives".) See [RFC 001](rfcs/rfc_001_what_makes_a_good_jig.md).
 
 **meaning** — an artifact given the role of saying what the thing is: the simplest statement, saying nothing about how the level below it is built, that wins when readings disagree. The role is held only while questions are in fact settled there. From Elliott's denotational design by way of generative-morphology principle 7; Elliott requires mathematics, and using the word for invariants or prose is this model's extension. How much a meaning can do depends on how precisely it is stated. A project can have several, each authoritative for different questions. See [model.md](notes/model.md#meaning-and-readings).

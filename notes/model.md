@@ -10,7 +10,7 @@ Between people who stayed on the same work, much of the thinking could stay in h
 
 The person is still the one who knows what is wanted. So the work is to write down enough that an agent's understanding lands close each time, and to make a misfit cheap for the person to catch.
 
-The model is a set of ideas describing what is going on at any moment in that work, not a procedure. There are nine, and each has one line here:
+The model is a set of ideas describing what is going on at any moment in that work, not a procedure. There are ten, and each has one line here:
 
 1. An artifact is a sign for the thing, never the thing.
 2. An artifact makes some computations cheap, for a reader who has learned to use it.
@@ -19,8 +19,9 @@ The model is a set of ideas describing what is going on at any moment in that wo
 5. A project can have more than one meaning, and how many is a trade-off.
 6. A written meaning is not yet a shared one. A reading shown back is the evidence that it was understood.
 7. Meaning is found by computing on readings, and once written down it lets more be computed.
-8. All of it drifts, and noticing drift is one more computation.
-9. With an agent, making a reading is cheap. So the skill is choosing which reading to make, and what lasts is the ability to make it again.
+8. Whoever works a meaning out in detail adds to it, and nobody has agreed to what was added.
+9. All of it drifts, and noticing drift is one more computation.
+10. With an agent, making a reading is cheap. So the skill is choosing which reading to make, and what lasts is the ability to make it again.
 
 ## The ideas
 
@@ -84,7 +85,7 @@ Readings relate to the meaning in one of two ways. Some are derived from it and 
 
 The idea comes from Conal Elliott's denotational design, as used in generative-morphology (its RFC 001 and principle 7). In Elliott's method the meaning has to be a mathematical object. Whether two values are the same is defined through it, and laws follow from it. This model uses the word more widely than he does. It also calls a list of invariants or a paragraph of prose a meaning, when that statement plays the same role in a project.
 
-**Being a meaning is a role, and the role is held only while it is used.** Projects assign it in plain words: "specs are canonical"; "where the two disagree, the RFC is right and this file is stale". But assigning it is not enough. A document called the specification that nobody consults when two things disagree is not the meaning. Whatever they do consult is. The role also does not depend on who reads the artifact. A detailed specification that only agents read can be the meaning for the part of the system it describes. How the person stays able to judge a meaning they do not read is open (werkin-8xi).
+**Being a meaning is a role, and the role is held only while it is used.** Projects assign it in plain words: "specs are canonical"; "where the two disagree, the RFC is right and this file is stale". But assigning it is not enough. A document called the specification that nobody consults when two things disagree is not the meaning. Whatever they do consult is. The role also does not depend on who reads the artifact. A detailed specification that only agents read can be the meaning for the part of the system it describes. How the person stays able to judge a meaning they do not read is the subject of [elaboration-adds-meaning](#elaboration-adds-meaning).
 
 **How much a meaning can do depends on how precisely it is stated.**
 
@@ -142,6 +143,29 @@ The loop goes like this. Make a reading, with some expectation of what it will s
 A reading can also change what is wanted, not only reveal it. The thing is partly made through its readings, so "found" is partly "invented". That raises a question: if what is wanted moves, what is the change judged against? The answer is that what a person values changes far more slowly than what they want from one piece of work. The slower thing is what lets them judge the faster one.
 
 At any moment a project holds meaning in three states: written down and computed from, being found through readings, and not yet noticed. Working with agents means moving between these many times an hour. generative-morphology's principle "Meaning before representation" applies to the part that is already written down. It is not a rule about the order of a whole project.
+
+### elaboration-adds-meaning
+
+**Whoever works a meaning out in detail adds to it, and nobody has agreed to what was added.**
+
+A requirement is always shorter than what is built from it. "Customers can cancel an order" says nothing about an order that has already shipped, about the refund, or about a cancellation that arrives while the payment is still being taken. Whoever turns that sentence into a specification, and the specification into code, has to decide each of those. This is *elaboration*: working a meaning out in more detail than it was given in. It cannot be done without adding, because the detail has to come from somewhere.
+
+What gets added is of three kinds. Some of it is free choice that nobody will care about. Some of it is a decision about the product: that a shipped order cannot be cancelled is not a technical detail. And some of it shows that the requirement cannot be met as written. From the inside the three look alike. Telling them apart needs the knowledge of what is wanted, and that is exactly what the requirement left out.
+
+The result can agree with itself all the way down. The specification follows from the requirement as it was understood, the code follows the specification, and the tests pass. Nothing disagrees with anything, and it is still not what was wanted. Checking the readings against the meaning does not find this, because what was added is now part of the meaning they are checked against.
+
+This is not new. A developer working from a ticket does the same, and the questions they bring back are the additions being put up for agreement as they arise. Two things make it sharper with an agent. An agent can finish a whole elaboration without stopping, so far more is added between one look and the next. And where agents hand work to each other, every step is another elaboration, so what was added piles up along the chain ([contexts-artifact-ceremony](#contexts-artifact-ceremony)).
+
+It differs from drift in one way that matters. Drift happens over time and has to be noticed afterwards. Elaboration happens at a known moment: each time a short statement becomes a longer one. So that is when to look.
+
+Four things follow from this.
+
+- **What was added has to reach the person, in a form they can judge.** Not the whole specification. What it assumed, what it decided, which guarantee it changed and what it left open.
+- **The whole elaboration is too large to be the evidence.** A reading shown back and accepted is how a written meaning comes to be shared ([the-meaning-has-to-be-written-down](#the-meaning-has-to-be-written-down)). An elaboration is such a reading, but nobody can judge twenty pages against one sentence. What can be judged is the difference between them.
+- **The one who added it cannot be relied on to say which additions matter.** A list of "the important decisions" leaves out whatever its author took for detail. So the choice is between listing everything the requirement did not settle, which costs the person attention, and finding the additions some other way.
+- **A reading that separates interpretations is the other way** ([finding-and-using-meaning](#finding-and-using-meaning)). A shipped order being cancelled under each of two rules puts the addition in front of the person as something they can watch and choose between.
+
+How well an agent can report what it added is not known (werkin-dkf). What form this check should take, and how much of it a person can bear, is open (werkin-8xi).
 
 ### drift-is-the-game
 
