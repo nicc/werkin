@@ -1,9 +1,5 @@
 # The model
 
-A model of engineering as distributed cognition: how parties who think differently, people or agents, work on the same thing. It is one current statement, rewritten in place when the thinking changes. Changes are reviewed in pull requests and git keeps the history.
-
-Each idea has a slug heading, which is how the other notes link to it. Terms are in [GLOSSARY.md](../GLOSSARY.md). What each reference says, and where the model departs from it, is in [prior-art.md](prior-art.md). A question that is still open cites the bd issue that tracks it. The starting material is in [sources/](../sources/).
-
 ## The intent
 
 **Engineering is distributed cognition.** The thinking in a project is not done in one head. It is spread across people, agents and the artifacts between them, and that includes working out what is wanted as well as building it.
@@ -12,15 +8,19 @@ The artifacts are where that thinking meets. Two parties who think differently c
 
 Between people who stayed on the same work, much of the thinking could stay in heads. With agents it cannot: an agent starts each session with only what is written, and it produces faster than a person can read. So more has to be decided on purpose: which differences have to be kept, who needs to be able to see them and when, and what can safely be forgotten.
 
-The person is still the one who knows what is wanted. So the work is to write down enough that an agent's understanding lands close each time, and to make a misfit cheap for the person to catch. The model is a set of ideas describing what is going on at any moment in that work, not a procedure. In seven lines:
+The person is still the one who knows what is wanted. So the work is to write down enough that an agent's understanding lands close each time, and to make a misfit cheap for the person to catch.
+
+The model is a set of ideas describing what is going on at any moment in that work, not a procedure. There are nine, and each has one line here:
 
 1. An artifact is a sign for the thing, never the thing.
 2. An artifact makes some computations cheap, for a reader who has learned to use it.
 3. Parties differ in what they compute cheaply, so they work through artifacts they share.
 4. Some shared artifacts are given the role of meaning: they say what the thing is and settle disagreements. The rest are readings.
-5. A written meaning is not yet a shared one. A reading shown back is the evidence that it was understood.
-6. Meaning is found by computing on readings, and once written down it lets more be computed.
-7. All of it drifts, and noticing drift is one more computation.
+5. A project can have more than one meaning, and how many is a trade-off.
+6. A written meaning is not yet a shared one. A reading shown back is the evidence that it was understood.
+7. Meaning is found by computing on readings, and once written down it lets more be computed.
+8. All of it drifts, and noticing drift is one more computation.
+9. With an agent the parts are the same as between people. What changes is who pays.
 
 ## The ideas
 
@@ -208,17 +208,3 @@ Three questions have come up in every project so far, and a project needs an ans
 Several practices that are costly to add later are preconditions of an answer, not independent choices. Replay needs determinism. Laws need a written meaning. Pointing at a structure needs stable ids. Checking against a meaning that refers to the past needs the past recorded. So the early practices follow from this conversation.
 
 The same conversation recurs at every size of work, as five questions. What can I not see? What artifact would make it obvious, and to whom? What does that artifact leave out? How will I know when it disagrees with the thing or with another artifact? Should it be kept, regenerated or thrown away? The first has a sharper form: which two cases would look the same to whoever acts next, and should they be treated differently?
-
-## Background
-
-The model is written to be read alone. Two things stand behind it.
-
-- **Prior art.** Every reference the model relies on has been read. [prior-art.md](prior-art.md) records what each one says, how it was read, and where the model departs from it, with a table by idea at the top.
-- **RFCs.** The [RFCs](../rfcs/README.md) are the wider material the model is drawn from: explorations, exact accounts and formal checks. They go further than the model does. Each ends with a note of what it did for the model, so how far an idea was tested can be seen without reading the test.
-  - [RFC 001](../rfcs/rfc_001_what_makes_a_good_jig.md), what makes a good jig. It is behind the jig in finding-and-using-meaning.
-  - [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md), what an artifact can tell apart. It is the exact account of the three questions and of the test for drift.
-  - [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md), who needs which distinction, and when. It is behind the intent's opening and its question, and the question of two cases that look alike.
-
-## Open threads
-
-`bd ready` is the current list. As of this revision: what makes a good jig (werkin-afw); the formal account (werkin-lde) and equality across readings (werkin-a1n); who needs which distinction (werkin-47r); what remains of the first conversation (werkin-sh2); the check that intent is still shared (werkin-ynj); the two readers (werkin-gus); whether the model selects practices (werkin-l7u).

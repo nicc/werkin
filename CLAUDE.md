@@ -11,7 +11,8 @@ It has two intended outputs, both derived from the knowledge held here and neith
 
 | For | Read |
 |---|---|
-| The model: an intent and a set of ideas | [notes/model.md](notes/model.md) |
+| The front page for a person: what the repo is for, a short synthesis of the model, and where things are | [README.md](README.md) |
+| The model: an intent and a set of ideas, and nothing else | [notes/model.md](notes/model.md) |
 | What each reference says, how it was read, and where the model departs from it | [notes/prior-art.md](notes/prior-art.md) |
 | Practices from Nic's other projects, each a rule or a candidate, with sources | [notes/practices.md](notes/practices.md) |
 | The wider material the model is drawn from: discussions not settled yet, exact accounts, formal checks | [rfcs/](rfcs/README.md) |
@@ -23,7 +24,7 @@ It has two intended outputs, both derived from the knowledge held here and neith
 ## Ground rules
 
 - **The notes are a synthesis, not a log.** When the conversation changes something, rewrite the affected text in place so each note reads as one current statement. Git keeps the history. Don't append dated entries.
-- **A note reads standalone.** Write for a person who was not in the conversation. State the claim; don't answer an earlier version of it, and don't say what a word used to be or who corrected what. The model in particular opens with its intent and unpacks in order, each idea leading with one plain sentence. Its units are called ideas.
+- **A note reads standalone.** Write for a person who was not in the conversation. State the claim; don't answer an earlier version of it, and don't say what a word used to be or who corrected what. The model in particular opens with its intent and unpacks in order, each idea leading with one plain sentence. The intent has one line for each idea, in the same order, and no idea is without one. Its units are called ideas. The README's synthesis is a reading of the model: when the intent or its list of ideas changes, the synthesis is rewritten in the same pull request.
 - **Review happens in pull requests, not in the text.** The notes carry no *agreed* or *proposed* marks. Put a change on a branch, open a pull request, and say in its description what is new and what is your own inference. What is on `main` has been through that. Agreement with a summary is not agreement with every word in it, so point Nic at the specific sentences that need his view.
 - **The notes and RFCs have no named authors.** They are written as co-authored: no "Nic said", no dated attributions, no names of the people whose ideas are in them. Where a role is needed, say "the person" or "the project's owner". Public projects can be named. A private project is described without its name or its owner. `sources/` is the exception: it keeps material as received.
 - **Use the glossary.** A new term goes into it in the same pull request that first relies on it. The central words are *artifact*, *computation*, *meaning* and *reading*. A jig is one example of a reading; don't use the word for readings in general, and don't build the model around it.
