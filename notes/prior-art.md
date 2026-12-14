@@ -145,7 +145,7 @@ Quotations are given only where the second pass confirmed them against the sourc
 
 ### Clark, *Using Language* (1996), chapter 4; Clark and Brennan, "Grounding in Communication" (1991)
 
-**Says.** Common ground is what two people each take to be shared, and take the other to take as shared. It is held by individuals, who can be wrong about it, and it rests on a shared basis: something both have access to. The technical notion is Stalnaker's. Clark's part is grounding, the work of building it. A contribution has two phases, presenting and accepting, and is complete only when both believe it was understood "to a criterion sufficient for current purposes". The costs of grounding are several, fall on different parties, and change with the medium.
+**Says.** Common ground is what two people each take to be shared, and take the other to take as shared. It is held by individuals, who can be wrong about it, and it rests on a shared basis. The basis has to show each party that the other has it too. A file both could open and one has not read is not a basis. The technical notion is Stalnaker's. Clark's part is grounding, the work of building it. A contribution has two phases, presenting and accepting, and is complete only when both believe it was understood "to a criterion sufficient for current purposes". The costs of grounding are several, fall on different parties, and change with the medium.
 
 **Used for.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): common ground, and ceremony as how each side gets evidence of understanding. [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down): written is not yet shared. [agents-change-the-ceremony](model.md#agents-change-the-ceremony): who pays.
 
@@ -303,7 +303,6 @@ Quotations are given only where the second pass confirmed them against the sourc
 
 Candidates the close reading turned up, with why (werkin-6u2):
 
-- **Hutchins, "How a Cockpit Remembers Its Speeds" (1995).** Every reference under representation is about one solver. Hutchins takes several people and their artifacts as the unit. It would bear on [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony).
 - **Bergson, "The Possible and the Real".** Possibly the nearest thing in Bergson to the thing being made through its readings.
 - **Evans, the book itself**, chapter 14, in place of his summary of it.
 - **Star (2010) in English**, and Galison's 1999 abridgment.
