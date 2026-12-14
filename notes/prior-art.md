@@ -12,10 +12,10 @@ What each reference behind [the model](model.md) says, how the model uses it, an
 | [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony) | Clark; Star and Griesemer; Galison; Kase | All are about people who persist. A party that forgets is this model's case. |
 | [meaning-and-readings](model.md#meaning-and-readings) | Elliott; Lamport; Jackson | Elliott requires mathematics. A meaning in prose is this model's extension. |
 | [few-meanings-or-many](model.md#few-meanings-or-many) | Evans; the ViewPoints papers | They divide by team or owner. Here the division is by question. |
-| [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down) | Naur, as the opposing case; Clark and Brennan | Naur says the theory cannot be written. Here writing narrows the rebuilds. |
 | [finding-and-using-meaning](model.md#finding-and-using-meaning) | Schön; Victor; Simon | Schön's practitioner answers with another move. Writing it down is added here. |
 | [elaboration-adds-meaning](model.md#elaboration-adds-meaning) | Kase; Abadi and Lamport, as the contrasting case | The reply asks for the consequential additions to be shown. Here the one who added them cannot be relied on to say which those are. |
 | [drift-is-the-game](model.md#drift-is-the-game) | Elliott; Adzic and the BDD accounts; Ford, Parsons and Kua; Kase | Lenses prevent drift by construction. The model chooses noticing. |
+| [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down) | Naur, as the opposing case; Clark and Brennan | Naur says the theory cannot be written. Here writing narrows the rebuilds. |
 
 ## How these were read
 
