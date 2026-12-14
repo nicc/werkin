@@ -38,6 +38,8 @@ Terms as we use them in this project. Alphabetical. A new term is added here in 
 
 **cue** — the situation in a project that makes a practice relevant.
 
+**distributed cognition** — thinking done across several people, agents and artifacts, not in one head. It includes working out what is wanted. The model takes it as a way of seeing engineering, not as a method for calculating how to arrange a team.
+
 **drift** — artifacts moving apart from the thing and from each other. The default state, not a failure: the lived thing keeps moving and the symbols stay still. It has two directions, each with its own checker.
 
 **jig** — a panel in the browser for dialling in the experience by feel: default settings, distributions, ranges. A reading made for finding out what is wanted. (Matches generative-morphology's glossary: "the dev-time control panel and what it drives".) See [RFC 001](rfcs/rfc_001_what_makes_a_good_jig.md).

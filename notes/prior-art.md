@@ -6,6 +6,7 @@ What each reference behind [the model](model.md) says, how the model uses it, an
 
 | Idea | Draws on | Where the model departs |
 |---|---|---|
+| [the intent](model.md#the-intent) | Hutchins; Hollan, Hutchins and Kirsh; Kirsh and Maglio; Kase | The studies are of settled work among people who persist. Here one party forgets, and what is wanted is still being found. |
 | [a-sign-not-the-thing](model.md#a-sign-not-the-thing) | Bergson; Korzybski | Bergson counts what a sign leaves out as loss. Here it is also the value. |
 | [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap) | Simon; Larkin and Simon; Shannon; Kase | Computation is wider than theirs: feeling and reframing are included. |
 | [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony) | Clark; Star and Griesemer; Galison | All are about people who persist. A party that forgets is this model's case. |
@@ -13,8 +14,7 @@ What each reference behind [the model](model.md) says, how the model uses it, an
 | [few-meanings-or-many](model.md#few-meanings-or-many) | Evans; the ViewPoints papers | They divide by team or owner. Here the division is by question. |
 | [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down) | Naur, as the opposing case; Clark and Brennan | Naur says the theory cannot be written. Here writing narrows the rebuilds. |
 | [finding-and-using-meaning](model.md#finding-and-using-meaning) | Schön; Victor; Simon | Schön's practitioner answers with another move. Writing it down is added here. |
-| [enough-for-a-decision](model.md#enough-for-a-decision) | Seifert and Hutchins; Wegner; Myhill and Nerode; Kase | All take the cases and the acceptable actions as known. Here they often are not, and the failed test is what finds them. |
-| [drift-is-the-game](model.md#drift-is-the-game) | Elliott; Adzic and the BDD accounts; Ford, Parsons and Kua | Lenses prevent drift by construction. The model chooses noticing. |
+| [drift-is-the-game](model.md#drift-is-the-game) | Elliott; Adzic and the BDD accounts; Ford, Parsons and Kua; Kase | Lenses prevent drift by construction. The model chooses noticing. |
 
 ## How these were read
 
@@ -26,7 +26,7 @@ Each reference was read in one pass on 2026-12-12, from the primary text where i
 
 Quotations are given only where the second pass confirmed them against the source. Several entries rest on a scanned or translated copy, and say so.
 
-The entries under [Knowledge among several parties](#knowledge-among-several-parties) were read the same way on 2026-12-13.
+The entries under [Distributed cognition](#distributed-cognition) were read the same way on 2026-12-13.
 
 ## Signs
 
@@ -176,47 +176,57 @@ The entries under [Knowledge among several parties](#knowledge-among-several-par
 
 **Read.** Full (2010 chapter). The 1999 abridgment could not be verified.
 
-## Knowledge among several parties
+## Distributed cognition
 
-Read for [enough-for-a-decision](model.md#enough-for-a-decision). These are the sources that idea relies on. They were part of a wider reading for a proposal the model does not take up, and [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) lists the rest.
+Read for the model's opening line. The literature supports taking several parties and their artifacts together as what does the thinking. Its studies are of settled work, and it offers no method of design. A wider reading, including the formal sources, is listed in [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md).
+
+### Hutchins, "How a Cockpit Remembers Its Speeds" (1995)
+
+**Says.** Take the cockpit, not the pilot, as the thing that remembers, and ask of it the ordinary questions about how information is represented and moved. The approach speeds exist at once as a printed card, as spoken words, as markers set on two instruments and in two heads, so there are many chances to check one against another. Some of that was not designed for the purpose: the split between the pilot who calls a speed and the pilot who sets it exists for flying the aircraft, and the cross-check is a side effect. One use of an instrument marker was "never anticipated by designers". The marker does not improve the pilot's memory. It replaces remembering with a different task, judging whether two marks are next to each other. Media differ in how long they last: the card for the life of the aircraft, the marker for one approach, speech only while it is spoken.
+
+**Used for.** [the intent](model.md#the-intent): the people and their artifacts together are what does the thinking.
+
+**Departs.** The model says an artifact makes a computation cheap. Hutchins says the person stops doing that computation and does a different one. The model treats readings as chosen on purpose. Here the most useful structure was partly unplanned and found in use. The case is one task on one aircraft, in work fixed by regulation.
+
+**Read.** Full (the author's manuscript, with key sentences checked against the published scan).
 
 ### Hutchins, *Cognition in the Wild* (1995), introduction; Seifert and Hutchins, "Learning from Error" (1989)
 
 **Says.** A group's cognitive properties are not predictable from those of its members, and depend on how it is organised. "It is not the case that two or more heads are always better than one", and more communication is not always better. A ship's navigation team made errors at a high rate and removed almost all of them itself. Catching an error needs four things: access to the mistaken step, an expectation of what it should have been, attention to spare, and a point of view different from the one that made it. The overlap in what members know comes from a career that moves through the jobs. The authors say they have "no way to quantify" the trade-offs.
 
-**Used for.** [enough-for-a-decision](model.md#enough-for-a-decision): what is given up when a distinction is left to someone else. People on a team catch each other's errors because each knows more than their own job. The exact version is [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) section 6.
+**Used for.** [the intent](model.md#the-intent): how a group thinks depends on how it is arranged, not only on its members.
 
 **Departs.** The work is ethnography of settled practice and calls itself pure research. An agent has no career through the jobs, so the overlap that catches errors between people has to be supplied some other way. The model does not say how.
 
 **Read.** Full (the introduction, from the author's page; Seifert and Hutchins). The book's chapters were not read.
 
-### Wegner, Giuliano and Hertel, "Cognitive Interdependence in Close Relationships" (1985); Wegner, "Transactive Memory" (1986)
+### Hollan, Hutchins and Kirsh, "Distributed Cognition: Toward a New Foundation for Human-Computer Interaction Research" (2000)
 
-**Says.** People who work together hold a shared memory made of what each knows and of their knowledge of who knows what. To rely on something held elsewhere, a person needs a label for it and its location, and need not know the item. Someone has to be responsible for each kind of information, and it should not be left to chance. Faulty knowledge of where things are held "dooms the system".
+**Says.** Distributed cognition is a perspective on all cognition, not a kind of it. Cognition is spread across people, between heads and the world, and through time. Social organisation is itself a form of cognitive architecture, because it decides how information flows. What matters in a setting is found by watching it. Their example of design without watching is a digital airspeed display that removed features pilots had been using. They say the research programme they propose, which includes design, "does not yet exist".
 
-**Used for.** [enough-for-a-decision](model.md#enough-for-a-decision): the three conditions for leaving a distinction to someone else. The exact version is [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) section 6.
+**Used for.** [the intent](model.md#the-intent): distributed cognition as a way of seeing all of the work. It is also why the model takes it as a way of seeing and not as a method: the paper says the method does not exist yet.
 
-**Departs.** Wegner counts duplication as waste. Hutchins counts overlap as what catches errors. The evidence is two small experiments with couples and pairs, and applying it to a project's notes is inference. The model's short index of which meaning answers what is the nearest thing to his directory.
+**Departs.** The model's first conversation asks at the start which computations must be cheap and for whom. This paper says that cannot be known in advance and is found by observation. The model's loop of making a reading and looking at it is the nearer fit.
 
-**Read.** Full (both chapters).
+**Read.** Full.
 
-### Myhill (1957) and Nerode (1958)
+### Kirsh and Maglio, "On Distinguishing Epistemic from Pragmatic Action" (1994)
 
-**Says.** Two histories are equivalent when no continuation leads them to different answers. The smallest machine that gives the right answers has exactly one state for each class of equivalent histories.
+**Says.** Some actions are taken to change what the actor knows, not to get nearer the goal. They reduce the memory needed, the steps needed, or the chance of error. The value of such an action depends on what the actor is computing at that moment, so simple accounts of cost and benefit fail.
 
-**Used for.** [enough-for-a-decision](model.md#enough-for-a-decision): what to keep depends on what will be asked later. The exact version is [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) section 3.
+**Used for.** [the intent](model.md#the-intent): working out what is wanted is part of the thinking. An action taken to find something out is cognition done through the world, which is what making a reading to look at is.
 
-**Departs.** The theorem is about a fixed set of events and a fixed question. In a project the later questions are not a known set.
+**Departs.** The model's measure for choosing a reading is attention saved against attention spent. On this paper's argument that cannot be worked out from outside the reader. The model does not say so. Reliability is their third measure, and the model's account of cheapness does not mention it.
 
-**Read.** Secondary. The primary papers were not reached.
+**Read.** Part (introduction and discussion).
 
 ### Brandon Kase, *What a Team Needs to Know* (2026)
 
 **Says.** Starting from RFC 002, it asks whether the arrangement of a team can be worked out from a description of the work. For a class of small finite models it shows how to decide who has to read what, what has to be kept, and when no arrangement works. It is a Lean 4 library of about 2,000 statements with a prose report, produced with an AI research agent. Its closing statement is that the work of leading engineering is deciding which distinctions the team is responsible for keeping and who may forget the rest. It says of itself that no team was measured, that its numbers come from constructed models, and that it assumes the acceptable actions are given.
 
-**Used for.** [enough-for-a-decision](model.md#enough-for-a-decision): the test, and that more writing does not always help. [drift-is-the-game](model.md#drift-is-the-game): readings that share a source of error count once. Its main recommendation, to construct two histories that look the same to whoever acts next, is the source of a candidate practice. It is also the proposal [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) tests.
+**Used for.** [the intent](model.md#the-intent): the opening line and its question, which adapt the study's conclusion. [the-first-conversation](model.md#the-first-conversation): the question of two cases that look the same to whoever acts next, and the candidate practice built on it. [drift-is-the-game](model.md#drift-is-the-game): readings that share a source of error count once. It is also the proposal [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) tests.
 
-**Departs.** The model does not take up its headline. The results the RFC keeps are elementary and already known under other names: common knowledge, the Myhill-Nerode construction, the distance condition of coding theory. The study says as much and claims no priority. Its list of six kinds of sufficiency reduces to one condition with the observation varied. Its account of what a person and an agent are each good for is not derived from its models, which contain readers with different views and prices and nothing else. Because it was written from RFC 002, its agreement with that RFC is not independent support.
+**Departs.** The model takes its headline as a way of seeing the work and not as a claim that a team's arrangement can be calculated. The results the RFC keeps are elementary and already known under other names: common knowledge, the Myhill-Nerode construction, the distance condition of coding theory. The study says as much and claims no priority. Its list of six kinds of sufficiency reduces to one condition with the observation varied. Its account of what a person and an agent are each good for is not derived from its models, which contain readers with different views and prices and nothing else. Because it was written from RFC 002, its agreement with that RFC is not independent support.
 
 **Read.** Full (the report and ten chapter documents), kept in [sources](../sources/2026-12-13-brandon-what-a-team-needs-to-know/README.md) as received. The Lean source was read statically for the results used: the statements match the prose, and a search found no proof left open. Nothing was built or run.
 
@@ -350,7 +360,7 @@ Read for [enough-for-a-decision](model.md#enough-for-a-decision). These are the 
 
 Candidates the close reading turned up, with why (werkin-6u2):
 
-- **Hutchins, *Cognition in the Wild* (1995), the chapters.** Only the introduction was read. Chapters 4 to 6 are where overlap of knowledge and the organisation of the team are argued, which bears on [enough-for-a-decision](model.md#enough-for-a-decision).
+- **Hutchins, *Cognition in the Wild* (1995), the chapters.** Only the introduction was read. Chapters 4 to 6 are where overlap of knowledge and the organisation of the team are argued, which bears on [the intent](model.md#the-intent).
 - **Bergson, "The Possible and the Real".** Possibly the nearest thing in Bergson to the thing being made through its readings.
 - **Evans, the book itself**, chapter 14, in place of his summary of it.
 - **Star (2010) in English**, and Galison's 1999 abridgment.

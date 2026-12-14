@@ -1,14 +1,18 @@
 # The model
 
-A model of how parties who think differently, people or agents, work on the same thing. It is one current statement, rewritten in place when the thinking changes. Changes are reviewed in pull requests and git keeps the history.
+A model of engineering as distributed cognition: how parties who think differently, people or agents, work on the same thing. It is one current statement, rewritten in place when the thinking changes. Changes are reviewed in pull requests and git keeps the history.
 
 Each idea has a slug heading, which is how the other notes link to it. Terms are in [GLOSSARY.md](../GLOSSARY.md). What each reference says, and where the model departs from it, is in [prior-art.md](prior-art.md). A question that is still open cites the bd issue that tracks it. The starting material is in [sources/](../sources/).
 
 ## The intent
 
-Two parties who think differently cannot hand each other what is in their heads. They work through artifacts both can read, and each builds an understanding from them. Between people who stayed on the same work, much of what the work meant could stay in heads. With agents it cannot: an agent starts each session with only what is written, and it produces faster than a person can read.
+**Engineering is distributed cognition.** The thinking in a project is not done in one head. It is spread across people, agents and the artifacts between them, and that includes working out what is wanted as well as building it.
 
-The person is still the one who knows what is wanted. So the work is to write down enough that an agent's understanding lands close each time, and to make a misfit cheap for the person to catch. The model is a set of ideas describing what is going on at any moment in that work, not a procedure. In eight lines:
+The artifacts are where that thinking meets. Two parties who think differently cannot hand each other what is in their heads. They work through artifacts both can read, and each builds an understanding from them. Some of those artifacts are given the role of meaning and the rest are readings, and each one makes some computation cheap for a party who can use it.
+
+Between people who stayed on the same work, much of the thinking could stay in heads. With agents it cannot: an agent starts each session with only what is written, and it produces faster than a person can read. So more has to be decided on purpose: which differences have to be kept, who needs to be able to see them and when, and what can safely be forgotten.
+
+The person is still the one who knows what is wanted. So the work is to write down enough that an agent's understanding lands close each time, and to make a misfit cheap for the person to catch. The model is a set of ideas describing what is going on at any moment in that work, not a procedure. In seven lines:
 
 1. An artifact is a sign for the thing, never the thing.
 2. An artifact makes some computations cheap, for a reader who has learned to use it.
@@ -17,7 +21,6 @@ The person is still the one who knows what is wanted. So the work is to write do
 5. A written meaning is not yet a shared one. A reading shown back is the evidence that it was understood.
 6. Meaning is found by computing on readings, and once written down it lets more be computed.
 7. All of it drifts, and noticing drift is one more computation.
-8. Whether an artifact is enough depends on the decision it is for: who acts, what they can see when they act, and what may happen next.
 
 ## The ideas
 
@@ -53,7 +56,7 @@ Three questions can be asked of any artifact.
 | What does it cost to use? | The same information can be cheap in one form and expensive in another, and the cost depends on who is computing. |
 | Does it say what matters? | Showing more does not say which differences matter or what should happen. That has to be stated. |
 
-The three answers are separate: knowing one does not give the others. A full execution trace tells apart more than a statechart does, and it is far worse for finding a dead end. They are linked in one direction, though. An artifact cannot make cheap what it cannot tell apart at all. And leaving things out, which reduces what it can tell apart, is the usual way to make a search cheap. The exact version is in [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md).
+The three answers are separate: knowing one does not give the others. A full execution trace tells apart more than a statechart does, and it is far worse for finding a dead end. They are linked in one direction, though. An artifact cannot make cheap what it cannot tell apart at all. And leaving things out, which reduces what it can tell apart, is the usual way to make a search cheap.
 
 ### contexts-artifact-ceremony
 
@@ -131,7 +134,7 @@ The loop goes like this. Make a reading, with some expectation of what it will s
 - **Rough readings, to find a language.** synesthetica found its visual language by climbing from Unicode to SVG to Canvas to WebGL. The low fidelity was deliberate. A rough reading cannot be judged on its surface, so attention stays on what it says.
 - **A second pass.** generative-morphology's first design was written without an algebra. Working through that design showed what the algebra should be, and the design was then redone from it. The first design was the reading.
 - **A reading that shows what to ask.** In one project a model checker found several violations of stated promises, but a state with no way out was seen on a chart drawn from the same model. Nobody had thought to ask the checker about it. The chart led to a new promise, and the model gained a check.
-- **A reading to play with.** A jig is a panel in the browser for dialling in values by feel. It is for finding out what is wanted, including the part that will never go into words ([RFC 001](../rfcs/rfc_001_what_makes_a_good_jig.md), werkin-afw).
+- **A reading to play with.** A jig is a panel in the browser for dialling in values by feel. It is for finding out what is wanted, including the part that will never go into words (werkin-afw).
 
 A reading can also change what is wanted, not only reveal it. The thing is partly made through its readings, so "found" is partly "invented". That raises a question: if what is wanted moves, what is the change judged against? The answer is that what a person values changes far more slowly than what they want from one piece of work. The slower thing is what lets them judge the faster one.
 
@@ -152,33 +155,13 @@ What follows:
 
 - **Either side can be wrong.** The meaning settles a disagreement between two readings. It does not settle a disagreement between itself and what is wanted. When a reading shows that the meaning is out of date, the meaning is changed on purpose and the readings then follow it again. A reading never overrules the meaning silently.
 - **A reading should not show a difference the meaning does not make.** Suppose the meaning says two baskets holding the same items are the same basket, and a summary page shows them differently because it lists items in the order they were added. Either the page has drifted, or the order matters and the meaning should say so. Both are worth finding out. This matters most for a reading that a person judges by feel: if it can show something the meaning does not decide, what they feel about it tells them nothing about the meaning.
-- **That test has two limits.** It applies only to readings derived from the meaning. The code and a trace always carry more detail than the meaning does, and that is not drift. And passing it is not enough on its own, since a blank page shows no differences at all. The exact version is in [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md). How to compare two readings with each other is open (werkin-a1n).
+- **That test has two limits.** It applies only to readings derived from the meaning. The code and a trace always carry more detail than the meaning does, and that is not drift. And passing it is not enough on its own, since a blank page shows no differences at all. How to compare two readings with each other is open (werkin-a1n).
 - **The cost of a check belongs to the meaning and the reading together.** The meaning says what there is to check, and the form of the reading sets what checking costs. So choosing a form for a reading is partly choosing how cheaply it can be checked. generative-morphology keeps its structures as plain data because data "can be compared, generated by fast-check, and shown in an inspector".
 - **A check needs a trigger as well as a low cost.** Machine checks last because something runs them on every change. A person's check lapses unless something puts it in front of them, in a place where they already work.
 - **A check written from the thing it checks agrees with it by construction.** Behaviour-driven development is the cautionary case. Its scenarios were meant to record a conversation held before the code was written. Many teams kept the scenarios, dropped the conversation and wrote the scenarios after the code. An agent that writes the meaning, the code and the tests in one turn does the same thing. When they agree, that is one author agreeing with itself. Such a check is still worth having for one thing: it shows when behaviour changes from one version to the next. It says nothing about whether the behaviour is what the meaning says.
 - **Independence can come from the person looking.** This is the way out of the previous point. A chart generated from the code agrees with the code, but the person looking at it brings their own expectation, and the chart can contradict that.
 - **Readings that share a source of error count once.** Ten checks built on one wrong definition of success are one check. Two readings from separate sources that agree are evidence. When they disagree, they do not say which of them is wrong. That takes a third reading, or the meaning.
 - **The chain of checks stops somewhere.** A check is itself a reading that could be wrong, so it could be checked too. This stops in one of three places: at a reference reading shaped so much like the meaning that checking it is trivial, at agreement between readings made by separate routes, or at a person looking.
-
-### enough-for-a-decision
-
-**Whether an artifact is enough depends on the decision it is for: who acts, what they can see when they act, and what may happen next.**
-
-"Is this enough context?" has no answer in general. It has one for a particular decision. Whoever acts cannot treat two cases differently if the two look the same to them. So what they can see is enough when, in every group of cases they cannot tell apart, there is one action that is acceptable for all of them.
-
-Take someone on a support desk who has to tell a customer whether an order went through. Their screen shows whether the customer pressed "pay". It does not show whether the bank confirmed the payment. An order that was confirmed and one that is still waiting look the same on that screen. If "yes, it went through" is an acceptable answer for both, the screen is enough. If it is acceptable only for the confirmed order, the screen is not enough, however much else it shows.
-
-This gives a test that can be carried out. **To find out whether a reading is enough, try to build two cases that it shows alike and that call for different treatment.** If no such pair can be built, the reading is enough for that decision. If one can, the pair is worth more than the verdict. Shown to the person who owns the decision, it asks them something they can answer: should these two be treated differently? Often nobody had decided, and the pair is how the question was found.
-
-Three things follow.
-
-- **More writing does not always help.** A brief can only say what was known when it was written. Suppose two cases were the same at that time, look the same to the reader when it acts, and need different treatment. Then no brief separates them. What helps is something the reader can observe when it acts, or a change in what is asked of it. So when an agent gets something wrong there are two different things to ask. Was something left out of the brief? Or did the cases only come apart later?
-- **What to keep depends on what will be asked later.** A summary can be right about now and still lose what a later question needs. Take an alarm that sounds when two of the last three requests failed. Two histories with one failure each look the same now. One more failure sets off the alarm in one and not in the other, depending on whether the earlier failure was the oldest request or the newest. So a handoff, a summary of a session or a kept record has to say what it is for. If nobody has said which later questions it must answer, nothing can safely be dropped from it.
-- **Leaving a distinction to someone else is a trade.** Nobody on a project can tell everything apart, and nobody needs to. A party can leave a distinction to another party, or to an artifact, when three things hold: it knows the distinction exists and where it is held, someone is responsible for it, and it can be reached in time. What is given up is the chance of noticing an error in it. People on a team catch each other's errors because each knows more than their own job. An agent holds nothing between sessions, so for an agent the question is the reverse: what has to be put in front of it again each time.
-
-All of this starts after someone has said what each case calls for. It describes using a meaning, not finding one. Where the meaning is still being found the test still helps, because a pair of cases that nobody knows how to treat is a reading that shows what to ask ([finding-and-using-meaning](#finding-and-using-meaning)).
-
-The exact version, and what was read for it, is in [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md). That RFC also records a larger proposal that this idea does not take up: that engineering as a whole is the design of a system of distributed cognition.
 
 ### agents-change-the-ceremony
 
@@ -190,7 +173,7 @@ Producing is now close to free, and that saving is on the agent's side. Reading 
 
 Because producing is cheap, a reading can be made for the question being asked now, looked at for thirty seconds and thrown away. Three things follow.
 
-- **The durable investment is often the ability to produce a reading again**, not the reading itself: stable ids that let readings refer to the same things, deterministic replay, structured data, reusable generators, recorded examples. Producing a reading again can mean two things. The new one supports the same decisions as the old, or it comes out identical to the old. The second costs more, and it is needed only when someone will compare the two.
+- **The durable investment is often the ability to produce a reading again**, not the reading itself: stable ids that let readings refer to the same things, deterministic replay, structured data, reusable generators, recorded examples.
 - **Whether to keep an artifact depends on how stable the knowledge in it is** and what it would cost to recover, not on its medium. A spec can hold yesterday's misunderstanding as firmly as code can.
 - **Choosing the reading is now the skill, because making it is cheap.** The measure for the choice is the person's attention. A reading is worth making when it saves the person more attention than it costs them to read.
 
@@ -224,12 +207,18 @@ Three questions have come up in every project so far, and a project needs an ans
 
 Several practices that are costly to add later are preconditions of an answer, not independent choices. Replay needs determinism. Laws need a written meaning. Pointing at a structure needs stable ids. Checking against a meaning that refers to the past needs the past recorded. So the early practices follow from this conversation.
 
-The same conversation recurs at every size of work, as five questions. What can I not see? What artifact would make it obvious, and to whom? What does that artifact leave out? How will I know when it disagrees with the thing or with another artifact? Should it be kept, regenerated or thrown away? The first of these has a sharper form in [enough-for-a-decision](#enough-for-a-decision): which two cases would look the same to whoever acts next?
+The same conversation recurs at every size of work, as five questions. What can I not see? What artifact would make it obvious, and to whom? What does that artifact leave out? How will I know when it disagrees with the thing or with another artifact? Should it be kept, regenerated or thrown away? The first has a sharper form: which two cases would look the same to whoever acts next, and should they be treated differently?
 
-## Prior art
+## Background
 
-Every reference has been read. [prior-art.md](prior-art.md) records what each one says, how it was read, and where the model departs from it, with a table by idea at the top.
+The model is written to be read alone. Two things stand behind it.
+
+- **Prior art.** Every reference the model relies on has been read. [prior-art.md](prior-art.md) records what each one says, how it was read, and where the model departs from it, with a table by idea at the top.
+- **RFCs.** The [RFCs](../rfcs/README.md) are the wider material the model is drawn from: explorations, exact accounts and formal checks. They go further than the model does. Each ends with a note of what it did for the model, so how far an idea was tested can be seen without reading the test.
+  - [RFC 001](../rfcs/rfc_001_what_makes_a_good_jig.md), what makes a good jig. It is behind the jig in finding-and-using-meaning.
+  - [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md), what an artifact can tell apart. It is the exact account of the three questions and of the test for drift.
+  - [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md), who needs which distinction, and when. It is behind the intent's opening and its question, and the question of two cases that look alike.
 
 ## Open threads
 
-`bd ready` is the current list. As of this revision: what makes a good jig (werkin-afw, RFC 001); the formal account (werkin-lde, RFC 002) and equality across readings (werkin-a1n); who needs which distinction (werkin-47r, RFC 003); what remains of the first conversation (werkin-sh2); the check that intent is still shared (werkin-ynj); the two readers (werkin-gus); whether the model selects practices (werkin-l7u).
+`bd ready` is the current list. As of this revision: what makes a good jig (werkin-afw); the formal account (werkin-lde) and equality across readings (werkin-a1n); who needs which distinction (werkin-47r); what remains of the first conversation (werkin-sh2); the check that intent is still shared (werkin-ynj); the two readers (werkin-gus); whether the model selects practices (werkin-l7u).
