@@ -7,7 +7,7 @@ What each reference behind [the model](model.md) says, how the model uses it, an
 | Idea | Draws on | Where the model departs |
 |---|---|---|
 | [a-sign-not-the-thing](model.md#a-sign-not-the-thing) | Bergson; Korzybski | Bergson counts what a sign leaves out as loss. Here it is also the value. |
-| [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap) | Simon; Larkin and Simon; Shannon | Computation is wider than theirs: feeling and reframing are included. |
+| [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap) | Simon; Larkin and Simon; Shannon; Kase | Computation is wider than theirs: feeling and reframing are included. |
 | [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony) | Clark; Star and Griesemer; Galison | All are about people who persist. A party that forgets is this model's case. |
 | [meaning-and-readings](model.md#meaning-and-readings) | Elliott; Lamport; Jackson | Elliott requires mathematics. A meaning in prose is this model's extension. |
 | [few-meanings-or-many](model.md#few-meanings-or-many) | Evans; the ViewPoints papers | They divide by team or owner. Here the division is by question. |
@@ -98,6 +98,16 @@ Quotations are given only where the second pass confirmed them against the sourc
 **Departs.** A jig is only the first of the *Ladder*'s three moves, one setting at a time. Victor says that is not enough. The model and RFC 001 have no counterpart to showing every setting at once and stepping back down (raised under werkin-afw). His goal stays fixed throughout; the model's jig is also for finding out what is wanted.
 
 **Read.** Full, both.
+
+### Brandon Kase, a reply to an early version of this model (2026)
+
+**Says.** The representation chosen for a problem decides what can be thought about easily. Checking is one result of that, and so are discovery, communication and noticing that the wrong problem is being solved. A representation is worth as much for what it deliberately forgets as for what it expresses. The algebra that fits is the lattice of information: an observation of the possible executions groups together the ones it cannot tell apart, and observations are ordered by which differences they detect. That lattice is not enough alone. Three things have to be kept apart: what can be told apart, what it costs to compute, and which differences matter. Different questions about one feature can have different authoritative answers. Agents make representations cheap to produce, so "the durable investment is often the ability to produce the representation again". A representation can also take part in creating the idea it was meant to show.
+
+**Used for.** [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap): the three questions, and the move from checking to computation in general. [a-sign-not-the-thing](model.md#a-sign-not-the-thing): what is left out is part of the value. [few-meanings-or-many](model.md#few-meanings-or-many): dividing by question. [agents-change-the-ceremony](model.md#agents-change-the-ceremony): the ability to produce a reading again, and the list of what makes that cheap. It is the starting point of [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md), and it pointed to Shannon, Hunt, Sands and Stucki, Abadi and Lamport, and the ViewPoints papers.
+
+**Departs.** It is a reply written with an AI model, not a paper, and it argues from one product. The model uses general examples in place of that product's. It puts the choice of representation at the centre. The model keeps shared meaning between parties who forget as its subject, and takes the three questions as one idea among several.
+
+**Read.** Full. Kept in [sources](../sources/2026-12-12-brandon-representation-as-a-computational-tool.md) as received.
 
 ## Information and refinement
 

@@ -1,0 +1,67 @@
+{
+  "kind": "dynamic",
+  "input": {
+    "title": "Failover promises a final answer",
+    "states": [
+      {
+        "name": "pending",
+        "allow": [],
+        "edges": [
+          {
+            "move": "poll",
+            "no": [
+              "pending"
+            ],
+            "yes": [
+              "committed"
+            ]
+          },
+          {
+            "move": "failover",
+            "no": [
+              "rolled back"
+            ],
+            "yes": [
+              "committed"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "committed",
+        "allow": [
+          "publish"
+        ],
+        "edges": []
+      },
+      {
+        "name": "rolled back",
+        "allow": [
+          "rollback"
+        ],
+        "edges": []
+      }
+    ],
+    "initial": [
+      "pending"
+    ],
+    "moves": [
+      {
+        "name": "poll",
+        "actor": "agent",
+        "time": 1
+      },
+      {
+        "name": "failover",
+        "actor": "operator",
+        "time": 7
+      }
+    ],
+    "actions": [
+      "publish",
+      "rollback"
+    ],
+    "deadline": 6,
+    "includeController": true
+  }
+}

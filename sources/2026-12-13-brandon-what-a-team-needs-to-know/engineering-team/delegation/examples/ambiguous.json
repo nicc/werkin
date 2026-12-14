@@ -1,0 +1,14 @@
+{
+  "kind": "quorum",
+  "input": {
+    "window": 12,
+    "threshold": 2,
+    "budget": 3,
+    "totals": [
+      4,
+      4,
+      4
+    ],
+    "includeWitness": true
+  }
+}

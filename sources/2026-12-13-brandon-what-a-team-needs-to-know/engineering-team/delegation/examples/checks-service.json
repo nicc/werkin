@@ -1,0 +1,31 @@
+{
+  "kind": "checks",
+  "input": {
+    "title": "Time to notice the first failed diagnostic",
+    "checks": [
+      {
+        "name": "lease",
+        "time": 1,
+        "target": 4
+      },
+      {
+        "name": "replica",
+        "time": 2,
+        "target": 6
+      },
+      {
+        "name": "canary",
+        "time": 5,
+        "target": 16
+      },
+      {
+        "name": "load replay",
+        "time": 10,
+        "target": 36
+      }
+    ],
+    "denominator": 2,
+    "includeOrders": true,
+    "preserveOrder": false
+  }
+}

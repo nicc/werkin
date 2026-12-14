@@ -1,0 +1,52 @@
+{
+  "kind": "dynamic",
+  "input": {
+    "title": "Silent loss of the pending request",
+    "states": [
+      {
+        "name": "pending",
+        "allow": [],
+        "edges": [
+          {
+            "move": "poll",
+            "no": [
+              "pending",
+              "record lost"
+            ],
+            "yes": [
+              "committed"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "committed",
+        "allow": [
+          "publish"
+        ],
+        "edges": []
+      },
+      {
+        "name": "record lost",
+        "allow": [],
+        "edges": []
+      }
+    ],
+    "initial": [
+      "pending"
+    ],
+    "moves": [
+      {
+        "name": "poll",
+        "actor": "agent",
+        "time": 1
+      }
+    ],
+    "actions": [
+      "publish",
+      "rollback"
+    ],
+    "deadline": 6,
+    "includeController": true
+  }
+}

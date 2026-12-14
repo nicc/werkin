@@ -1,0 +1,37 @@
+{
+  "kind": "agreement",
+  "input": {
+    "title": "Can the live and recovered evidence agree on whether we acknowledged?",
+    "cases": [
+      "complete",
+      "pending",
+      "absent"
+    ],
+    "required": [
+      "complete"
+    ],
+    "forbidden": [
+      "absent"
+    ],
+    "groups": [
+      {
+        "name": "Live view of an attempted mark",
+        "members": [
+          "complete",
+          "pending"
+        ],
+        "cost": 3,
+        "editable": true
+      },
+      {
+        "name": "Recovered view without a receipt",
+        "members": [
+          "pending",
+          "absent"
+        ],
+        "cost": 4,
+        "editable": true
+      }
+    ]
+  }
+}

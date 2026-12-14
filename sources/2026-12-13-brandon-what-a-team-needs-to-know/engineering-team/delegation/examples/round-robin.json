@@ -1,0 +1,72 @@
+{
+  "kind": "capacity",
+  "input": {
+    "title": "Surplus at the end of every pair of jobs",
+    "resources": [
+      "attention",
+      "compute"
+    ],
+    "modes": [
+      "check"
+    ],
+    "start": "check",
+    "initial": [
+      5,
+      0
+    ],
+    "jobs": [
+      {
+        "mode": "check",
+        "name": "manual",
+        "no": {
+          "next": "check",
+          "earn": [
+            6,
+            6
+          ],
+          "spend": [
+            11,
+            0
+          ]
+        },
+        "yes": {
+          "next": "check",
+          "earn": [
+            6,
+            6
+          ],
+          "spend": [
+            11,
+            0
+          ]
+        }
+      },
+      {
+        "mode": "check",
+        "name": "automated",
+        "no": {
+          "next": "check",
+          "earn": [
+            6,
+            6
+          ],
+          "spend": [
+            0,
+            11
+          ]
+        },
+        "yes": {
+          "next": "check",
+          "earn": [
+            6,
+            6
+          ],
+          "spend": [
+            0,
+            11
+          ]
+        }
+      }
+    ]
+  }
+}

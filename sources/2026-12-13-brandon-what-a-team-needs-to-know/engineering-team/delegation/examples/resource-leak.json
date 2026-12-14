@@ -1,0 +1,40 @@
+{
+  "kind": "capacity",
+  "input": {
+    "title": "A small recurring deficit",
+    "resources": [
+      "maintenance minutes"
+    ],
+    "modes": [
+      "work"
+    ],
+    "start": "work",
+    "initial": [
+      30
+    ],
+    "jobs": [
+      {
+        "mode": "work",
+        "name": "maintain",
+        "no": {
+          "next": "work",
+          "earn": [
+            3
+          ],
+          "spend": [
+            4
+          ]
+        },
+        "yes": {
+          "next": "work",
+          "earn": [
+            3
+          ],
+          "spend": [
+            4
+          ]
+        }
+      }
+    ]
+  }
+}

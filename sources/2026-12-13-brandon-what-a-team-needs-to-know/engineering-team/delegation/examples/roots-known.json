@@ -1,0 +1,88 @@
+{
+  "kind": "provenance",
+  "input": {
+    "title": "Can we promise playback after a relaunch?",
+    "failures": 1,
+    "identified": true,
+    "sources": [
+      "index writer",
+      "storage fixture",
+      "relaunch harness",
+      "audio decoder",
+      "device session"
+    ],
+    "checks": [
+      {
+        "name": "badge",
+        "cost": 1,
+        "depends": [
+          "index writer"
+        ]
+      },
+      {
+        "name": "durability query",
+        "cost": 2,
+        "depends": [
+          "storage fixture"
+        ]
+      },
+      {
+        "name": "exported durability report",
+        "cost": 1,
+        "depends": [
+          "storage fixture"
+        ]
+      },
+      {
+        "name": "restart playback",
+        "cost": 4,
+        "depends": [
+          "relaunch harness",
+          "audio decoder"
+        ]
+      },
+      {
+        "name": "device round trip",
+        "cost": 6,
+        "depends": [
+          "device session"
+        ]
+      }
+    ],
+    "cases": [
+      {
+        "name": "durable",
+        "decision": "safe",
+        "readings": [
+          "marked",
+          "yes",
+          "yes",
+          "plays",
+          "plays"
+        ]
+      },
+      {
+        "name": "cached only",
+        "decision": "hold",
+        "readings": [
+          "marked",
+          "no",
+          "no",
+          "fails",
+          "fails"
+        ]
+      },
+      {
+        "name": "missing",
+        "decision": "hold",
+        "readings": [
+          "missing",
+          "no",
+          "no",
+          "fails",
+          "fails"
+        ]
+      }
+    ]
+  }
+}

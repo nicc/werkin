@@ -1,0 +1,8 @@
+{
+  "kind": "refresh",
+  "input": {
+    "title": "Two rounds to initialize a rolling all-clear record",
+    "initialNewestFirst": [false,false,false,false,false,false,true,false,true,false,false,true],
+    "arrivals": [false,false,false,false,false,true,false,false]
+  }
+}

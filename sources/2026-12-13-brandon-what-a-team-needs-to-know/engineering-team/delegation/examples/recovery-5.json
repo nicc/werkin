@@ -1,0 +1,114 @@
+{
+  "kind": "portfolio",
+  "input": {
+    "title": "Illustrative recovery decision",
+    "artifacts": [],
+    "probes": [
+      {
+        "name": "mark survived",
+        "actor": "agent",
+        "time": 1,
+        "cost": 0,
+        "requires": []
+      },
+      {
+        "name": "phrase plays",
+        "actor": "agent",
+        "time": 1,
+        "cost": 0,
+        "requires": []
+      },
+      {
+        "name": "strict promise",
+        "actor": "owner",
+        "time": 5,
+        "cost": 1,
+        "requires": []
+      }
+    ],
+    "actions": [
+      "fail",
+      "pass"
+    ],
+    "jobs": [
+      {
+        "name": "Does this recovery keep the promise?",
+        "deadline": 5,
+        "scenarios": [
+          {
+            "name": "lost · lenient",
+            "answers": [
+              false,
+              false,
+              false
+            ],
+            "allow": [
+              "fail"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "lost · strict",
+            "answers": [
+              false,
+              false,
+              true
+            ],
+            "allow": [
+              "fail"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "mark only · lenient",
+            "answers": [
+              true,
+              false,
+              false
+            ],
+            "allow": [
+              "pass"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "mark only · strict",
+            "answers": [
+              true,
+              false,
+              true
+            ],
+            "allow": [
+              "fail"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "playable · lenient",
+            "answers": [
+              true,
+              true,
+              false
+            ],
+            "allow": [
+              "pass"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "playable · strict",
+            "answers": [
+              true,
+              true,
+              true
+            ],
+            "allow": [
+              "pass"
+            ],
+            "frequency": 1
+          }
+        ]
+      }
+    ]
+  }
+}

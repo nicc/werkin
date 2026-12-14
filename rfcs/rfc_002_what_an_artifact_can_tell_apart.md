@@ -138,6 +138,7 @@ Nothing new in the notes. The plain-language statements are already in [model.md
 
 ## References
 
+- Brandon Kase, a reply to an early version of the model (2026), kept in [sources](../sources/2026-12-12-brandon-representation-as-a-computational-tool.md). The starting point of this RFC: the lattice of information as the fitting structure, and the separation of information, cost and specification.
 - Shannon, "The lattice theory of information" (1953).
 - Landauer and Redmond, "A lattice of information" (1993). Cited through Hunt, Sands and Stucki; not read.
 - Hunt, Sands and Stucki, "Reconciling Shannon and Scott with a Lattice of Computable Information", POPL 2023, arXiv 2211.10099.

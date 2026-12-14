@@ -1,0 +1,17 @@
+{
+  "kind": "latency",
+  "input": {
+    "first": [
+      4,
+      4,
+      9
+    ],
+    "second": [
+      6,
+      6,
+      6
+    ],
+    "deadline": 10,
+    "budget": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "batches",
+  "input": {
+    "title": "Four misses across 64 regions",
+    "checks": 64,
+    "thresholds": [4],
+    "rounds": 5,
+    "includePolicy": false
+  }
+}

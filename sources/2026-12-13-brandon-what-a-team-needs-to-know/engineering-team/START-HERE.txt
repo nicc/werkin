@@ -1,0 +1,20 @@
+WHAT A TEAM NEEDS TO KNOW
+Engineering research / 12-13 December 2026
+
+Open engineering-team-report.html in a modern browser to read the full report offline.
+It includes the interactive study, source lines, all proof links and 73 example outputs.
+
+Use engineering-team-field-guide.pdf for a four-page workshop introduction.
+The final page contains seven editable fields.
+
+The report is also in delegation/REPORT.md.
+Start with delegation/README.md for the Lean project and lab.
+The proofs target Lean 4.19.0 with only its bundled libraries.
+Build products and the compiler are omitted from the archive.
+From this folder, run python3 verify_sensitivity.py for a separate Python check
+of the reported sensitivity results using explicit damaged readings.
+This verification needs no Lean installation.
+The included pilot inputs are synthetic. Proofs have the scope of the stated models.
+
+From this folder before editing any file, check the supplied manifest with
+sha256sum --check SHA256SUMS

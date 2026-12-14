@@ -1,0 +1,24 @@
+{
+  "kind": "framing",
+  "input": {
+    "workers": [
+      "editor",
+      "runner"
+    ],
+    "assignments": [
+      "editor",
+      "runner",
+      "editor",
+      "editor",
+      "editor",
+      "editor",
+      "runner",
+      "runner",
+      "runner",
+      "editor",
+      "runner",
+      "runner"
+    ],
+    "maxFrame": 4
+  }
+}

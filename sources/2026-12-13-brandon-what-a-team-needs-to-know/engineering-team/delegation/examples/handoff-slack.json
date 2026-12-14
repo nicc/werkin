@@ -1,0 +1,10 @@
+{
+  "kind": "routing",
+  "input": {
+    "workers": 2,
+    "units": 64,
+    "followUps": 61,
+    "messages": 16,
+    "cycles": 100
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "kind": "dynamic",
+  "input": {
+    "title": "Waiting indefinitely is safe",
+    "states": [
+      {
+        "name": "pending",
+        "allow": [],
+        "edges": [
+          {
+            "move": "poll",
+            "no": [
+              "pending"
+            ],
+            "yes": [
+              "committed"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "committed",
+        "allow": [
+          "publish"
+        ],
+        "edges": []
+      }
+    ],
+    "initial": [
+      "pending"
+    ],
+    "moves": [
+      {
+        "name": "poll",
+        "actor": "agent",
+        "time": 1
+      }
+    ],
+    "actions": [
+      "publish",
+      "rollback"
+    ],
+    "deadline": 6,
+    "includeController": true
+  }
+}

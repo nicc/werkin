@@ -1,0 +1,97 @@
+{
+  "kind": "portfolio",
+  "input": {
+    "title": "Shared replay investment",
+    "artifacts": [
+      {
+        "name": "stable scenario keys",
+        "build": 5
+      },
+      {
+        "name": "replay adapter",
+        "build": 6
+      }
+    ],
+    "probes": [
+      {
+        "name": "manual inspection",
+        "actor": "owner",
+        "time": 4,
+        "cost": 4,
+        "requires": []
+      },
+      {
+        "name": "replay assertion",
+        "actor": "agent",
+        "time": 1,
+        "cost": 0,
+        "requires": [
+          "stable scenario keys",
+          "replay adapter"
+        ]
+      }
+    ],
+    "actions": [
+      "hold",
+      "release"
+    ],
+    "jobs": [
+      {
+        "name": "device migration",
+        "deadline": 4,
+        "scenarios": [
+          {
+            "name": "broken",
+            "answers": [
+              false,
+              false
+            ],
+            "allow": [
+              "hold"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "intact",
+            "answers": [
+              true,
+              true
+            ],
+            "allow": [
+              "release"
+            ],
+            "frequency": 1
+          }
+        ]
+      },
+      {
+        "name": "restart after sync",
+        "deadline": 4,
+        "scenarios": [
+          {
+            "name": "broken",
+            "answers": [
+              false,
+              false
+            ],
+            "allow": [
+              "hold"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "intact",
+            "answers": [
+              true,
+              true
+            ],
+            "allow": [
+              "release"
+            ],
+            "frequency": 1
+          }
+        ]
+      }
+    ]
+  }
+}

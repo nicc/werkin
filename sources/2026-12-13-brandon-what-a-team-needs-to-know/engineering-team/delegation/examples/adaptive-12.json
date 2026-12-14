@@ -1,0 +1,10 @@
+{
+  "kind": "batches",
+  "input": {
+    "title": "Escalate if at least four of twelve owners flag a problem",
+    "checks": 12,
+    "thresholds": [4],
+    "rounds": 3,
+    "includePolicy": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "migrate",
+  "input": {
+    "window": 10000,
+    "fromThresholds": [11],
+    "toThresholds": [11,10,9,8,7,6,5,4,3,2,1],
+    "extraBits": 4,
+    "waitEvents": 6
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "kind": "context",
+  "input": {
+    "title": "What must survive an agent handoff?",
+    "events": [
+      "play",
+      "relaunch"
+    ],
+    "states": [
+      {
+        "name": "durable A",
+        "display": "Marked",
+        "targets": [
+          "listening",
+          "durable A"
+        ]
+      },
+      {
+        "name": "durable B",
+        "display": "Marked",
+        "targets": [
+          "listening",
+          "durable B"
+        ]
+      },
+      {
+        "name": "cache only",
+        "display": "Marked",
+        "targets": [
+          "listening",
+          "mark without audio"
+        ]
+      },
+      {
+        "name": "mark without audio",
+        "display": "Marked",
+        "targets": [
+          "failed",
+          "mark without audio"
+        ]
+      },
+      {
+        "name": "listening",
+        "display": "Playing",
+        "targets": [
+          "listening",
+          "listening"
+        ]
+      },
+      {
+        "name": "failed",
+        "display": "Unavailable",
+        "targets": [
+          "failed",
+          "failed"
+        ]
+      }
+    ]
+  }
+}

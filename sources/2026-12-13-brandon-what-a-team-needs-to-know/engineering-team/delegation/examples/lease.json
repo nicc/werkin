@@ -1,0 +1,74 @@
+{
+  "kind": "context",
+  "input": {
+    "title": "Expiry of a rollout lease",
+    "events": [
+      "tick"
+    ],
+    "states": [
+      {
+        "name": "remaining 0",
+        "display": "expired",
+        "targets": [
+          "remaining 0"
+        ]
+      },
+      {
+        "name": "remaining 1",
+        "display": "valid",
+        "targets": [
+          "remaining 0"
+        ]
+      },
+      {
+        "name": "remaining 2",
+        "display": "valid",
+        "targets": [
+          "remaining 1"
+        ]
+      },
+      {
+        "name": "remaining 3",
+        "display": "valid",
+        "targets": [
+          "remaining 2"
+        ]
+      },
+      {
+        "name": "remaining 4",
+        "display": "valid",
+        "targets": [
+          "remaining 3"
+        ]
+      },
+      {
+        "name": "remaining 5",
+        "display": "valid",
+        "targets": [
+          "remaining 4"
+        ]
+      },
+      {
+        "name": "remaining 6",
+        "display": "valid",
+        "targets": [
+          "remaining 5"
+        ]
+      },
+      {
+        "name": "remaining 7",
+        "display": "valid",
+        "targets": [
+          "remaining 6"
+        ]
+      },
+      {
+        "name": "remaining 8",
+        "display": "valid",
+        "targets": [
+          "remaining 7"
+        ]
+      }
+    ]
+  }
+}

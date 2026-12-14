@@ -1,0 +1,72 @@
+{
+  "kind": "capacity",
+  "input": {
+    "title": "One repair slot for every four ordinary operations",
+    "resources": [
+      "pending",
+      "free slots"
+    ],
+    "modes": [
+      "arrival"
+    ],
+    "start": "arrival",
+    "initial": [
+      0,
+      4
+    ],
+    "jobs": [
+      {
+        "mode": "arrival",
+        "name": "defer cleanup",
+        "no": {
+          "next": "arrival",
+          "earn": [
+            1,
+            0
+          ],
+          "spend": [
+            0,
+            1
+          ]
+        },
+        "yes": {
+          "next": "arrival",
+          "earn": [
+            1,
+            0
+          ],
+          "spend": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "mode": "arrival",
+        "name": "full compaction",
+        "no": {
+          "next": "arrival",
+          "earn": [
+            0,
+            4
+          ],
+          "spend": [
+            4,
+            0
+          ]
+        },
+        "yes": {
+          "next": "arrival",
+          "earn": [
+            0,
+            4
+          ],
+          "spend": [
+            4,
+            0
+          ]
+        }
+      }
+    ]
+  }
+}

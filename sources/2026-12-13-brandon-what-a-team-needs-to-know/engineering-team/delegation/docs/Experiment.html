@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The cost of keeping the same promise</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 var(--font-sans,system-ui);color:var(--foreground,inherit);--install:var(--chart-1,#047e76);--memory:var(--chart-4,#c18e26);--quiet:var(--muted-foreground,#777);--line:var(--border,#8885)}
+p{margin:0 0 12px}button{color:inherit;font:inherit;font-size:13px;cursor:pointer;border-radius:var(--radius,7px);border:1px solid var(--line);background:transparent;min-height:36px;padding:5px 11px}
+button[aria-pressed=true]{background:var(--secondary,#87878717);border-color:var(--install);box-shadow:inset 0 0 0 1px var(--install);font-weight:600}button:focus-visible{outline:2px solid var(--ring,currentColor)}
+ul{padding:0;margin:0;list-style:none}#top{display:flex;gap:6px;margin:12px 0 14px;flex-wrap:wrap}#key{display:flex;gap:16px;align-items:center;font-size:12px;color:var(--quiet)}
+#key i{display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:2px}#bars{height:145px;padding:7px 0}
+.row{display:grid;grid-template-columns:minmax(100px,28%) 1fr 32px;align-items:center;gap:7px;height:43px;font-size:13px;font-variant-numeric:tabular-nums}
+.stack{display:flex;background:var(--muted,#7771);border-radius:4px;height:23px;overflow:hidden}
+.stack i{display:block;height:23px}b{font-variant-numeric:tabular-nums}.row strong{text-align:right;font-family:var(--font-mono,monospace)}
+.row button{padding:2px 4px;min-height:31px;font-size:12px}
+.info{border-top:1px solid var(--line);padding:12px 0 4px}.facts{font-size:15px;margin-bottom:8px}
+.detail{display:grid;grid-template-columns:120px 1fr;margin:5px 0;font-size:13px;align-items:start;gap:10px}
+.detail span:first-child{font-weight:600}.note{font-size:12px;color:var(--quiet);margin:9px 0 0;line-height:1.45}
+@media(max-width:470px){.detail{grid-template-columns:97px 1fr}.row{grid-template-columns:108px 1fr 26px}.facts{font-size:14px}button{font-size:12px;padding:5px 7px}#key{gap:10px}}
+</style></head><body>
+<p>Two readers need the same answer about a mark. A staged write might finish or be interrupted. Change the promise and select a failure model to see which evidence each reader needs.</p>
+<div id="top" role="group" aria-label="Required duration"><button data-mode="only">Decide once</button><button data-mode="live">Keep deciding after writes</button></div>
+<div id="key"><span><i style="background:var(--install)"></i>Artifact setup</span><span><i style="background:var(--memory)"></i>Memory provision</span><span style="margin-left:auto">Total cost</span></div>
+<div id="bars" role="group" aria-label="Minimum cost by failure model"></div>
+<div class="info" aria-live="polite" id="facts"></div>
+<p class="note">Synthetic inputs · Each extra bit across both readers costs three units. Identifying a failed source is assumed free. The chart shows recorded optima from the Lean lab.</p>
+<script>
+const series={"cleanlive": {"setup": 4, "bitsPerReader": 2, "states": 3, "total": 10, "readers": [{"reads": ["record journal"], "reader": "live indicator"}, {"reads": ["record journal"], "reader": "recovery helper"}], "installed": ["record journal"]}, "cleanonly": {"setup": 2, "bitsPerReader": 1, "states": 2, "total": 5, "readers": [{"reads": ["durable receipt"], "reader": "live indicator"}, {"reads": ["durable receipt"], "reader": "recovery helper"}], "installed": ["durable receipt"]}, "taggedlive": {"setup": 9, "bitsPerReader": 2, "states": 3, "total": 15, "readers": [{"reads": ["attempt signal", "durable receipt", "record journal"], "reader": "live indicator"}, {"reads": ["pending ledger", "durable receipt", "record journal"], "reader": "recovery helper"}], "installed": ["attempt signal", "pending ledger", "durable receipt", "record journal"]}, "taggedonly": {"setup": 6, "bitsPerReader": 1, "states": 2, "total": 9, "readers": [{"reads": ["durable receipt", "record journal"], "reader": "live indicator"}, {"reads": ["durable receipt", "record journal"], "reader": "recovery helper"}], "installed": ["durable receipt", "record journal"]}, "silentlive": {"setup": 15, "bitsPerReader": 2, "states": 3, "total": 21, "readers": [{"reads": ["attempt signal", "durable receipt", "record journal", "independent replay"], "reader": "live indicator"}, {"reads": ["pending ledger", "durable receipt", "record journal", "independent replay"], "reader": "recovery helper"}], "installed": ["attempt signal", "pending ledger", "durable receipt", "record journal", "independent replay"]}, "silentonly": {"setup": 12, "bitsPerReader": 1, "states": 2, "total": 15, "readers": [{"reads": ["durable receipt", "record journal", "independent replay"], "reader": "live indicator"}, {"reads": ["durable receipt", "record journal", "independent replay"], "reader": "recovery helper"}], "installed": ["durable receipt", "record journal", "independent replay"]}};
+const names={clean:"No failure",tagged:"Fault named",silent:"Fault silent"};
+let mode="live",choice="silent";
+for(const k of Object.keys(names)){
+ const row=document.createElement("div");row.className="row";
+ row.innerHTML='<button data-key="'+k+'">'+names[k]+'</button><div class="stack"><i style="background:var(--install)"></i><i style="background:var(--memory)"></i></div><strong></strong>';
+ document.getElementById("bars").appendChild(row);
+ row.querySelector('button').onclick=()=>{choice=k;draw()};
+}
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;draw()});
+function draw(){
+ document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",String(mode===b.dataset.mode)));
+ document.querySelectorAll("[data-key]").forEach(b=>{
+   const x=series[b.dataset.key+mode],cell=b.parentNode;
+   b.setAttribute("aria-pressed",String(choice===b.dataset.key));
+   b.setAttribute("aria-label",names[b.dataset.key]+". Setup "+x.setup+", memory "+(x.total-x.setup)+", total "+x.total);
+   cell.querySelector("strong").textContent=x.total;
+   cell.querySelectorAll("i").forEach((s,i)=>s.style.width=100*(i?x.total-x.setup:x.setup)/21+"%");
+ });
+ const a=series[choice+mode],m=a.installed.length;
+ const plural=(n,unit)=>n+" "+unit+(n===1?"":"s");
+ const detail=(k,v)=>'<div class="detail"><span>'+k+'</span><span>'+v+'</span></div>';
+ const one=a.readers[0].reads,two=a.readers[1].reads;
+ const common=one.filter(v=>two.includes(v));
+ document.getElementById("facts").innerHTML='<div class="facts"><b>'+plural(m,"artifact")+' · '+a.states+' states · '+plural(a.bitsPerReader,"bit")+' per reader</b></div>'+
+ detail("Both read",common.join(", "))+
+ (one.length>common.length?detail("Live only",one.filter(v=>!common.includes(v)).join(", ")):"")+
+ (two.length>common.length?detail("Helper only",two.filter(v=>!common.includes(v)).join(", ")):"")+
+ detail("Why",mode==="live"?"Staged must remain distinct from both durable and absent. A later event can separate it from either.":"For a single decision, the reader may group staged with absent.");
+}
+draw();
+</script></body></html>

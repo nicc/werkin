@@ -1,0 +1,72 @@
+{
+  "kind": "capacity",
+  "input": {
+    "title": "Same workload with no opening buffer",
+    "resources": [
+      "rare readiness",
+      "rare consent"
+    ],
+    "modes": [
+      "review"
+    ],
+    "start": "review",
+    "initial": [
+      0,
+      0
+    ],
+    "jobs": [
+      {
+        "mode": "review",
+        "name": "editor first",
+        "no": {
+          "next": "review",
+          "earn": [
+            26,
+            26
+          ],
+          "spend": [
+            22,
+            30
+          ]
+        },
+        "yes": {
+          "next": "review",
+          "earn": [
+            26,
+            26
+          ],
+          "spend": [
+            22,
+            30
+          ]
+        }
+      },
+      {
+        "mode": "review",
+        "name": "owner first",
+        "no": {
+          "next": "review",
+          "earn": [
+            26,
+            26
+          ],
+          "spend": [
+            30,
+            22
+          ]
+        },
+        "yes": {
+          "next": "review",
+          "earn": [
+            26,
+            26
+          ],
+          "spend": [
+            30,
+            22
+          ]
+        }
+      }
+    ]
+  }
+}

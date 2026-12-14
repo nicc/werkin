@@ -1,0 +1,10 @@
+{
+  "kind": "batches",
+  "input": {
+    "title": "Is there exactly one candidate for the conflicting edit?",
+    "checks": 6,
+    "labels": ["no", "yes", "no", "no", "no", "no", "no"],
+    "rounds": 7,
+    "includePolicy": true
+  }
+}

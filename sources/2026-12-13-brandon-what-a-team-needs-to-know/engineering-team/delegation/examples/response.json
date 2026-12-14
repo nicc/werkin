@@ -1,0 +1,100 @@
+{
+  "kind": "capacity",
+  "input": {
+    "title": "A bounded burst after a routine check",
+    "resources": [
+      "attention",
+      "runner units"
+    ],
+    "modes": [
+      "triage",
+      "blocked",
+      "clear"
+    ],
+    "start": "triage",
+    "initial": [
+      0,
+      0
+    ],
+    "jobs": [
+      {
+        "mode": "triage",
+        "name": "observe",
+        "no": {
+          "next": "blocked",
+          "earn": [
+            2,
+            3
+          ],
+          "spend": [
+            0,
+            1
+          ]
+        },
+        "yes": {
+          "next": "clear",
+          "earn": [
+            2,
+            3
+          ],
+          "spend": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "mode": "blocked",
+        "name": "escalate",
+        "no": {
+          "next": "triage",
+          "earn": [
+            0,
+            0
+          ],
+          "spend": [
+            2,
+            1
+          ]
+        },
+        "yes": {
+          "next": "triage",
+          "earn": [
+            0,
+            0
+          ],
+          "spend": [
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "mode": "clear",
+        "name": "self-serve",
+        "no": {
+          "next": "triage",
+          "earn": [
+            0,
+            0
+          ],
+          "spend": [
+            1,
+            2
+          ]
+        },
+        "yes": {
+          "next": "triage",
+          "earn": [
+            0,
+            0
+          ],
+          "spend": [
+            1,
+            2
+          ]
+        }
+      }
+    ]
+  }
+}

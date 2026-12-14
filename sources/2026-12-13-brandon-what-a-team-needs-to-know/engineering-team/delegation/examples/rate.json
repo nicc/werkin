@@ -1,0 +1,9 @@
+{
+  "kind": "rate",
+  "input": {
+    "fixedWidth": 64,
+    "widthPerCut": 1,
+    "tolerance": 40,
+    "initialWidth": 1
+  }
+}
