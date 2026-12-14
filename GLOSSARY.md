@@ -50,6 +50,8 @@ Terms as we use them in this project. Alphabetical. A new term is added here in 
 
 **reading** — any shared artifact that is not a meaning: a labelled diagram, a spec, a lint rule, a test, a jig, the code. Chosen for the computations it makes cheap. Some readings are derived from the meaning and show part of it; others, such as the code, are what it is the meaning of and carry more than it does. Readings are how a meaning is found, and a reading shown back is the evidence that a written meaning was understood.
 
+**repository of practices** — the second output: the practices kept in one place, each in its canonical form. The scaffold draws from it, a practice is revised in it after projects have used it, and it can be explored.
+
 **rule** — a practice carried into a new project where its cue applies. It is a rule in the sense the source projects use: a violation must be explicit, intentional and justified. (Distinguish from **candidate**.)
 
 **scaffold** — the first output: what starts a new project with practices drawn from this knowledge base. A discussion with an agent, not a generator or a questionnaire, and not operated from a menu. See [notes/outputs.md](notes/outputs.md).

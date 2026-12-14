@@ -2,10 +2,10 @@
 
 A knowledge base of Nic's ideas about agentic engineering and engineering practice in general. Nic talks through ideas from several angles; Claude synthesises them into one coherent model and maintains the notes. There is no code.
 
-It has two intended outputs, both derived from the knowledge held here and neither built yet ([notes/outputs.md](notes/outputs.md)). The knowledge is the source; the notes are its current implementation.
+It has two intended outputs, both derived from the knowledge held here ([notes/outputs.md](notes/outputs.md)). The first is not built. The second exists in a first form as [notes/practices.md](notes/practices.md). The knowledge is the source; the notes are its current implementation.
 
 1. **Starting a new project.** A discussion in which an agent draws practices from here as they are needed. Not a generator, a menu or a questionnaire.
-2. **Exploring the topic space.** Mainly in dialogue with Claude; possibly later as something visual.
+2. **A repository of practices.** Each practice kept in its canonical form. Output 1 draws from it, through the model. It is also where Nic revises practices after projects have used them, and where the practices and ideas are explored, mainly in dialogue with Claude and possibly later as something visual.
 
 ## Where things are
 
@@ -14,7 +14,7 @@ It has two intended outputs, both derived from the knowledge held here and neith
 | The front page for a person: what the repo is for, a short synthesis of the model, and where things are | [README.md](README.md) |
 | The model: an intent and a set of ideas, and nothing else | [notes/model.md](notes/model.md) |
 | What each reference says, how it was read, and where the model departs from it | [notes/prior-art.md](notes/prior-art.md) |
-| Practices from Nic's other projects, each a rule or a candidate, with sources | [notes/practices.md](notes/practices.md) |
+| The repository of practices: from Nic's other projects, each a rule or a candidate, with sources | [notes/practices.md](notes/practices.md) |
 | The wider material the model is drawn from: discussions not settled yet, exact accounts, formal checks | [rfcs/](rfcs/README.md) |
 | What the two outputs are meant to be like, and what follows | [notes/outputs.md](notes/outputs.md) |
 | Terms | [GLOSSARY.md](GLOSSARY.md) |

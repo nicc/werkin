@@ -6,6 +6,8 @@ What the knowledge base is for, and what follows for how it is kept.
 
 The knowledge is the source. The notes are an implementation of it. Whatever form holds the knowledge (these notes now, perhaps a graph later) is what the outputs are derived from, and no output is maintained beside it as a second copy.
 
+The two outputs are not side by side. The second is the practices themselves, kept so that they can be used and worked on. The first is a use of the second: a conversation that draws practices from it. The model is what connects the two, and the last section says how.
+
 In the model's own terms the notes are a reading. They are the only one at present, so for now they are also where the knowledge is stated.
 
 ## 1. Starting a new project (the scaffold)
@@ -56,21 +58,36 @@ generative-morphology's four RFCs came from one long session. The project starte
 
 So one large design step can be the right first move when the meaning is still being found, with the slice following once it is written down. What remains unsettled is narrower: whether a new project gets its document set on day one or as each document is first needed. mpc-stumbler created the files and left them empty.
 
-## 2. Exploring the topic space
+## 2. The repository of practices
 
-### The experience
+### What it is
 
-Primarily dialogue with an agent: the knowledge is explored by talking about it. Models that can be explored visually are also of interest. They might be hosted as a showcase, used to communicate the ideas, or built as a data-visualisation toy. How this will be used is not known yet. Explorability is fundamental and may take several forms.
+The practices, kept in one place, each in its canonical form. An entry says what the practice is, whether it is a rule or a candidate, where it has been seen, which idea in the model it serves, and the cue that makes it relevant ([practices.md](practices.md)).
 
-The practices are part of what is explored. It should be possible to list them, look through them and work on them in isolation: run a few projects, come back, update them, and ask of the ones that are not coming up why not.
+It has three uses.
+
+- **It supplies the scaffold.** The conversation that starts a project draws its practices from here. It reaches them through the model: by the idea a practice serves and by its cue.
+- **It is where a practice is worked on.** A project takes a practice from here and adapts it. What is learned there comes back, and the entry here is revised. So the entry here is the canonical version, and a project's copy is one use of it. It should be possible to list the practices, look through them and work on them in isolation: run a few projects, come back, update them, and ask of the ones that are not coming up why not.
+- **It can be explored.** The practices and the ideas behind them are explored primarily in dialogue with an agent, by talking about them. Models that can be explored visually are also of interest. They might be hosted as a showcase, used to communicate the ideas, or built as a data-visualisation toy. How this will be used is not known yet. Explorability is fundamental and may take several forms.
+
+### Where it stands
+
+The entries were extracted from four projects and stay close to those projects' own words. They have not been reviewed one by one (werkin-pnd). Until they have been, the versions in the source projects are the originals and the entries here are copies of them.
 
 ### What follows
 
 - **Addressable pieces.** Ideas in [model.md](model.md) and entries in [practices.md](practices.md) each have a slug heading and link to each other by it. That is as much structure as the content has earned so far. No graph, schema or tooling until a shape repeats and a use asks for it.
-- **A record of use.** Asking why a practice is not coming up needs a record of where each was adopted and when its cue fired. Nothing records that yet (werkin-ibq).
+- **A record of use.** Asking why a practice is not coming up needs a record of where each was adopted and when its cue fired. Revising an entry after a project has used it needs the same record. Nothing keeps it yet (werkin-ibq).
 - **A practice is a rule or a candidate.** A rule is carried into a new project where its cue applies. A candidate is worth trying and not yet decided. Where it has been seen is recorded separately and does not set which of the two it is.
 - **The visual form is not started** (werkin-dxm).
 
-## Two outputs, one source
+## How the model helps practices get used
 
-Both outputs read the same knowledge. The link between its two kinds of content is meant to be what makes them more than two lists: which idea in the model a practice serves, and in what situation it applies. The first is recorded per practice as *Serves*. The second is the cue. Whether the first link does any work is untested (werkin-l7u).
+A list of practices can be looked up. It cannot say which practice a situation calls for, why, or how far the practice may be changed to fit. The model is meant to supply that, in four ways.
+
+- **It says what a practice is for.** Each practice records the idea it serves, as *Serves*. An agent that knows the idea can say why it is raising the practice, and can tell when that reason does not hold in this project.
+- **It lets a practice be adapted, not only copied.** A practice changes when it is carried into a new domain, and what has to survive the change is the idea it serves. In the copy described above, "Look at it" became "Listen to it" for a musical instrument. The words changed and the idea did not: a person checks the result with their own senses.
+- **It shapes the first conversation.** The model says a project's first conversation is about which computations need to be cheap, and for whom ([model.md](model.md#the-first-conversation)). The practices that are costly to add later are mostly preconditions of an answer. So the early practices come out of that conversation and not off a fixed list.
+- **It lets a cue be recognised.** A cue is a situation, and the model describes situations: a meaning that is written and not yet shared, a reading that shows a difference the meaning does not make, a check written from the thing it checks. An agent that reads the work in those terms can notice a cue that turns up in other words than the entry's own. It can also notice when the work has moved away from a practice the project adopted.
+
+None of this has been tested. Whether the link from a practice to its idea does any work is open (werkin-l7u).

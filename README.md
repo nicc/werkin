@@ -4,12 +4,14 @@ A knowledge base of ideas about agentic engineering: how people and agents build
 
 ## What it is for
 
-Two things are meant to be derived from what is held here. Neither is built yet.
+What is held here is meant to be used in two ways.
 
 1. **Starting a new project.** A discussion, like the start of any project, in which an agent draws on the practices here as they are needed. A practice arrives because the person asked for it, or because its cue turned up in the conversation. It is not a generator, a menu or a questionnaire.
-2. **Exploring the ideas.** Mainly by talking them through with an agent. Possibly later as something visual.
+2. **A repository of practices.** Each practice is kept here in its canonical form. The first use draws from it. It is also where a practice is revised after projects have used it, and where the practices and the ideas behind them can be explored, mainly by talking them through with an agent.
 
-Both read the same knowledge, and neither is kept beside it as a second copy. [notes/outputs.md](notes/outputs.md) says what each is meant to be like.
+The two are not side by side. The first is a use of the second, and the model is what connects them.
+
+The first is not built. The second exists as a file of notes, extracted from four projects and not yet reviewed entry by entry. [notes/outputs.md](notes/outputs.md) says what each is meant to be like.
 
 ## The model in short
 
@@ -25,12 +27,23 @@ With an agent the parts are the same as between people, and [what changes is who
 
 The model itself is [notes/model.md](notes/model.md). It is a set of ideas describing what is going on at any moment in the work, not a procedure.
 
+## How the model helps practices get used
+
+A list of practices can be looked up. It cannot say which practice a situation calls for, why, or how far the practice may be changed to fit. The model is meant to supply that.
+
+- **It says what a practice is for.** Each practice records the idea it serves. An agent that knows the idea can say why it is raising the practice, and can tell when that reason does not hold here.
+- **It lets a practice be adapted, not only copied.** A practice changes when it moves to a new domain. What has to survive is the idea it serves.
+- **It shapes the first conversation.** A project's [first conversation](notes/model.md#the-first-conversation) is about which computations need to be cheap, and for whom. The practices that are costly to add later mostly follow from the answers.
+- **It lets a cue be recognised.** A cue is a situation, and the model describes situations. An agent that reads the work in the model's terms can notice a cue that turns up in other words, and can notice when the work has moved away from a practice the project adopted.
+
+This is the intent and it has not been tested. [notes/outputs.md](notes/outputs.md) has the longer account.
+
 ## Where things are
 
 | For | Read |
 |---|---|
 | The model: an intent and a set of ideas | [notes/model.md](notes/model.md) |
-| Practices from four projects, each a rule or a candidate, with the cue that makes it relevant | [notes/practices.md](notes/practices.md) |
+| The repository of practices: each a rule or a candidate, with the idea it serves and the cue that makes it relevant | [notes/practices.md](notes/practices.md) |
 | What each reference says, how it was read, and where the model departs from it | [notes/prior-art.md](notes/prior-art.md) |
 | The wider material the model is drawn from: explorations, exact accounts and formal checks | [rfcs/](rfcs/README.md) |
 | What the two outputs are meant to be like | [notes/outputs.md](notes/outputs.md) |
