@@ -68,6 +68,8 @@ So an artifact is chosen for whoever will compute on it, and putting a problem i
 
 *Common ground* is what the parties each take to be shared. A shared artifact is the basis for it: something both can point to. It is not the common ground itself, because two parties who have read the same text have not necessarily understood the same thing.
 
+Common ground is local. It belongs to the parties who share an artifact, for the purpose they share it. A project has many such pairings, and they can form a chain. A person and an agent share a prototype. That agent and a second agent share a detailed specification. The second agent and a model checker share a formal model. What the checker finds comes back to the person as a failing case replayed in the product. Nothing has to be shared by all of them. The person may never read the specification or the formal model and can still judge the replay. So each pairing needs its own shared artifact, and what the person has to judge has to reach them in a form they can judge.
+
 A shared artifact usually says less than either party needs, and each builds a stricter version of their own from it. A user story is an example. The product owner writes it in terms of intent, the engineer works out an implementation from it, and the story itself commits to less than either of them has in mind. So working together does not depend on the parties agreeing about everything.
 
 A *ceremony* is how an artifact moves between contexts, and how each side gets evidence that the other understood it well enough for the purpose. Sprint planning is one. A turn of conversation with an agent is another.
@@ -82,7 +84,7 @@ Readings relate to the meaning in one of two ways. Some are derived from it and 
 
 The idea comes from Conal Elliott's denotational design, as used in generative-morphology (its RFC 001 and principle 7). In Elliott's method the meaning has to be a mathematical object. Whether two values are the same is defined through it, and laws follow from it. This model uses the word more widely than he does. It also calls a list of invariants or a paragraph of prose a meaning, when that statement plays the same role in a project.
 
-**Being a meaning is a role, and the role is held only while it is used.** Projects assign it in plain words: "specs are canonical"; "where the two disagree, the RFC is right and this file is stale". But assigning it is not enough. A document called the specification that nobody consults when two things disagree is not the meaning. Whatever they do consult is.
+**Being a meaning is a role, and the role is held only while it is used.** Projects assign it in plain words: "specs are canonical"; "where the two disagree, the RFC is right and this file is stale". But assigning it is not enough. A document called the specification that nobody consults when two things disagree is not the meaning. Whatever they do consult is. The role also does not depend on who reads the artifact. A detailed specification that only agents read can be the meaning for the part of the system it describes. How the person stays able to judge a meaning they do not read is open (werkin-8xi).
 
 **How much a meaning can do depends on how precisely it is stated.**
 
@@ -129,12 +131,13 @@ Writing it down is also not the same as knowing it first. A meaning is still fou
 
 **Meaning is found by computing on readings, and a written meaning lets more be computed. The two run together.**
 
-The loop goes like this. Make a reading, with some expectation of what it will show. Look at it. Notice where it differs from the expectation. Write what that shows into the meaning. Then derive new readings from the meaning and check them against it. The expectation matters: without one there is nothing to be surprised by. Four forms the loop has taken:
+The loop goes like this. Make a reading, with some expectation of what it will show. Look at it. Notice where it differs from the expectation. Write what that shows into the meaning. Then derive new readings from the meaning and check them against it. The expectation matters: without one there is nothing to be surprised by. Five forms the loop has taken:
 
 - **Rough readings, to find a language.** synesthetica found its visual language by climbing from Unicode to SVG to Canvas to WebGL. The low fidelity was deliberate. A rough reading cannot be judged on its surface, so attention stays on what it says.
 - **A second pass.** generative-morphology's first design was written without an algebra. Working through that design showed what the algebra should be, and the design was then redone from it. The first design was the reading.
 - **A reading that shows what to ask.** In one project a model checker found several violations of stated promises, but a state with no way out was seen on a chart drawn from the same model. Nobody had thought to ask the checker about it. The chart led to a new promise, and the model gained a check.
 - **A reading to play with.** A jig is a panel in the browser for dialling in values by feel. It is for finding out what is wanted, including the part that will never go into words (werkin-afw).
+- **A reading that separates interpretations.** A requirement can often be taken more than one way. "Sorted by date" can mean newest first or oldest first, and the date an item was made or the date it last changed. A reading can be built to show a case where the interpretations give different results, such as the same five items in each order. The person then says which they meant, and sometimes that is the first time they have had to decide. This is the question of two cases from [the-first-conversation](#the-first-conversation), used to ask and not only to test.
 
 A reading can also change what is wanted, not only reveal it. The thing is partly made through its readings, so "found" is partly "invented". That raises a question: if what is wanted moves, what is the change judged against? The answer is that what a person values changes far more slowly than what they want from one piece of work. The slower thing is what lets them judge the faster one.
 
