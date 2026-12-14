@@ -155,7 +155,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** A change is reviewed by a separate agent that has the work and a written description of it, and not the conversation that produced it. The description therefore carries what the conversation decided: intent, behaviour changes, pertinent principles and specs, decisions and deliberate exceptions. The review is advisory. Its observations are evidence and its interpretations are claims to check. Stop when a round raises nothing worth acting on, or after three. Never drop a finding silently. If the review is noisy, edit its brief.
 **Seen in.** GM and SYN `CLAUDE.md` (Finishing work), `.github/pr-review.md`, `.github/pull_request_template.md`; SYN bd memory `analyst-findings-filter`; MPC, conditional on a remote.
-**Serves.** [agents-change-the-ceremony](model.md#agents-change-the-ceremony): a review ceremony rebuilt for an agent, with the description as the artifact between two contexts.
+**Serves.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): a review ceremony rebuilt for an agent, with the description as the artifact between two contexts.
 **Cue.** A change is about to be called done.
 **Varies.** Where it runs. In GM and SYN it is a GitHub Action on a pull request, which needs a remote, a protected branch and a token. It need not be tied to a repo host: running it locally as a workflow is a candidate, not yet tried. The rule above does not depend on which.
 
@@ -224,7 +224,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** For anything non-trivial, describe what and how, then wait for approval. Trivial fixes and research do not need it.
 **Seen in.** GM, SYN, MPC `CLAUDE.md`.
-**Serves.** [agents-change-the-ceremony](model.md#agents-change-the-ceremony). Possibly part of the answer to what plays the commitment role (werkin-ynj).
+**Serves.** [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down): a reading shown back before the work starts, which is the evidence that has to be asked for with an agent. Possibly part of the answer to what plays the commitment role (werkin-ynj).
 **Cue.** Always on.
 
 ### plain-register
