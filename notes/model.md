@@ -10,15 +10,17 @@ Between people who stayed on the same work, much of the thinking could stay in h
 
 The person is still the one who knows what is wanted. So the work is to write down enough that an agent's understanding lands close each time, and to make a misfit cheap for the person to catch.
 
-The model is a set of ideas describing what is going on at any moment in that work, not a procedure. In seven lines:
+The model is a set of ideas describing what is going on at any moment in that work, not a procedure. There are nine, and each has one line here:
 
 1. An artifact is a sign for the thing, never the thing.
 2. An artifact makes some computations cheap, for a reader who has learned to use it.
 3. Parties differ in what they compute cheaply, so they work through artifacts they share.
 4. Some shared artifacts are given the role of meaning: they say what the thing is and settle disagreements. The rest are readings.
-5. A written meaning is not yet a shared one. A reading shown back is the evidence that it was understood.
-6. Meaning is found by computing on readings, and once written down it lets more be computed.
-7. All of it drifts, and noticing drift is one more computation.
+5. A project can have more than one meaning, and how many is a trade-off.
+6. A written meaning is not yet a shared one. A reading shown back is the evidence that it was understood.
+7. Meaning is found by computing on readings, and once written down it lets more be computed.
+8. All of it drifts, and noticing drift is one more computation.
+9. With an agent the parts are the same as between people. What changes is who pays.
 
 ## The ideas
 

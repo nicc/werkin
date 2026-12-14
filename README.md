@@ -15,13 +15,13 @@ Both read the same knowledge, and neither is kept beside it as a second copy. [n
 
 **Engineering is distributed cognition.** The thinking in a project is not done in one head. It is spread across people, agents and the artifacts between them, and that includes working out what is wanted as well as building it.
 
-The model follows that through in seven ideas.
+The model follows that through in nine ideas.
 
 An artifact is [a sign for the thing and never the thing](notes/model.md#a-sign-not-the-thing), so completeness is not its aim. What an artifact does is [make some computations cheap](notes/model.md#an-artifact-makes-some-computations-cheap) for a reader who has learned to use it. Parties differ in what they compute cheaply, and that is why [they work through artifacts they share](notes/model.md#contexts-artifact-ceremony).
 
-Some shared artifacts are given the role of [meaning](notes/model.md#meaning-and-readings): they say what the thing is and settle disagreements. The rest are readings. [Writing a meaning down](notes/model.md#the-meaning-has-to-be-written-down) does not yet share it. A reading shown back is the evidence that it was understood. Meaning is [found by computing on readings](notes/model.md#finding-and-using-meaning), and once written down it lets more be computed. And [all of it drifts](notes/model.md#drift-is-the-game), so noticing drift cheaply is part of the work.
+Some shared artifacts are given the role of [meaning](notes/model.md#meaning-and-readings): they say what the thing is and settle disagreements. The rest are readings. A project can have [more than one meaning](notes/model.md#few-meanings-or-many), and how many is a trade-off. [Writing a meaning down](notes/model.md#the-meaning-has-to-be-written-down) does not yet share it. A reading shown back is the evidence that it was understood. Meaning is [found by computing on readings](notes/model.md#finding-and-using-meaning), and once written down it lets more be computed. And [all of it drifts](notes/model.md#drift-is-the-game), so noticing drift cheaply is part of the work.
 
-Agents change how much of this can stay in heads. An agent starts each session with only what is written, and it produces faster than a person can read. So more has to be decided on purpose: which differences have to be kept, who needs to be able to see them and when, and what can safely be forgotten.
+With an agent the parts are the same as between people, and [what changes is who pays](notes/model.md#agents-change-the-ceremony). An agent starts each session with only what is written, and it produces faster than a person can read. So more has to be decided on purpose: which differences have to be kept, who needs to be able to see them and when, and what can safely be forgotten.
 
 The model itself is [notes/model.md](notes/model.md). It is a set of ideas describing what is going on at any moment in the work, not a procedure.
 
