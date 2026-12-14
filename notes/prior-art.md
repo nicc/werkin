@@ -9,7 +9,7 @@ What each reference behind [the model](model.md) says, how the model uses it, an
 | [the intent](model.md#the-intent) | Hutchins; Hollan, Hutchins and Kirsh; Kirsh and Maglio; Kase | The studies are of settled work among people who persist. Here one party forgets, and what is wanted is still being found. |
 | [a-sign-not-the-thing](model.md#a-sign-not-the-thing) | Bergson; Korzybski | Bergson counts what a sign leaves out as loss. Here it is also the value. |
 | [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap) | Simon; Larkin and Simon; Shannon; Kase | Computation is wider than theirs: feeling and reframing are included. |
-| [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony) | Clark; Star and Griesemer; Galison; Kase | All are about people who persist. A party that forgets is this model's case. |
+| [parties-meet-in-artifacts](model.md#parties-meet-in-artifacts) | Clark; Star and Griesemer; Galison; Kase | All are about people who persist. A party that forgets is this model's case. |
 | [meaning-and-readings](model.md#meaning-and-readings) | Elliott; Lamport; Jackson | Elliott requires mathematics. A meaning in prose is this model's extension. |
 | [few-meanings-or-many](model.md#few-meanings-or-many) | Evans; the ViewPoints papers | They divide by team or owner. Here the division is by question. |
 | [finding-and-using-meaning](model.md#finding-and-using-meaning) | Schön; Victor; Simon | Schön's practitioner answers with another move. Writing it down is added here. |
@@ -56,7 +56,7 @@ The entries under [Distributed cognition](#distributed-cognition) were read the 
 
 **Says.** A sign stands for an object to an interpretant, which is the effect it produces and is usually a further sign. The object constrains the sign and the sign constrains the interpretant. Different minds get different actual effects from one sign.
 
-**Used for.** Nothing the model states. It is background for one artifact having a different effect in each reader, which the model says in its own words in [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony).
+**Used for.** Nothing the model states. It is background for one artifact having a different effect in each reader, which the model says in its own words in [parties-meet-in-artifacts](model.md#parties-meet-in-artifacts).
 
 **Departs.** In Peirce the object comes first. "The thing is partly made through its readings" runs the other way, and he supports only a weaker version: what we take the thing to be is built from earlier interpretations.
 
@@ -118,7 +118,7 @@ The entries under [Distributed cognition](#distributed-cognition) were read the 
 
 **Says.** No party needs to understand every artifact. Artifacts have audiences, and many will never be read by a person: source code and specifications can become intermediate forms, as a compiler's already are. Common ground is local to the parties who cooperate, and need not carry across a chain of them. Who an artifact is for, who wrote it, what it settles, who answers for it and how it is checked can each vary separately. The danger is that an agent adds meaning while working a requirement out in detail, so a system can be consistent throughout and still not be what was wanted. What has to reach a person is enough to exercise the judgment that remains theirs, including decisions made on the way. A reading that no person sees can still be worth making. The reply proposes taking the whole arrangement of people, agents, tools and representations as what does the thinking, and points to Hutchins. A note sent with it adds that a jig can draw out intent "by exposing situations that distinguish competing interpretations of that intent".
 
-**Used for.** [The intent](model.md#the-intent): this is where taking engineering as distributed cognition, and reading Hutchins, were first proposed. [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): common ground is local. [meaning-and-readings](model.md#meaning-and-readings): the role of meaning does not depend on who reads the artifact. [finding-and-using-meaning](model.md#finding-and-using-meaning): a reading that separates interpretations. [elaboration-adds-meaning](model.md#elaboration-adds-meaning): the idea itself, that meaning is added while a requirement is worked out in detail, and that what has to reach the person is what was added. [choosing-the-reading](model.md#choosing-the-reading): a reading is made for whoever has to answer the question, and that is not always a person.
+**Used for.** [The intent](model.md#the-intent): this is where taking engineering as distributed cognition, and reading Hutchins, were first proposed. [parties-meet-in-artifacts](model.md#parties-meet-in-artifacts): common ground is local. [meaning-and-readings](model.md#meaning-and-readings): the role of meaning does not depend on who reads the artifact. [finding-and-using-meaning](model.md#finding-and-using-meaning): a reading that separates interpretations. [elaboration-adds-meaning](model.md#elaboration-adds-meaning): the idea itself, that meaning is added while a requirement is worked out in detail, and that what has to reach the person is what was added. [choosing-the-reading](model.md#choosing-the-reading): a reading is made for whoever has to answer the question, and that is not always a person.
 
 **Departs.** The reply compares artifacts nobody reads to a compiler's intermediate forms. A compiler's translation preserves meaning, and the reply itself says an agent's does not. So the model treats what the reply calls a danger as the condition for the rest. The reply lists five separate properties of an artifact, and the model takes one distinction from the list: who reads an artifact is separate from what it settles. The reply asks for costs to be weighed across people and machines together, and the model offers no way to weigh them. The reply asks that the consequential additions be shown to the person. The model says the one who made them cannot be relied on to tell which those are. The model takes no position on how much of a project a person should read.
 
@@ -162,7 +162,7 @@ The entries under [Distributed cognition](#distributed-cognition) were read the 
 
 **Says.** Common ground is what two people each take to be shared, and take the other to take as shared. It is held by individuals, who can be wrong about it, and it rests on a shared basis. The basis has to show each party that the other has it too. A file both could open and one has not read is not a basis. The technical notion is Stalnaker's. Clark's part is grounding, the work of building it. A contribution has two phases, presenting and accepting, and is complete only when both believe it was understood "to a criterion sufficient for current purposes". The costs of grounding are several, fall on different parties, and change with the medium.
 
-**Used for.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): common ground, and ceremony as how each side gets evidence of understanding. [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down): written is not yet shared.
+**Used for.** [parties-meet-in-artifacts](model.md#parties-meet-in-artifacts): common ground, and ceremony as how each side gets evidence of understanding. [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down): written is not yet shared.
 
 **Departs.** For Clark face-to-face talk is the basic case and work through a record is derived. The model makes the derived case the general one. Applying grounding to a person and an agent is the model's inference; neither source is about agents.
 
@@ -172,7 +172,7 @@ The entries under [Distributed cognition](#distributed-cognition) were read the 
 
 **Says.** Unlike social worlds cooperate without agreeing on what things mean: "Consensus is not necessary for cooperation nor for the successful conduct of work." Two things carried the cooperation. Standardised methods fixed how and not why. Boundary objects live in several worlds at once, loosely structured where the worlds share them and tightly structured inside each. Boundary objects were not designed; they emerged from the work. Star's later paper says most users of the term kept only its flexibility and dropped the rest, and that the concept is most useful at the scale of organisations.
 
-**Used for.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): loose where parties meet and strict inside each, so working together does not depend on the parties agreeing about everything. [meaning-and-readings](model.md#meaning-and-readings): the meaning is the strict kind.
+**Used for.** [parties-meet-in-artifacts](model.md#parties-meet-in-artifacts): loose where parties meet and strict inside each, so working together does not depend on the parties agreeing about everything. [meaning-and-readings](model.md#meaning-and-readings): the meaning is the strict kind.
 
 **Departs.** The model applies the idea to a single user story, which is near the small end of where Star thinks it does work. The model's meaning is closer to their standardised methods than to a boundary object.
 
@@ -182,7 +182,7 @@ The entries under [Distributed cognition](#distributed-cognition) were read the 
 
 **Says.** Subcultures with different standards coordinate locally without agreeing globally. What forms between them is a thin contact language, made by stripping out justification and context. It is coordination, not translation, and the gap between the parties stays. The idea applies only between stable subcultures, and a contact language may grow or die.
 
-**Used for.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): understanding "well enough for the purpose" is all a ceremony has to reach.
+**Used for.** [parties-meet-in-artifacts](model.md#parties-meet-in-artifacts): understanding "well enough for the purpose" is all a ceremony has to reach.
 
 **Departs.** A contact language settles through repeated use among parties who persist. An agent that remembers nothing removes that mechanism, which is one reason the model writes vocabulary down.
 
@@ -268,7 +268,7 @@ Read for the model's opening line. The literature supports taking several partie
 
 **Says.** Abstractions sketched informally survive by wishful thinking; their flaws show only in an exacting medium. So write them in a small precise notation and analyse them automatically. Checking answers a question that was asked. Simulation generates instances nobody asked about. Analysis covers a bounded space, so finding no counterexample proves nothing. A lightweight model is partial on purpose and built for a named risk.
 
-**Used for.** [finding-and-using-meaning](model.md#finding-and-using-meaning): a reading that shows what to ask; meaning as partly invented. [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): a model checker searches every state of a small model, not of the thing.
+**Used for.** [finding-and-using-meaning](model.md#finding-and-using-meaning): a reading that shows what to ask; meaning as partly invented. [parties-meet-in-artifacts](model.md#parties-meet-in-artifacts): a model checker searches every state of a small model, not of the thing.
 
 **Departs.** A lightweight model holds the role of meaning only for the question it was built to answer.
 

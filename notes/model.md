@@ -10,29 +10,29 @@ Between people who stayed on the same work, much of the thinking could stay in h
 
 The person is still the one who knows what is wanted. So the work is to write down enough that an agent's understanding lands close each time, and to make a misfit cheap for the person to catch.
 
-The model is a set of ideas describing what is going on at any moment in that work, not a procedure. There are ten, in four groups, and each has one line here.
+The model is a set of ideas describing what is going on at any moment in that work, not a procedure. There are ten, in four groups. Each is given here by its opening sentence.
 
 **What an artifact is**
 
 1. An artifact is a sign for the thing, never the thing.
-2. An artifact makes some computations cheap, for a reader who has learned to use it.
+2. An artifact makes some computations cheap, for a reader who has learned to use it. Choosing an artifact is choosing which.
 
 **How parties work through artifacts**
 
-3. Parties differ in what they compute cheaply, so they work through artifacts they share.
-4. Some shared artifacts are given the role of meaning: they say what the thing is and settle disagreements. The rest are readings.
-5. A project can have more than one meaning, and how many is a trade-off.
+3. Parties differ in what they compute cheaply, so they meet in artifacts they share.
+4. Some shared artifacts are given the role of *meaning*: they say what the thing is and settle disagreements. The rest are *readings*.
+5. A project can have more than one meaning. Too few, and the readings end up deciding. Too many, and they contradict each other.
 
 **How meaning is made and kept**
 
-6. Meaning is found by computing on readings, and once written down it lets more be computed.
+6. Meaning is found by computing on readings, and a written meaning lets more be computed. It is a loop, not a sequence.
 7. Whoever works a meaning out in detail adds to it, and nobody has agreed to what was added.
-8. All of it drifts, and noticing drift is one more computation.
+8. Everything drifts. The work is noticing it cheaply, not preventing it.
 
 **What agents change**
 
-9. With agents the meaning has to be written down. Writing it down does not yet share it: a reading shown back is the evidence that it was understood.
-10. With an agent, making a reading is cheap. So the skill is choosing which reading to make, and what lasts is the ability to make it again.
+9. With agents the meaning has to be written down. Written is not yet shared.
+10. With an agent a reading is cheap to make. The skill is choosing which, and what lasts is being able to make it again.
 
 ## What an artifact is
 
@@ -40,7 +40,7 @@ Two ideas about a single artifact: what it stands for, and what it is good for.
 
 ### a-sign-not-the-thing
 
-**An artifact is a sign for the thing. It is not the thing and will not become it.**
+**An artifact is a sign for the thing, never the thing.**
 
 The image is Bergson's. Every symbolic account of a thing is a view of it from somewhere, and views are not pieces: no number of them adds up to the thing. So completeness is not the aim of an artifact.
 
@@ -76,9 +76,9 @@ The three answers are separate: knowing one does not give the others. A full exe
 
 Three ideas about artifacts shared between parties: why they are shared, which of them settle disagreements, and how many of those a project should have.
 
-### contexts-artifact-ceremony
+### parties-meet-in-artifacts
 
-**Parties differ in what they can compute cheaply, so they work through artifacts they share.**
+**Parties differ in what they compute cheaply, so they meet in artifacts they share.**
 
 A *context* is what a party brings: intent, experience, and the computations it does cheaply. A person can feel whether a design is right. An agent can read a whole codebase in one pass. A model checker can search every state of a small model. These abilities are learned and tied to a notation. They are not fixed by the kind of party.
 
@@ -94,7 +94,7 @@ A *ceremony* is how an artifact moves between contexts, and how each side gets e
 
 ### meaning-and-readings
 
-**Some shared artifacts are given the role of *meaning*. The rest are *readings*.**
+**Some shared artifacts are given the role of *meaning*: they say what the thing is and settle disagreements. The rest are *readings*.**
 
 A meaning answers the third question above, "does it say what matters?". It says what the thing is, which differences matter and what should happen. It is the simplest statement that does this, it says what the thing does without saying how it is built, and when two readings disagree it settles which is wrong. A reading is any other artifact: a labelled diagram, a spec, a test, a prototype, the code.
 
@@ -114,7 +114,7 @@ A loosely stated meaning settles a question only once someone has interpreted it
 
 ### few-meanings-or-many
 
-**A project can have more than one meaning. How many is a trade-off.**
+**A project can have more than one meaning. Too few, and the readings end up deciding. Too many, and they contradict each other.**
 
 Take the total shown at an online checkout. The catalogue says what each item costs. A pricing policy says which discounts apply. The tax rules say what must be added. The customer says whether the total is what they expected. No single artifact is authoritative for all four.
 
@@ -137,7 +137,7 @@ Three ideas about meaning over time: how it is found, how it grows when it is wo
 
 ### finding-and-using-meaning
 
-**Meaning is found by computing on readings, and a written meaning lets more be computed. The two run together.**
+**Meaning is found by computing on readings, and a written meaning lets more be computed. It is a loop, not a sequence.**
 
 The loop goes like this. Make a reading, with some expectation of what it will show. Look at it. Notice where it differs from the expectation. Write what that shows into the meaning. Then derive new readings from the meaning and check them against it. The expectation matters: without one there is nothing to be surprised by. Five forms the loop has taken:
 
@@ -161,7 +161,7 @@ What gets added is of three kinds. Some of it is free choice that nobody will ca
 
 The result can agree with itself all the way down. The specification follows from the requirement as it was understood, the code follows the specification, and the tests pass. Nothing disagrees with anything, and it is still not what was wanted. Checking the readings against the meaning does not find this, because what was added is now part of the meaning they are checked against.
 
-This is not new. A developer working from a ticket does the same, and the questions they bring back are the additions being put up for agreement as they arise. Two things make it sharper with an agent. An agent can finish a whole elaboration without stopping, so far more is added between one look and the next. And where agents hand work to each other, every step is another elaboration, so what was added piles up along the chain ([contexts-artifact-ceremony](#contexts-artifact-ceremony)).
+This is not new. A developer working from a ticket does the same, and the questions they bring back are the additions being put up for agreement as they arise. Two things make it sharper with an agent. An agent can finish a whole elaboration without stopping, so far more is added between one look and the next. And where agents hand work to each other, every step is another elaboration, so what was added piles up along the chain ([parties-meet-in-artifacts](#parties-meet-in-artifacts)).
 
 It is not the same as drift, which is artifacts moving apart over time ([drift-is-the-game](#drift-is-the-game)). Drift has to be noticed afterwards. Elaboration happens at a known moment: each time a short statement becomes a longer one. So that is when to look.
 
@@ -176,9 +176,9 @@ How well an agent can report what it added is not known (werkin-dkf). What form 
 
 ### drift-is-the-game
 
-**Artifacts move apart from the thing and from each other. The work is noticing it cheaply, not preventing it.**
+**Everything drifts. The work is noticing it cheaply, not preventing it.**
 
-Drift is the default state: the lived thing keeps moving and the symbols stay still. Noticing drift is a computation like any other. So it needs an artifact that makes it cheap, and something that prompts it.
+Drift is artifacts moving apart from the thing and from each other. It is the default state: the lived thing keeps moving and the symbols stay still. Noticing drift is a computation like any other. So it needs an artifact that makes it cheap, and something that prompts it.
 
 Drift has two directions, and each is noticed by a different party.
 
@@ -212,7 +212,7 @@ Two ideas about what is different with an agent. An agent starts each session wi
 
 ### the-meaning-has-to-be-written-down
 
-**With agents the meaning has to be written down. Writing it down does not yet share it.**
+**With agents the meaning has to be written down. Written is not yet shared.**
 
 Between people the meaning could stay in heads, for as long as the same people stayed. Naur described this arrangement and how it fails. The theory of a program lives in the people who built it, and in his cases newcomers who were handed full documentation still got it wrong. He concluded that the theory cannot be written down. This model accepts his description and not his conclusion, because with agents there is no alternative. An agent is that newcomer in every session, so whatever can be written has to be.
 
@@ -226,7 +226,7 @@ Writing it down is also not the same as knowing it first. A meaning is still fou
 
 ### choosing-the-reading
 
-**With an agent, making a reading is cheap. So the skill is choosing which reading to make, and what lasts is the ability to make it again.**
+**With an agent a reading is cheap to make. The skill is choosing which, and what lasts is being able to make it again.**
 
 Between people a reading was costly. Someone had to draw the diagram, keep the specification current and remember what went stale when the code changed. So few readings were made, and the ones that were made were kept. An agent makes one in a turn. A reading can now be made for the question being asked at this moment, for whoever has to answer it, looked at for thirty seconds and thrown away. Two things follow.
 
