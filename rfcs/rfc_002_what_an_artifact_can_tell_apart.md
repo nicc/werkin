@@ -127,9 +127,15 @@ A shared meet is not the right test for overlap either. Two meanings can determi
 - $X$ is treated as the same for every party. What a party already knows is one more observation on it. How a party came to be informed is not part of $X$ here, and the standard accounts of knowledge among several parties say it should be.
 - $X$ is treated as fixed. In a project whose product is still being invented it is not: the thing is partly made through its readings, and a reading can change what is wanted. The account holds at one moment and says nothing about how $X$ moves.
 
-## What acceptance would change
+## What this did for the model
 
-Nothing new in the notes. The plain-language statements are already in [model.md](../notes/model.md). On acceptance this RFC is marked Accepted and stays as the place they point to. If section 6 is accepted, the sentence in drift-is-the-game about comparing readings is rewritten from it and werkin-a1n is closed.
+This RFC is in Discussion, so these say what it would do.
+
+- **Confirmed.** an-artifact-makes-some-computations-cheap: the three questions are separate, and they are linked in one direction (sections 1 to 3).
+- **Confirmed.** drift-is-the-game: a reading derived from the meaning should not show a difference the meaning does not make (section 5).
+- **Limited.** drift-is-the-game: that test applies only to readings derived from the meaning, and passing it is not enough (section 5).
+- **Not used.** The order on observations, with its join and meet (section 1). The table of roles (section 4). Several meanings as a join (section 7).
+- **Not used yet.** Comparing two readings with each other (section 6). If it is taken up, the sentence in drift-is-the-game about comparing readings is rewritten from it and werkin-a1n is closed.
 
 ## Open questions
 

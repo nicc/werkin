@@ -6,16 +6,18 @@ Date: 2026-12-13
 ### Related
 
 - [RFC 002](rfc_002_what_an_artifact_can_tell_apart.md): the lattice this builds on
-- [model.md](../notes/model.md): contexts-artifact-ceremony, the-meaning-has-to-be-written-down, drift-is-the-game, agents-change-the-ceremony, the-first-conversation
+- [model.md](../notes/model.md): the intent, contexts-artifact-ceremony, drift-is-the-game, the-first-conversation
 - bd: werkin-47r (this RFC), werkin-l7u (whether the model selects practices)
 
 ## Summary
 
 RFC 002 asks what one artifact can tell apart. It does not ask whether that is enough, for whom, or by when. This RFC asks those questions of a single decision: who acts, what they can see when they act, and what may happen afterwards.
 
-The direction it was written to test is larger than that. The proposal is that engineering is the design of a system of distributed cognition: the work is to decide which distinctions must be kept, who must be able to make them, when they must be available, and who may forget the rest. The proposal comes from a formal study that starts from RFC 002 (the first item under References).
+It was written to test a larger proposal: that engineering is the design of a system of distributed cognition, where the work is to decide which distinctions must be kept, who must be able to make them, when they must be available, and who may forget the rest. The proposal comes from a formal study that starts from RFC 002 (the first item under References).
 
-The close reading does not support the proposal as a headline for the model. Section 7 says why. It does support four results that the model cannot currently state, and one account of what it costs to leave a distinction to someone else. Sections 1 to 6 give them exactly. Each is elementary, can be checked by hand, and has a public source.
+The proposal has two parts, and the reading separates them. As a way of seeing the work it holds: the thinking in a project is spread across people, agents and artifacts, and that includes working out what is wanted. As a claim that the arrangement can be calculated, it holds only for small cases in which every possibility and every acceptable action is already known. Section 7 gives those limits.
+
+Sections 1 to 6 are the exact results the reading kept. Each is elementary, can be checked by hand, and has a public source. Most of them stay here as background. The last section says what each did for the model.
 
 ## 1. Enough for a decision
 
@@ -102,24 +104,28 @@ No party in a project tells apart everything. The literature on teams says when 
 
 So this is a trade, not a permission. Less overlap means less to hold and fewer errors caught. For an agent the question runs the other way. An agent holds nothing between sessions, so the question is what has to be supplied again each time.
 
-## 7. What the reading found against the proposal
+## 7. How far the proposal holds
 
-1. **Every result above takes the cases and the acceptable actions as known.** The study behind the proposal says so. The model's hardest problem is the step before that, where what is wanted is still being found and a reading can change it. These results are about using a meaning. The one bridge to finding is a failure: two cases a reader cannot tell apart, shown to the person who owns the decision, are a reading that shows what to ask.
-2. **Distributed cognition, in Hutchins's sense, is a way of describing work.** It takes the people and their artifacts together as the unit and observes what they do. The settings studied are settled and regulated. The properties that mattered there were often side effects nobody designed. Its authors wrote in 2000 that the research programme they describe, which is where design would come in, "does not yet exist". Calling engineering the design of such a system claims a method the source says it lacks.
+As a way of seeing the work, the proposal needs no formal support, and none of the points below counts against it. They are limits on reading it as a method of calculation.
+
+1. **Every result above takes the cases and the acceptable actions as known.** The study behind the proposal says so. The step before that, where what is wanted is still being found and a reading can change it, is distributed cognition too. A reading made in order to find something out is thinking done through an artifact, and often by more than one party. Kirsh and Maglio call such a move an epistemic action. But nothing formal here describes that step. The one bridge to it is a failure: two cases a reader cannot tell apart, shown to the person who owns the decision, are a reading that shows what to ask.
+2. **Distributed cognition, in Hutchins's sense, is a way of describing work.** It takes the people and their artifacts together as the unit and observes what they do. The settings studied are settled and regulated. The properties that mattered there were often side effects nobody designed. Its authors wrote in 2000 that the research programme they describe, which is where design would come in, "does not yet exist". So the source supports the way of seeing and supplies no method of design.
 3. **Nothing formal here distinguishes a person from an agent.** There are readers with different observations and different prices. What a person can perceive, and what an agent does with a silence, are outside it.
 4. **Counts are not cost.** States, bits, rounds and messages count distinctions, with computation taken as free. RFC 002 section 2 still stands: there is no formal account of cost here.
 5. **"Who may forget" is contradicted by its own sources** when stated as a goal. See section 6.
 6. **No team was measured.** The study's numbers come from small constructed models, and several of its headline figures are properties of the construction.
 
-## What acceptance would change
+## What this did for the model
 
-The headline would not go into the model. These would, as sentences in existing ideas and one new idea:
+This RFC is in Discussion, so these say what it would do.
 
-- A new idea, enough-for-a-decision, stating section 1 in plain words with the two-cases test, and sections 3 and 4.
-- drift-is-the-game: readings that share a source count once; agreement is evidence and disagreement does not say which is wrong.
-- agents-change-the-ceremony: "regenerated" has two strengths.
-- A candidate practice: to test whether a reading is enough, try to build two cases it shows alike that call for different treatment.
-- RFC 002 sections 1, 5 and 8 point here, and already do in this pull request.
+- **Introduced.** The opening line of the intent: engineering is distributed cognition. It is taken as a way of seeing the work, with the limits in section 7. With it comes the intent's question: which differences have to be kept, who needs to be able to see them and when, and what can safely be forgotten.
+- **Introduced.** One question in the-first-conversation: which two cases would look the same to whoever acts next, and should they be treated differently? It is section 1 in plain words. The candidate practice two-cases-it-shows-alike carries the detail.
+- **Introduced.** drift-is-the-game: readings that share a source of error count once (section 5).
+- **Limited.** drift-is-the-game: a check written from the thing it checks says nothing about the meaning, and the model now says what it is still good for, which is showing that behaviour changed (section 5).
+- **Confirmed.** contexts-artifact-ceremony: a shared artifact is a basis for common ground and is not the common ground itself (section 2).
+- **Corrected.** The entry for Clark in prior-art.md: a basis has to show each party that the other has it too (section 2).
+- **Not used.** That checking pairs of cases is not enough, and that there is no single least reading (section 1). What two readers who cannot confer can both settle (section 2). What a record has to keep, and the two strengths of producing a reading again (section 3). What a brief cannot supply (section 4). The conditions and the cost of leaving a distinction to someone else (section 6). They are here if a practice later needs them.
 
 ## Open questions
 
@@ -139,6 +145,7 @@ The headline would not go into the model. These would, as sentences in existing 
 - Hutchins, "How a Cockpit Remembers Its Speeds" (1995).
 - Seifert and Hutchins, "Learning from Error" (1989).
 - Hollan, Hutchins and Kirsh, "Distributed Cognition: Toward a New Foundation for Human-Computer Interaction Research" (2000).
+- Kirsh and Maglio, "On Distinguishing Epistemic from Pragmatic Action" (1994). Introduction and discussion.
 - Wegner, Giuliano and Hertel, "Cognitive Interdependence in Close Relationships" (1985); Wegner, "Transactive Memory" (1986).
 - Parnas, "On the Criteria To Be Used in Decomposing Systems into Modules" (1972).
 - Clark, *Using Language* (1996), chapter 4.
