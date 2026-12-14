@@ -20,7 +20,7 @@ The model is a set of ideas describing what is going on at any moment in that wo
 6. A written meaning is not yet a shared one. A reading shown back is the evidence that it was understood.
 7. Meaning is found by computing on readings, and once written down it lets more be computed.
 8. All of it drifts, and noticing drift is one more computation.
-9. With an agent the parts are the same as between people. What changes is who pays.
+9. With an agent, making a reading is cheap. So the skill is choosing which reading to make, and what lasts is the ability to make it again.
 
 ## The ideas
 
@@ -68,7 +68,7 @@ So an artifact is chosen for whoever will compute on it, and putting a problem i
 
 *Common ground* is what the parties each take to be shared. A shared artifact is the basis for it: something both can point to. It is not the common ground itself, because two parties who have read the same text have not necessarily understood the same thing.
 
-A shared artifact usually says less than either party needs, and each builds a stricter version of their own from it. A user story is an example. The product owner writes it in terms of intent, the engineer works out an implementation from it, and the story itself commits to less than either of them has in mind.
+A shared artifact usually says less than either party needs, and each builds a stricter version of their own from it. A user story is an example. The product owner writes it in terms of intent, the engineer works out an implementation from it, and the story itself commits to less than either of them has in mind. So working together does not depend on the parties agreeing about everything.
 
 A *ceremony* is how an artifact moves between contexts, and how each side gets evidence that the other understood it well enough for the purpose. Sprint planning is one. A turn of conversation with an agent is another.
 
@@ -121,7 +121,7 @@ Writing a meaning down does not transfer an understanding. Nobody receives an un
 
 A written meaning also does not carry everything. It says what the thing is. It does not say why each part of the code is as it is. Where that remainder is kept is open (werkin-gus).
 
-A written meaning is not yet a shared one. It is shared when there is evidence that it was understood. The evidence is a reading derived from it and shown back, which the person can accept or reject. Between people that evidence came cheaply, as a by-product of working side by side. With an agent it has to be asked for.
+A written meaning is not yet a shared one. It is shared when there is evidence that it was understood. The evidence is a reading derived from it and shown back, which the person can accept or reject. Between people that evidence came cheaply, as a by-product of working side by side. With an agent it has to be asked for. What form the asking should take, and how often, is open (werkin-ynj).
 
 Writing it down is also not the same as knowing it first. A meaning is still found gradually ([finding-and-using-meaning](#finding-and-using-meaning)). What changes is that it cannot stay unwritten while it is being found. Each piece is written down when it is found, rough and provisional if need be, and revised as the understanding moves.
 
@@ -163,24 +163,14 @@ What follows:
 - **Readings that share a source of error count once.** Ten checks built on one wrong definition of success are one check. Two readings from separate sources that agree are evidence. When they disagree, they do not say which of them is wrong. That takes a third reading, or the meaning.
 - **The chain of checks stops somewhere.** A check is itself a reading that could be wrong, so it could be checked too. This stops in one of three places: at a reference reading shaped so much like the meaning that checking it is trivial, at agreement between readings made by separate routes, or at a person looking.
 
-### agents-change-the-ceremony
+### choosing-the-reading
 
-**With an agent the parts are the same as between people. What changes is who pays.**
+**With an agent, making a reading is cheap. So the skill is choosing which reading to make, and what lasts is the ability to make it again.**
 
-Between people, the mindsets a problem needs (design, review, specialist views) are split across heads. So the work is arranged in a sequence, and someone orchestrates the sequence. An agent holds more of those mindsets at once, so less of the work has to be arranged that way. Reviews and specialist passes still happen, mostly inside the agent's turn.
+Between people a reading was costly. Someone had to draw the diagram, keep the specification current and remember what went stale when the code changed. So few readings were made, and the ones that were made were kept. An agent makes one in a turn. A reading can now be made for the question being asked at this moment, for whoever has to answer it, looked at for thirty seconds and thrown away. Two things follow.
 
-Producing is now close to free, and that saving is on the agent's side. Reading and understanding are not free, and that cost is on the person's side, where there is now more to read. The person's attention is what the arrangement runs on. It is also where a check gets skipped.
-
-Because producing is cheap, a reading can be made for the question being asked now, looked at for thirty seconds and thrown away. Three things follow.
-
-- **The durable investment is often the ability to produce a reading again**, not the reading itself: stable ids that let readings refer to the same things, deterministic replay, structured data, reusable generators, recorded examples.
-- **Whether to keep an artifact depends on how stable the knowledge in it is** and what it would cost to recover, not on its medium. A spec can hold yesterday's misunderstanding as firmly as code can.
-- **Choosing the reading is now the skill, because making it is cheap.** The measure for the choice is the person's attention. A reading is worth making when it saves the person more attention than it costs them to read.
-
-Two parts of this are not worked out.
-
-- **What supplies the check that intent is still shared** (werkin-ynj). Ceremonies between people were slow partly because they aimed at agreement, and it is tempting to say that consensus is what agents take away. But cooperation between unlike parties does not depend on consensus, and losing slow consensus-making is partly a gain. What working side by side did supply was a cheap, continuous check that intent was still shared. With an agent that check has to be asked for. What form it should take, and how often, is open.
-- **The two readers are not alike** (werkin-gus). For a person an artifact supplements what they already know. For an agent it more or less is the context, rebuilt each time. An agent can check a reading against a written meaning. It cannot check the meaning against what is wanted.
+- **Choosing the reading is the skill.** Making it is no longer the hard part. The hard part is seeing which reading would make the present question easy, and for which party: a chart for the person who has to judge, a table of cases for the agent that has to build, a small model for the checker that has to search. Choosing an artifact was always choosing which computations to make cheap ([an-artifact-makes-some-computations-cheap](#an-artifact-makes-some-computations-cheap)). It used to be done a few times a project and is now done many times a day. The questions to ask each time are the five in [the-first-conversation](#the-first-conversation).
+- **What lasts is the ability to make a reading again**, not the reading itself: stable ids that let readings refer to the same things, deterministic replay, structured data, reusable generators, recorded examples. Each of these makes the next reading cheaper to make. Whether to keep a particular artifact then depends on how stable the knowledge in it is and what it would cost to recover, not on its medium. A spec can hold yesterday's misunderstanding as firmly as code can.
 
 ## In use
 

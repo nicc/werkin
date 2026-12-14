@@ -23,7 +23,7 @@ An artifact is [a sign for the thing and never the thing](notes/model.md#a-sign-
 
 Some shared artifacts are given the role of [meaning](notes/model.md#meaning-and-readings): they say what the thing is and settle disagreements. The rest are readings. A project can have [more than one meaning](notes/model.md#few-meanings-or-many), and how many is a trade-off. [Writing a meaning down](notes/model.md#the-meaning-has-to-be-written-down) does not yet share it. A reading shown back is the evidence that it was understood. Meaning is [found by computing on readings](notes/model.md#finding-and-using-meaning), and once written down it lets more be computed. And [all of it drifts](notes/model.md#drift-is-the-game), so noticing drift cheaply is part of the work.
 
-With an agent the parts are the same as between people, and [what changes is who pays](notes/model.md#agents-change-the-ceremony). An agent starts each session with only what is written, and it produces faster than a person can read. So more has to be decided on purpose: which differences have to be kept, who needs to be able to see them and when, and what can safely be forgotten.
+With an agent, [making a reading is cheap](notes/model.md#choosing-the-reading). So the skill is choosing which reading to make, and what lasts is the ability to make it again. Agents also change how much can stay in heads. An agent starts each session with only what is written, and it produces faster than a person can read. So more has to be decided on purpose: which differences have to be kept, who needs to be able to see them and when, and what can safely be forgotten.
 
 The model itself is [notes/model.md](notes/model.md). It is a set of ideas describing what is going on at any moment in the work, not a procedure.
 

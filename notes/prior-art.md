@@ -86,7 +86,7 @@ The entries under [Distributed cognition](#distributed-cognition) were read the 
 
 **Says.** "Solving a problem simply means representing it so as to make the solution transparent" is offered as an extension of a view and at once hedged as possibly too exaggerated. There is no theory of how to generate a good representation and no space of representations to search. The scarce resource is attention, not information, and a representation should be chosen for it. In design, goals change as the work is made.
 
-**Used for.** [agents-change-the-ceremony](model.md#agents-change-the-ceremony): the person's attention is what the arrangement runs on. [finding-and-using-meaning](model.md#finding-and-using-meaning): what is wanted changes as the work is made.
+**Used for.** [The intent](model.md#the-intent): an agent produces faster than a person can read, so the person's attention is the limit. [finding-and-using-meaning](model.md#finding-and-using-meaning): what is wanted changes as the work is made.
 
 **Departs.** Nothing material. The model's five questions should not be read as a method for finding the right artifact; Simon says none is known.
 
@@ -106,7 +106,7 @@ The entries under [Distributed cognition](#distributed-cognition) were read the 
 
 **Says.** The representation chosen for a problem decides what can be thought about easily. Checking is one result of that, and so are discovery, communication and noticing that the wrong problem is being solved. A representation is worth as much for what it deliberately forgets as for what it expresses. The algebra that fits is the lattice of information: an observation of the possible executions groups together the ones it cannot tell apart, and observations are ordered by which differences they detect. That lattice is not enough alone. Three things have to be kept apart: what can be told apart, what it costs to compute, and which differences matter. Different questions about one feature can have different authoritative answers. Agents make representations cheap to produce, so "the durable investment is often the ability to produce the representation again". A representation can also take part in creating the idea it was meant to show.
 
-**Used for.** [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap): the three questions, and the move from checking to computation in general. [a-sign-not-the-thing](model.md#a-sign-not-the-thing): what is left out is part of the value. [few-meanings-or-many](model.md#few-meanings-or-many): dividing by question. [agents-change-the-ceremony](model.md#agents-change-the-ceremony): the ability to produce a reading again, and the list of what makes that cheap. It is the starting point of [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md), and it pointed to Shannon, Hunt, Sands and Stucki, Abadi and Lamport, and the ViewPoints papers.
+**Used for.** [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap): the three questions, and the move from checking to computation in general. [a-sign-not-the-thing](model.md#a-sign-not-the-thing): what is left out is part of the value. [few-meanings-or-many](model.md#few-meanings-or-many): dividing by question. [choosing-the-reading](model.md#choosing-the-reading): the ability to make a reading again, the list of what makes that cheap, and that readings were costly to keep up between people. It is the starting point of [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md), and it pointed to Shannon, Hunt, Sands and Stucki, Abadi and Lamport, and the ViewPoints papers.
 
 **Departs.** It is a reply written with an AI model, not a paper, and it argues from one product. The model uses general examples in place of that product's. It puts the choice of representation at the centre. The model keeps shared meaning between parties who forget as its subject, and takes the three questions as one idea among several.
 
@@ -150,7 +150,7 @@ The entries under [Distributed cognition](#distributed-cognition) were read the 
 
 **Says.** Common ground is what two people each take to be shared, and take the other to take as shared. It is held by individuals, who can be wrong about it, and it rests on a shared basis. The basis has to show each party that the other has it too. A file both could open and one has not read is not a basis. The technical notion is Stalnaker's. Clark's part is grounding, the work of building it. A contribution has two phases, presenting and accepting, and is complete only when both believe it was understood "to a criterion sufficient for current purposes". The costs of grounding are several, fall on different parties, and change with the medium.
 
-**Used for.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): common ground, and ceremony as how each side gets evidence of understanding. [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down): written is not yet shared. [agents-change-the-ceremony](model.md#agents-change-the-ceremony): who pays.
+**Used for.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): common ground, and ceremony as how each side gets evidence of understanding. [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down): written is not yet shared.
 
 **Departs.** For Clark face-to-face talk is the basic case and work through a record is derived. The model makes the derived case the general one. Applying grounding to a person and an agent is the model's inference; neither source is about agents.
 
@@ -160,7 +160,7 @@ The entries under [Distributed cognition](#distributed-cognition) were read the 
 
 **Says.** Unlike social worlds cooperate without agreeing on what things mean: "Consensus is not necessary for cooperation nor for the successful conduct of work." Two things carried the cooperation. Standardised methods fixed how and not why. Boundary objects live in several worlds at once, loosely structured where the worlds share them and tightly structured inside each. Boundary objects were not designed; they emerged from the work. Star's later paper says most users of the term kept only its flexibility and dropped the rest, and that the concept is most useful at the scale of organisations.
 
-**Used for.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): loose where parties meet, strict inside each. [meaning-and-readings](model.md#meaning-and-readings): the meaning is the strict kind. [agents-change-the-ceremony](model.md#agents-change-the-ceremony): cooperation does not depend on consensus.
+**Used for.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): loose where parties meet and strict inside each, so working together does not depend on the parties agreeing about everything. [meaning-and-readings](model.md#meaning-and-readings): the meaning is the strict kind.
 
 **Departs.** The model applies the idea to a single user story, which is near the small end of where Star thinks it does work. The model's meaning is closer to their standardised methods than to a boundary object.
 
