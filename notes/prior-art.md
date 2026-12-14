@@ -6,14 +6,15 @@ What each reference behind [the model](model.md) says, how the model uses it, an
 
 | Idea | Draws on | Where the model departs |
 |---|---|---|
+| [the intent](model.md#the-intent) | Hutchins; Hollan, Hutchins and Kirsh; Kirsh and Maglio; Kase | The studies are of settled work among people who persist. Here one party forgets, and what is wanted is still being found. |
 | [a-sign-not-the-thing](model.md#a-sign-not-the-thing) | Bergson; Korzybski | Bergson counts what a sign leaves out as loss. Here it is also the value. |
-| [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap) | Simon; Larkin and Simon; Shannon | Computation is wider than theirs: feeling and reframing are included. |
+| [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap) | Simon; Larkin and Simon; Shannon; Kase | Computation is wider than theirs: feeling and reframing are included. |
 | [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony) | Clark; Star and Griesemer; Galison | All are about people who persist. A party that forgets is this model's case. |
 | [meaning-and-readings](model.md#meaning-and-readings) | Elliott; Lamport; Jackson | Elliott requires mathematics. A meaning in prose is this model's extension. |
 | [few-meanings-or-many](model.md#few-meanings-or-many) | Evans; the ViewPoints papers | They divide by team or owner. Here the division is by question. |
 | [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down) | Naur, as the opposing case; Clark and Brennan | Naur says the theory cannot be written. Here writing narrows the rebuilds. |
 | [finding-and-using-meaning](model.md#finding-and-using-meaning) | Schön; Victor; Simon | Schön's practitioner answers with another move. Writing it down is added here. |
-| [drift-is-the-game](model.md#drift-is-the-game) | Elliott; Adzic and the BDD accounts; Ford, Parsons and Kua | Lenses prevent drift by construction. The model chooses noticing. |
+| [drift-is-the-game](model.md#drift-is-the-game) | Elliott; Adzic and the BDD accounts; Ford, Parsons and Kua; Kase | Lenses prevent drift by construction. The model chooses noticing. |
 
 ## How these were read
 
@@ -24,6 +25,8 @@ Each reference was read in one pass on 2026-12-12, from the primary text where i
 - **secondary**: a summary or review, because the primary text could not be reached.
 
 Quotations are given only where the second pass confirmed them against the source. Several entries rest on a scanned or translated copy, and say so.
+
+The entries under [Distributed cognition](#distributed-cognition) were read the same way on 2026-12-13.
 
 ## Signs
 
@@ -99,6 +102,16 @@ Quotations are given only where the second pass confirmed them against the sourc
 
 **Read.** Full, both.
 
+### Brandon Kase, a reply to an early version of this model (2026)
+
+**Says.** The representation chosen for a problem decides what can be thought about easily. Checking is one result of that, and so are discovery, communication and noticing that the wrong problem is being solved. A representation is worth as much for what it deliberately forgets as for what it expresses. The algebra that fits is the lattice of information: an observation of the possible executions groups together the ones it cannot tell apart, and observations are ordered by which differences they detect. That lattice is not enough alone. Three things have to be kept apart: what can be told apart, what it costs to compute, and which differences matter. Different questions about one feature can have different authoritative answers. Agents make representations cheap to produce, so "the durable investment is often the ability to produce the representation again". A representation can also take part in creating the idea it was meant to show.
+
+**Used for.** [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap): the three questions, and the move from checking to computation in general. [a-sign-not-the-thing](model.md#a-sign-not-the-thing): what is left out is part of the value. [few-meanings-or-many](model.md#few-meanings-or-many): dividing by question. [agents-change-the-ceremony](model.md#agents-change-the-ceremony): the ability to produce a reading again, and the list of what makes that cheap. It is the starting point of [RFC 002](../rfcs/rfc_002_what_an_artifact_can_tell_apart.md), and it pointed to Shannon, Hunt, Sands and Stucki, Abadi and Lamport, and the ViewPoints papers.
+
+**Departs.** It is a reply written with an AI model, not a paper, and it argues from one product. The model uses general examples in place of that product's. It puts the choice of representation at the centre. The model keeps shared meaning between parties who forget as its subject, and takes the three questions as one idea among several.
+
+**Read.** Full. Kept in [sources](../sources/2026-12-12-brandon-representation-as-a-computational-tool.md) as received.
+
 ## Information and refinement
 
 ### Shannon, "The lattice theory of information" (1953); Hunt, Sands and Stucki, "Reconciling Shannon and Scott with a Lattice of Computable Information" (POPL 2023)
@@ -135,7 +148,7 @@ Quotations are given only where the second pass confirmed them against the sourc
 
 ### Clark, *Using Language* (1996), chapter 4; Clark and Brennan, "Grounding in Communication" (1991)
 
-**Says.** Common ground is what two people each take to be shared, and take the other to take as shared. It is held by individuals, who can be wrong about it, and it rests on a shared basis: something both have access to. The technical notion is Stalnaker's. Clark's part is grounding, the work of building it. A contribution has two phases, presenting and accepting, and is complete only when both believe it was understood "to a criterion sufficient for current purposes". The costs of grounding are several, fall on different parties, and change with the medium.
+**Says.** Common ground is what two people each take to be shared, and take the other to take as shared. It is held by individuals, who can be wrong about it, and it rests on a shared basis. The basis has to show each party that the other has it too. A file both could open and one has not read is not a basis. The technical notion is Stalnaker's. Clark's part is grounding, the work of building it. A contribution has two phases, presenting and accepting, and is complete only when both believe it was understood "to a criterion sufficient for current purposes". The costs of grounding are several, fall on different parties, and change with the medium.
 
 **Used for.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): common ground, and ceremony as how each side gets evidence of understanding. [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down): written is not yet shared. [agents-change-the-ceremony](model.md#agents-change-the-ceremony): who pays.
 
@@ -162,6 +175,60 @@ Quotations are given only where the second pass confirmed them against the sourc
 **Departs.** A contact language settles through repeated use among parties who persist. An agent that remembers nothing removes that mechanism, which is one reason the model writes vocabulary down.
 
 **Read.** Full (2010 chapter). The 1999 abridgment could not be verified.
+
+## Distributed cognition
+
+Read for the model's opening line. The literature supports taking several parties and their artifacts together as what does the thinking. Its studies are of settled work, and it offers no method of design. A wider reading, including the formal sources, is listed in [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md).
+
+### Hutchins, "How a Cockpit Remembers Its Speeds" (1995)
+
+**Says.** Take the cockpit, not the pilot, as the thing that remembers, and ask of it the ordinary questions about how information is represented and moved. The approach speeds exist at once as a printed card, as spoken words, as markers set on two instruments and in two heads, so there are many chances to check one against another. Some of that was not designed for the purpose: the split between the pilot who calls a speed and the pilot who sets it exists for flying the aircraft, and the cross-check is a side effect. One use of an instrument marker was "never anticipated by designers". The marker does not improve the pilot's memory. It replaces remembering with a different task, judging whether two marks are next to each other. Media differ in how long they last: the card for the life of the aircraft, the marker for one approach, speech only while it is spoken.
+
+**Used for.** [the intent](model.md#the-intent): the people and their artifacts together are what does the thinking.
+
+**Departs.** The model says an artifact makes a computation cheap. Hutchins says the person stops doing that computation and does a different one. The model treats readings as chosen on purpose. Here the most useful structure was partly unplanned and found in use. The case is one task on one aircraft, in work fixed by regulation.
+
+**Read.** Full (the author's manuscript, with key sentences checked against the published scan).
+
+### Hutchins, *Cognition in the Wild* (1995), introduction; Seifert and Hutchins, "Learning from Error" (1989)
+
+**Says.** A group's cognitive properties are not predictable from those of its members, and depend on how it is organised. "It is not the case that two or more heads are always better than one", and more communication is not always better. A ship's navigation team made errors at a high rate and removed almost all of them itself. Catching an error needs four things: access to the mistaken step, an expectation of what it should have been, attention to spare, and a point of view different from the one that made it. The overlap in what members know comes from a career that moves through the jobs. The authors say they have "no way to quantify" the trade-offs.
+
+**Used for.** [the intent](model.md#the-intent): how a group thinks depends on how it is arranged, not only on its members.
+
+**Departs.** The work is ethnography of settled practice and calls itself pure research. An agent has no career through the jobs, so the overlap that catches errors between people has to be supplied some other way. The model does not say how.
+
+**Read.** Full (the introduction, from the author's page; Seifert and Hutchins). The book's chapters were not read.
+
+### Hollan, Hutchins and Kirsh, "Distributed Cognition: Toward a New Foundation for Human-Computer Interaction Research" (2000)
+
+**Says.** Distributed cognition is a perspective on all cognition, not a kind of it. Cognition is spread across people, between heads and the world, and through time. Social organisation is itself a form of cognitive architecture, because it decides how information flows. What matters in a setting is found by watching it. Their example of design without watching is a digital airspeed display that removed features pilots had been using. They say the research programme they propose, which includes design, "does not yet exist".
+
+**Used for.** [the intent](model.md#the-intent): distributed cognition as a way of seeing all of the work. It is also why the model takes it as a way of seeing and not as a method: the paper says the method does not exist yet.
+
+**Departs.** The model's first conversation asks at the start which computations must be cheap and for whom. This paper says that cannot be known in advance and is found by observation. The model's loop of making a reading and looking at it is the nearer fit.
+
+**Read.** Full.
+
+### Kirsh and Maglio, "On Distinguishing Epistemic from Pragmatic Action" (1994)
+
+**Says.** Some actions are taken to change what the actor knows, not to get nearer the goal. They reduce the memory needed, the steps needed, or the chance of error. The value of such an action depends on what the actor is computing at that moment, so simple accounts of cost and benefit fail.
+
+**Used for.** [the intent](model.md#the-intent): working out what is wanted is part of the thinking. An action taken to find something out is cognition done through the world, which is what making a reading to look at is.
+
+**Departs.** The model's measure for choosing a reading is attention saved against attention spent. On this paper's argument that cannot be worked out from outside the reader. The model does not say so. Reliability is their third measure, and the model's account of cheapness does not mention it.
+
+**Read.** Part (introduction and discussion).
+
+### Brandon Kase, *What a Team Needs to Know* (2026)
+
+**Says.** Starting from RFC 002, it asks whether the arrangement of a team can be worked out from a description of the work. For a class of small finite models it shows how to decide who has to read what, what has to be kept, and when no arrangement works. It is a Lean 4 library of about 2,000 statements with a prose report, produced with an AI research agent. Its closing statement is that the work of leading engineering is deciding which distinctions the team is responsible for keeping and who may forget the rest. It says of itself that no team was measured, that its numbers come from constructed models, and that it assumes the acceptable actions are given.
+
+**Used for.** [the intent](model.md#the-intent): the opening line and its question, which adapt the study's conclusion. [the-first-conversation](model.md#the-first-conversation): the question of two cases that look the same to whoever acts next, and the candidate practice built on it. [drift-is-the-game](model.md#drift-is-the-game): readings that share a source of error count once. It is also the proposal [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) tests.
+
+**Departs.** The model takes its headline as a way of seeing the work and not as a claim that a team's arrangement can be calculated. The results the RFC keeps are elementary and already known under other names: common knowledge, the Myhill-Nerode construction, the distance condition of coding theory. The study says as much and claims no priority. Its list of six kinds of sufficiency reduces to one condition with the observation varied. Its account of what a person and an agent are each good for is not derived from its models, which contain readers with different views and prices and nothing else. Because it was written from RFC 002, its agreement with that RFC is not independent support.
+
+**Read.** Full (the report and ten chapter documents), kept in [sources](../sources/2026-12-13-brandon-what-a-team-needs-to-know/README.md) as received. The Lean source was read statically for the results used: the statements match the prose, and a search found no proof left open. Nothing was built or run.
 
 ## Meaning in software
 
@@ -293,7 +360,7 @@ Quotations are given only where the second pass confirmed them against the sourc
 
 Candidates the close reading turned up, with why (werkin-6u2):
 
-- **Hutchins, "How a Cockpit Remembers Its Speeds" (1995).** Every reference under representation is about one solver. Hutchins takes several people and their artifacts as the unit. It would bear on [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony).
+- **Hutchins, *Cognition in the Wild* (1995), the chapters.** Only the introduction was read. Chapters 4 to 6 are where overlap of knowledge and the organisation of the team are argued, which bears on [the intent](model.md#the-intent).
 - **Bergson, "The Possible and the Real".** Possibly the nearest thing in Bergson to the thing being made through its readings.
 - **Evans, the book itself**, chapter 14, in place of his summary of it.
 - **Star (2010) in English**, and Galison's 1999 abridgment.

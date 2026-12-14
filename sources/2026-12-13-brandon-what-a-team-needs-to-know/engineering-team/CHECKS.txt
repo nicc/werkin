@@ -1,0 +1,37 @@
+Sun Dec 13 02:25:48 UTC 2026
+Build completed successfully.
+Verified 2093 named statements across 307 source modules. Allowed axioms used [Quot.sound, Classical.choice, propext].
+Kernel declarations audited including generated theorems: 5987.
+✔ [532/532] Built lab
+Build completed successfully.
+example passed 73 cases
+matrices passed 2280 cases
+serial passed 2635 cases
+joint passed 1376 cases
+scheduling passed 570 cases
+portfolio passed 100 cases
+private passed 80 cases
+frontier passed 130 cases
+capacity passed 186 cases
+signals passed 285 cases
+partitions passed 624 cases
+dynamic passed 130 cases
+rolling passed 247 cases
+migrate passed 9102 cases
+context passed 150 cases
+relay passed 20 cases
+routing passed 420 cases
+framing passed 440 cases
+checks passed 204 cases
+public passed 1104 cases
+batches passed 327 cases
+refresh passed 511 cases
+provenance passed 220 cases
+faults passed 296 cases
+agreement passed 210 cases
+design passed 280 cases
+All 22000 valid inputs passed. All 43 invalid inputs rejected.
+Replayed 9 typed briefs and their full policy trees.
+Rejected changed cost, changed terminal, flipped private bit and false impossibility.
+Sun Dec 13 02:27:14 UTC 2026
+Offline reader passed. 31 pages, 2093 theorem links, 2509 distinct chapter targets, example navigation, named search and six chart settings.

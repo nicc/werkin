@@ -1,6 +1,6 @@
 # Nic: representation and computation, 2026-12-12
 
-Nic's message after reading Brandon's response to the model. Brandon's document itself is not kept in this repo.
+Nic's message after reading Brandon's response to the model. That response is [2026-12-12-brandon-representation-as-a-computational-tool.md](2026-12-12-brandon-representation-as-a-computational-tool.md).
 
 ---
 

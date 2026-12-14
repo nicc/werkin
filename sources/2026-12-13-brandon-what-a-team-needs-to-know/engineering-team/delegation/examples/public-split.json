@@ -1,0 +1,30 @@
+{
+  "kind": "public",
+  "input": {
+    "title": "Two reviewers in separate contexts",
+    "actors": [
+      {
+        "name": "Device agent",
+        "checks": [
+          "undo"
+        ]
+      },
+      {
+        "name": "API agent",
+        "checks": [
+          "rollback"
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "name": "Reversibility",
+        "checks": [
+          "undo",
+          "rollback"
+        ]
+      }
+    ],
+    "rounds": 1
+  }
+}

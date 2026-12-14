@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A mathematical investigation of decisions, artifacts, human attention and distributed engineering work. Lean 4 proofs and example runs included.">
+<title>What a team needs to know</title>
+<style>
+:root{color-scheme:light dark;--paper:#fffefa;--shelf:#f6f5ef;--fg:#192d2e;--body:#263536;--accent:#086b65;--line:#dce3de;--sub:#586e6d;--strong:#063e3d;--soft:#e5f2ec;--mark:#fae8a9;--muted:#8e571c;--sans:Inter,"Avenir Next",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--serif:Charter,"Bitstream Charter",Cambria,"Georgia",serif;--mono:ui-monospace,SFMono-Regular,"Cascadia Code","Liberation Mono",monospace;--nav:292px;--top:60px}
+@media(prefers-color-scheme:dark){:root{--paper:#142123;--fg:#e1eeea;--body:#d9e4e1;--accent:#74d9bd;--shelf:#101b1d;--line:#304245;--sub:#9eb4b4;--strong:#96e0cc;--soft:#213f3e;--mark:#5e461c;--muted:#edb26c}}
+*{box-sizing:border-box}html{scroll-padding-top:calc(var(--top) + 22px)}body{margin:0;background:var(--paper);font:15px/1.55 var(--sans);color:var(--fg);-webkit-font-smoothing:antialiased}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer;background:var(--paper);padding:.46rem .73rem;border-radius:7px;border:1px solid var(--line)}button:hover,select:hover{border-color:var(--accent)}a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--accent),transparent 58%)}a:hover{text-decoration-color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{position:fixed;inset:0 0 auto;display:flex;align-items:center;gap:16px;height:var(--top);background:var(--paper);border-bottom:1px solid var(--line);padding:0 24px;z-index:12;font-size:13px}header a{text-decoration:none}.book{display:flex;align-items:center;gap:10px;font-size:15px;letter-spacing:-.02em;font-weight:730;color:var(--strong)}.book svg{color:var(--accent);width:29px;flex-shrink:0}#crumb{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--sub);max-width:740px;margin-left:4px}#line{position:absolute;bottom:-1px;left:0;height:2px;background:var(--accent);width:0}.topbtn{font-weight:560;font-size:12px;margin-left:auto}.topbtn+.topbtn{margin:0}#navbtn{display:none}
+nav{position:fixed;inset:var(--top) auto 0 0;width:var(--nav);border-right:1px solid var(--line);background:var(--shelf);overflow:auto;padding:15px 14px 42px;z-index:10;scrollbar-width:thin;overscroll-behavior:contain}
+.tag{font:650 11px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--sub);padding:19px 11px 8px}.tag:first-child{padding-top:6px}nav a,.outline a,#hits a{display:block;text-decoration:none;border-radius:6px;color:var(--body);font:470 13px/1.45 var(--sans);padding:6px 11px;overflow-wrap:anywhere}nav a[aria-current],nav a:hover,#hits a:hover,.outline a:hover{background:var(--soft);color:var(--strong)}nav a[aria-current]{font-weight:700}.small{font-size:12px;color:var(--sub)}
+.search{display:flex;gap:8px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:6px 9px;font-size:13px;margin-bottom:13px}.search input{border:none;outline:none;min-width:0;width:100%;background:transparent}.search:focus-within{border-color:var(--accent)}kbd{border:1px solid var(--line);padding:0 4px;border-radius:4px;font:12px var(--mono);color:var(--sub)}
+#hits small{display:block;color:var(--sub);font-size:11px;margin-top:2px}.outline{margin:7px 0 0;border-left:2px solid var(--line);padding-left:6px}.outline a{padding:5px 8px;font-size:12px;color:var(--sub)}.outline a.toc3{padding-left:19px}.outline a.active{color:var(--accent);font-weight:660}
+main{margin-left:var(--nav);padding:calc(var(--top) + 46px) 6vw 90px;min-width:0}.wrap{max-width:840px;margin:auto}#meta{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:20px}.stamp{font:650 11px/1.4 var(--sans);letter-spacing:.115em;color:var(--accent);text-transform:uppercase}.tools{display:flex;gap:8px;align-items:center;font-size:12px;flex-wrap:wrap;margin:12px 0}.tools a{text-decoration:none}
+article{font:18.5px/1.63 var(--serif);color:var(--body);overflow-wrap:anywhere}article p{margin:.85em 0}article a{font-weight:500}article strong{color:var(--fg)}h1,h2,h3,h4{color:var(--fg);font-family:var(--sans);line-height:1.19;text-wrap:balance;scroll-margin-top:18px}
+h1{font:550 clamp(36px,3.9vw,58px)/1.065 var(--serif);letter-spacing:-.037em;margin:0 0 .63em;color:var(--strong)}h2{font-size:26px;letter-spacing:-.027em;margin:2.1em 0 .52em;padding-top:1.35em;border-top:1px solid var(--line)}h3{font-size:19px;letter-spacing:-.02em;margin:1.9em 0 .45em}h4{font-size:16px}article hr{display:none}article li{margin:9px 0;padding-left:5px}article ol,article ul{padding-left:25px}li::marker{color:var(--accent);font-weight:bold}blockquote{background:var(--soft);margin:1.5em 0;padding:8px 20px;border-radius:6px}code{font: .83em/1.5 var(--mono);background:var(--shelf);border-radius:4px;padding:.08em .2em}pre{background:var(--shelf);border:1px solid var(--line);padding:18px;overflow:auto;font:14px/1.58 var(--mono);border-radius:8px;tab-size:2}pre code{font-size:inherit;padding:0}.tablebox{margin:20px 0 26px;max-width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:8px}table{border-spacing:0;border-collapse:collapse;width:100%;font:14px/1.52 var(--sans);text-align:left;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--line);padding:11px 13px;vertical-align:top;min-width:84px}tr:last-child td{border:0}th{text-align:left;color:var(--strong);font-weight:640;background:var(--soft)}tr:hover td{background:var(--shelf)}
+.katex-display{display:block;text-align:center;max-width:100%;overflow:auto;padding:20px 2px;background:var(--shelf);margin:18px 0;border-radius:8px}.katex math{font-size:1.02em;color:var(--strong)}.katex-display math{width:max-content;min-width:fit-content;margin:auto}math:not([display=block]){vertical-align:middle}
+aside{border-left:3px solid var(--accent);background:var(--soft);padding:12px 18px;margin:22px 0;border-radius:0 8px 8px 0;font:14px/1.55 var(--sans)}aside a{font-weight:600}
+#bottom{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--sub);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}#bottom a{text-decoration:none}
+#main.source .wrap{max-width:none}#main.source{padding-left:3vw;padding-right:3vw}.source h1,.catalog h1{font:600 24px/1.25 var(--sans);letter-spacing:-.02em;overflow-wrap:anywhere}.source article,.catalog article{font:15px/1.52 var(--sans)}.source pre.code{padding:12px 0}.code div{min-width:max-content;white-space:pre;padding-right:12px}.code .focus{background:var(--mark)}.code .no{user-select:none;color:var(--sub);font:12px var(--mono);display:inline-block;width:54px;text-align:right;padding-right:16px;text-decoration:none}.code .kw{color:var(--accent);font-weight:660}.code .comment{color:var(--sub)}.code .theorem{color:var(--strong);font-weight:bold}.unitlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}.unitlist a{display:flex;flex-direction:column;gap:3px;border:1px solid var(--line);border-radius:7px;padding:12px;text-decoration:none;overflow-wrap:anywhere}.unitlist a:hover{border-color:var(--accent);background:var(--soft)}.unitlist small{color:var(--sub)}iframe{width:100%;height:530px;border:0}.longindex h2{font-size:19px;margin-top:1em;padding-top:1em}.longindex table{font-size:13px}.longindex code{font-size:13px}.longindex td,.longindex th{padding:6px 10px}.longindex .tablebox{margin:12px 0 20px}.longindex td:first-child{width:60%}
+#shade{display:none}#theme{font-size:13px}
+@media(min-width:1520px){:root{--nav:322px}main:not(.source){padding-right:18vw}.wrap{max-width:870px}}
+@media(max-width:1040px){:root{--nav:258px}main{padding-left:4vw;padding-right:4vw}header{gap:12px}.topbtn{font-size:12px}}
+@media(max-width:820px){:root{--nav:min(355px,90vw);--top:53px}main{margin:0;padding:calc(var(--top) + 27px) 5% 58px}header{padding:0 4%;gap:10px}#navbtn{display:inline-flex;font-size:13px;padding:5px 8px}nav{display:none}body.open nav{display:block}body.open #shade{display:block;position:fixed;z-index:9;inset:var(--top) 0 0;background:#10262855}#crumb,.book svg,#proofbtn{display:none}.book{font-size:14px}.topbtn{font-size:12px;padding:5px 8px}article{font-size:17.5px}h2{font-size:23px}h1{font-size:37px}table{font-size:13px}td,th{padding:9px 10px}.code .no{width:40px;padding-right:10px}.stamp{font-size:10px}#meta{gap:8px}.small{font-size:11px}pre{font-size:13px}#main.source{padding-inline:3%}}
+@media print{nav,header,#shade,.tools,#bottom{display:none!important}main{margin:0;padding:0}.wrap{max-width:none}article{font:11pt/1.45 Georgia,serif}a{color:inherit}h1{font-size:26pt}h2{font-size:18pt}h3{font-size:14pt}table{font-size:9pt}tr,pre,math{break-inside:avoid}h1,h2,h3{break-after:avoid}.tablebox{overflow:visible}pre{white-space:pre-wrap}}
+</style></head>
+<body>
+<header><button id="navbtn" aria-expanded="false" aria-controls="nav">☰</button><a href="#REPORT.md" class="book"><svg viewBox="0 0 30 30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 15 15 3l12 12-12 12Zm0 0h24M15 3v24"/><circle cx="15" cy="15" r="4" fill="currentColor"/></g></svg>What a team needs to know</a><span id="crumb"></span><a class="topbtn" id="proofbtn" href="#docs/Proofs.md">Proof index</a><button class="topbtn" id="searchbtn" title="Search chapters, examples and proofs (/)">Search</button><div id="line"></div></header>
+<div id="shade"></div>
+<nav id="nav" aria-label="Research contents"><div class="search"><input id="q" type="search" placeholder="Search the book" aria-label="Search by text, example or theorem"><kbd>/</kbd></div><div id="hits"></div><div id="menu"></div></nav>
+<main id="main"><div class="wrap"><div id="meta"><div class="stamp" id="category"></div><div class="small" id="stats"></div></div><article id="article"></article><footer id="bottom"></footer></div></main>
+<noscript>Use the accompanying Markdown report and Lean sources when JavaScript is disabled.</noscript>
+<script type="application/json" id="data"><!--BOOK--></script>
+<script>
+'use strict';
+const D=JSON.parse(document.getElementById('data').textContent), $=s=>document.getElementById(s);
+const e=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const link=(a,t,c='')=>'<a href="#'+e(a)+'" class="'+e(c)+'">'+e(t)+'</a>';
+const labels={'REPORT.md':'Research report','README.md':'Build & verify','docs/Pilot.md':'Use the worksheet','docs/Lab.md':'Run the lab','docs/ResearchMap.md':'Research map','docs/Proofs.md':'Proof index'};
+const extra={'experiment':'Interactive study','examples':'Example library','sources':'Source library'};
+const title=path=>labels[path]||extra[path]||D.titles[path]||path.split('/').pop().replace('.json','');
+const groups=[['Begin here',['REPORT.md','experiment','docs/Pilot.md','docs/Architecture.md']],['Explore',['docs/Lab.md','examples','docs/ResearchMap.md','docs/Proofs.md','sources','README.md']],['Technical chapters',D.order.slice(7)]];
+let last='',headings=[],positions=[],savedQuery=null;
+function nav(show){document.body.classList.toggle('open',show);$('navbtn').setAttribute('aria-expanded',show?'true':'false')}
+function menu(file){
+ let h='';
+ for(const [group,paths] of groups){
+   h+='<div class="tag">'+group+'</div>';
+   for(const path of paths){
+     const same=path===file||(path==='examples'&&!!D.examples[file])||(path==='sources'&&!!D.sources[file]);
+     h+='<a href="#'+e(path)+'"'+(same?' aria-current="page"':'')+'>'+e(title(path))+'</a>';
+     const page=D.pages[path];
+     if(same&&page&&page.headings.length<80&&page.headings.length>1){
+       h+='<div class="outline">'+page.headings.filter(([level])=>level===2||(path==='docs/Lab.md'&&level===3)).map(([level,id,label])=>link(path+'@'+id,label,'toc'+level)).join('')+'</div>';
+     }
+   }
+ }
+ $('menu').innerHTML=h;
+ const sel=$('menu').querySelector('[aria-current]');
+ if(sel)$('nav').scrollTop=Math.max(0,sel.offsetTop-100);
+}
+function listings(){
+ if(savedQuery)return savedQuery;
+ const rows=[];
+ for (const [path,page] of Object.entries(D.pages)){
+   rows.push([path,D.titles[path],'Chapter']);
+   if(path!=='docs/Proofs.md')for(const [level,id,label] of page.headings.slice(1))rows.push([path+'@'+id,label,title(path)]);
+ }
+ for (const [path,[q]] of Object.entries(D.examples))rows.push([path,title(path),'Example · '+q.kind+' '+(q.input.title||q.input.job?.title||'')]);
+ for (const [name,path,num] of D.proofs)rows.push([path+'@L'+num,name,'Theorem · '+path.split('/').pop()]);
+ for (const path of Object.keys(D.sources))rows.push([path,title(path),'Source']);
+ savedQuery=rows;return rows;
+}
+function search(){
+ const q=$('q').value.toLowerCase().trim();
+ $('menu').hidden=!!q;$('hits').hidden=!q;
+ if(!q){$('hits').innerHTML='';return}
+ const terms=q.split(/\s+/);
+ const results=listings().filter(row=>terms.every(t=>row.join(' ').toLowerCase().includes(t)));
+ results.sort((a,b)=>Number(b[1].toLowerCase().startsWith(q))-Number(a[1].toLowerCase().startsWith(q)));
+ let more=[];
+ if(results.length<30){
+   for(const [path,page] of Object.entries(D.pages)){
+     if(path==='docs/Proofs.md')continue;
+     const div=document.createElement('div');div.innerHTML=page.html;
+     let id='h1';
+     for(const p of div.querySelectorAll('h1,h2,h3,p,li')){
+       if(p.id){id=p.id;continue}
+       const txt=p.textContent.trim().replace(/\s+/g,' '),s=txt.toLowerCase();
+       if(terms.every(t=>s.includes(t))){
+         const index=s.indexOf(terms[0]),start=Math.max(0,index-30);
+         more.push([path+'@'+id,(start?'…':'')+txt.slice(start,start+102)+(start+102<txt.length?'…':''),title(path)]);
+         if(more.length>=25)break;
+       }
+     }
+     if(more.length>=25)break;
+   }
+ }
+ const display=results.concat(more).slice(0,100);
+ $('hits').innerHTML='<div class="tag">'+(display.length?'Matches':'No matches')+'</div>'+display.map(([path,label,kind])=>'<a href="#'+e(path)+'">'+e(label)+'<small>'+e(kind)+'</small></a>').join('');
+ $('nav').scrollTop=0;
+}
+function openSearch(){nav(true);$('nav').scrollTop=0;$('q').focus();$('q').select()}
+function reset(){nav(false);$('q').value='';search()}
+$('searchbtn').onclick=openSearch;$('q').oninput=search;$('navbtn').onclick=()=>nav(!document.body.classList.contains('open'));
+$('shade').onclick=reset;
+$('nav').addEventListener('click',a=>{if(a.target.closest('a')){nav(false);setTimeout(()=>{$('q').value='';search()},20)}});
+document.addEventListener('keydown',a=>{
+ if(a.key==='/'&&document.activeElement!==$('q')){a.preventDefault();openSearch()}
+ if(a.key==='Escape'){reset();$('q').blur()}
+ if(a.key==='Enter'&&document.activeElement===$('q'))$('hits').querySelector('a')?.click();
+});
+
+
+const a=$('article'),main=$('main');
+function source(path){
+ const text=D.sources[path],lines=text.split('\n');
+ const code=lines.map((s,i)=>{
+  const n=i+1,comment=/^\s*(--|\/-|#)/.test(s);
+  let shown=e(s);
+  if(path.endsWith('.lean')&&!comment)shown=shown.replace(/^(\s*)(theorem|def|lemma|namespace|structure|import|private|instance|variable|inductive|abbrev|example|end)\b/, '$1<span class="kw">$2</span>');
+  return '<div id="L'+n+'" class="'+(comment?'comment':'')+'"><a class="no" href="#'+e(path)+'@L'+n+'">'+n+'</a>'+shown+'</div>'
+ }).join('');
+ const hits=D.proofs.filter(row=>row[1]===path);
+ const imports=lines.map(s=>s.match(/^import Delegation\.(\w+)/)?.[1]).filter(Boolean);
+ return '<h1>'+e(path)+'</h1><div class="tools">'+link('sources','Source library')+' · '+link('docs/Proofs.md','Proof index')+'<button id="save">Download file</button></div>'+
+  (hits.length?'<details><summary>'+hits.length+' named statements</summary><div class="tools">'+hits.map(([name,file,num])=>link(file+'@L'+num,name)).join(' · ')+'</div></details>':'')+
+  (imports.length?'<details><summary>'+imports.length+' project imports</summary><div class="tools">'+imports.map(name=>link('Delegation/'+name+'.lean',name)).join(' · ')+'</div></details>':'')+
+  '<pre class="code">'+code+'</pre>';
+}
+function example(path){
+ const [q,out]=D.examples[path];
+ return '<h1>'+e(q.input.title||q.input.job?.title||title(path))+'</h1><p>'+e(path)+'</p><div class="tools">'+link('examples','All examples')+' · '+link('docs/Lab.md','Format guide')+'<button id="save">Download input</button></div><aside>Recorded output from the Lean lab. To edit or run it, use the source project with <code>.lake/build/bin/lab '+e(path)+'</code>.</aside><h2>Result</h2><pre>'+e(JSON.stringify(out,null,2))+'</pre><h2>Input</h2><pre>'+e(JSON.stringify(q,null,2))+'</pre>';
+}
+function library(isExample){
+ const data=isExample?D.examples:D.sources, heading=isExample?'Example library':'Source library',m=new Map();
+ for(const [f,content] of Object.entries(data)){
+   const group=isExample?content[0].kind:f.startsWith('Delegation/')?title(f)[0].toUpperCase():'Project';
+   if(!m.has(group))m.set(group,[]);
+   m.get(group).push(f);
+ }
+ return '<h1>'+heading+'</h1><p>'+(isExample?'Each input is paired with a result from the built program. Labels match the study kinds in the lab guide.':'Each file can be opened directly. Search for a theorem by name to jump to its declaration.')+'</p><div class="tools">'+[...m.keys()].sort().map(x=>link((isExample?'examples':'sources')+'@group'+x,x)).join(' · ')+'</div>'+
+ [...m.keys()].sort().map(key=>'<h2 id="group'+e(key)+'">'+e(key)+'</h2><div class="unitlist">'+m.get(key).map(f=>{
+ const note=isExample?(data[f][0].input.title||data[f][0].input.job?.title||'Open input and result'):data[f].split('\n').length+' lines';
+ return '<a href="#'+e(f)+'">'+e(title(f))+'<small>'+e(note)+'</small></a>'}).join('')+'</div>').join('');
+}
+function experiment(){
+ return '<h1>What would you let the team forget?</h1><p>One indication. Two readers. Three possible states. Start from a mark that is durable, staged, or absent. A positive indication is required for durable, forbidden for absent and discretionary for staged.</p>'+
+ '<iframe id="study" sandbox="allow-scripts" title="Minimum cost of a consistent decision"></iframe>'+
+ '<h2>Why the extra bit matters</h2><p>An interruption separates staged from durable. Finishing the write separates staged from absent. Even if we never show the staged label, both readers must be able to tell which future behavior to expect. The cost of remembering a different state is separate from the cost of reliably discovering it.</p>'+
+ '<p>'+link('docs/Architecture.md','Read the synthesis theorem')+' · '+link('examples/design.json','Inspect the example and the result')+' · '+link('Delegation/Initialize.lean','Open the decoder proof')+'</p>';
+}
+function progress(){
+ const w=document.documentElement.scrollHeight-innerHeight;
+ $('line').style.width=(w>0?Math.min(100,Math.max(0,100*scrollY/w)):0)+'%';
+ if(positions.length){
+   let i=0;
+   while(i<positions.length-1&&positions[i+1]<scrollY+130)i++;
+   if(headings[i]&&!headings[i].classList.contains('active')){
+     for(const x of headings)x.classList.remove('active');headings[i].classList.add('active');
+   }
+ }
+}
+function measure(){
+ headings=Array.from(document.querySelectorAll('.outline a'));
+ positions=headings.map(x=>$(x.hash.split('@')[1])?.getBoundingClientRect().top+scrollY||0);
+ progress()
+}
+function route(){
+ const tag=decodeURIComponent(location.hash.slice(1)).split('@');
+ let file=tag[0]||'REPORT.md',target=tag[1]||'';
+ if(!Object.hasOwn(D.pages,file)&&!Object.hasOwn(D.sources,file)&&!Object.hasOwn(D.examples,file)&&!Object.hasOwn(extra,file)){file='REPORT.md';target=''}
+ const page=D.pages[file],src=D.sources[file],ex=D.examples[file];
+ if(last!==file){
+   last=file;nav(false);menu(file);
+   $('crumb').textContent=title(file);
+   document.title=title(file)+' · What a team needs to know';
+   main.className=src?'source':ex||['examples','sources'].includes(file)?'catalog':file==='docs/Proofs.md'?'longindex':'';
+   let kind='',detail='',body='';
+   if(page){
+     const isMain=file==='REPORT.md';
+     kind=isMain?'Engineering research · 12–13 December 2026':labels[file]?'Reading guide':'Technical chapter';
+     detail=file==='docs/Proofs.md'?D.proofs.length.toLocaleString()+' statements':Math.max(1,Math.round(page.words/215))+' min read';
+     body=page.html;
+   }else if(ex){kind='Example · '+ex[0].kind;detail='Recorded locally';body=example(file)}
+   else if(src){kind=file.endsWith('lean')?'Lean 4.19.0':'Source';detail=src.split('\n').length+' lines';body=source(file)}
+   else if(file==='experiment'){kind='Experiment · 01';detail='6 model variants';body=experiment()}
+   else{kind='Project';detail=(file==='examples'?Object.keys(D.examples):Object.keys(D.sources)).length+' files';body=library(file==='examples')}
+   $('category').textContent=kind;$('stats').textContent=detail;a.innerHTML=body;
+   if(file==='experiment'){
+     const f=$('study');f.srcdoc=D.experiment.replace('<style>', '<style>:root{color-scheme:light dark;--foreground:#203132;--muted-foreground:#516765;--border:#587f7740;--secondary:#dcefe6;--chart-1:#10776f;--chart-4:#d19744} @media(prefers-color-scheme:dark){:root{--foreground:#e3eeed;--muted-foreground:#b4c6c4;--secondary:#244644;--chart-1:#74d9bd}}');
+     f.style.height=(innerWidth<560?'630px':'482px');
+   }
+   if($('save'))$('save').onclick=()=>{
+     const t=document.createElement('a'),blob=new Blob([src||JSON.stringify(ex[0],null,2)],{type:'text/plain'});
+     t.href=URL.createObjectURL(blob);t.download=file.split('/').pop();t.click();setTimeout(()=>URL.revokeObjectURL(t.href),1000);
+   };
+   let ix=D.order.indexOf(file),next=ix<0?'docs/Lab.md':D.order[ix+1];
+   $('bottom').innerHTML=link('REPORT.md','↑ Research report')+link('docs/ResearchMap.md','Research map')+(next?link(next,title(next)+' →'):'');
+ }
+ for(const el of document.querySelectorAll('.focus'))el.classList.remove('focus');
+ if(target&&$(target)&&a.contains($(target))){
+   if(src)$(target).classList.add('focus');
+   $(target).scrollIntoView({block:src?'center':'start'});
+ }else window.scrollTo(0,0);
+ requestAnimationFrame(measure);
+}
+window.addEventListener('hashchange',route);window.addEventListener('scroll',progress,{passive:true});
+window.addEventListener('resize',measure);if(document.fonts)document.fonts.ready.then(measure);
+route();
+</script></body></html>

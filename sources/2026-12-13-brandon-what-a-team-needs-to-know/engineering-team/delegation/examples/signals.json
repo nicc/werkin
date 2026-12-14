@@ -1,0 +1,9 @@
+{
+  "kind": "signals",
+  "input": {
+    "deferrals": 64,
+    "lead": 0,
+    "losses": 1,
+    "includeTables": false
+  }
+}

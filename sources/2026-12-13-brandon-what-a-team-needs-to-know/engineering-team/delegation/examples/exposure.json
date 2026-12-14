@@ -1,0 +1,134 @@
+{
+  "kind": "frontier",
+  "input": {
+    "work": {
+      "team": {
+        "title": "Check cheap readiness or private owner consent first",
+        "deadline": 4,
+        "actors": [
+          {
+            "name": "editor",
+            "time": 1,
+            "cost": 0
+          },
+          {
+            "name": "owner",
+            "time": 3,
+            "cost": 1
+          }
+        ],
+        "signals": [
+          "no",
+          "yes"
+        ],
+        "actions": [
+          "hold",
+          "release"
+        ],
+        "scenarios": [
+          {
+            "name": "ready no \u00b7 consent no",
+            "views": [
+              "no",
+              "no"
+            ],
+            "allow": [
+              [
+                "hold",
+                "hold"
+              ]
+            ],
+            "frequency": 9
+          },
+          {
+            "name": "ready no \u00b7 consent yes",
+            "views": [
+              "no",
+              "yes"
+            ],
+            "allow": [
+              [
+                "hold",
+                "hold"
+              ]
+            ],
+            "frequency": 9
+          },
+          {
+            "name": "ready yes \u00b7 consent no",
+            "views": [
+              "yes",
+              "no"
+            ],
+            "allow": [
+              [
+                "hold",
+                "hold"
+              ]
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "ready yes \u00b7 consent yes",
+            "views": [
+              "yes",
+              "yes"
+            ],
+            "allow": [
+              [
+                "release",
+                "release"
+              ]
+            ],
+            "frequency": 1
+          }
+        ]
+      },
+      "meters": [
+        {
+          "name": "owner bits",
+          "peak": false,
+          "charges": [
+            0,
+            1
+          ],
+          "frequencies": [
+            9,
+            9,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "editor bits",
+          "peak": false,
+          "charges": [
+            1,
+            0
+          ],
+          "frequencies": [
+            9,
+            9,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "slowest path",
+          "peak": true,
+          "charges": [
+            1,
+            3
+          ],
+          "frequencies": []
+        }
+      ],
+      "caps": [
+        3,
+        20,
+        4
+      ]
+    },
+    "commonScale": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "checks",
+  "input": {
+    "title": "Detection targets for a recovery release",
+    "checks": [
+      {
+        "name": "visual suite",
+        "time": 6,
+        "target": 10
+      },
+      {
+        "name": "relaunch",
+        "time": 2,
+        "target": 4
+      },
+      {
+        "name": "export",
+        "time": 2,
+        "target": 4
+      }
+    ],
+    "denominator": 1,
+    "includeOrders": true,
+    "preserveOrder": true
+  }
+}

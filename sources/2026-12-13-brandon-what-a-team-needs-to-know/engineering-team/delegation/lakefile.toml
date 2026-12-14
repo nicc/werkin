@@ -1,0 +1,10 @@
+name = "delegation"
+version = "0.1.0"
+defaultTargets = ["Delegation"]
+
+[[lean_lib]]
+name = "Delegation"
+
+[[lean_exe]]
+name = "lab"
+root = "Lab"

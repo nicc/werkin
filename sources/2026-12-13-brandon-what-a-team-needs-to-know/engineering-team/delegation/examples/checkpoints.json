@@ -1,0 +1,8 @@
+{
+  "kind": "checkpoints",
+  "input": {
+    "components": 20,
+    "maxBlocks": 20,
+    "boundaryCost": 35
+  }
+}

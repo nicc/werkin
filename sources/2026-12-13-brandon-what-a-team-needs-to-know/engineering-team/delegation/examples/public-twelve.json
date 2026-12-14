@@ -1,0 +1,155 @@
+{
+  "kind": "public",
+  "input": {
+    "title": "Twelve independent check owners",
+    "actors": [
+      {
+        "name": "Role C1",
+        "checks": [
+          "C1"
+        ]
+      },
+      {
+        "name": "Role C2",
+        "checks": [
+          "C2"
+        ]
+      },
+      {
+        "name": "Role C3",
+        "checks": [
+          "C3"
+        ]
+      },
+      {
+        "name": "Role C4",
+        "checks": [
+          "C4"
+        ]
+      },
+      {
+        "name": "Role C5",
+        "checks": [
+          "C5"
+        ]
+      },
+      {
+        "name": "Role C6",
+        "checks": [
+          "C6"
+        ]
+      },
+      {
+        "name": "Role C7",
+        "checks": [
+          "C7"
+        ]
+      },
+      {
+        "name": "Role C8",
+        "checks": [
+          "C8"
+        ]
+      },
+      {
+        "name": "Role C9",
+        "checks": [
+          "C9"
+        ]
+      },
+      {
+        "name": "Role C10",
+        "checks": [
+          "C10"
+        ]
+      },
+      {
+        "name": "Role C11",
+        "checks": [
+          "C11"
+        ]
+      },
+      {
+        "name": "Role C12",
+        "checks": [
+          "C12"
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "name": "C1",
+        "checks": [
+          "C1"
+        ]
+      },
+      {
+        "name": "C2",
+        "checks": [
+          "C2"
+        ]
+      },
+      {
+        "name": "C3",
+        "checks": [
+          "C3"
+        ]
+      },
+      {
+        "name": "C4",
+        "checks": [
+          "C4"
+        ]
+      },
+      {
+        "name": "C5",
+        "checks": [
+          "C5"
+        ]
+      },
+      {
+        "name": "C6",
+        "checks": [
+          "C6"
+        ]
+      },
+      {
+        "name": "C7",
+        "checks": [
+          "C7"
+        ]
+      },
+      {
+        "name": "C8",
+        "checks": [
+          "C8"
+        ]
+      },
+      {
+        "name": "C9",
+        "checks": [
+          "C9"
+        ]
+      },
+      {
+        "name": "C10",
+        "checks": [
+          "C10"
+        ]
+      },
+      {
+        "name": "C11",
+        "checks": [
+          "C11"
+        ]
+      },
+      {
+        "name": "C12",
+        "checks": [
+          "C12"
+        ]
+      }
+    ],
+    "rounds": 3
+  }
+}

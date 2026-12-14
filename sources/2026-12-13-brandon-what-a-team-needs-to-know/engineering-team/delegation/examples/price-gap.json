@@ -1,0 +1,108 @@
+{
+  "kind": "frontier",
+  "input": {
+    "work": {
+      "team": {
+        "title": "Three sources for the same release decision",
+        "deadline": 1,
+        "actors": [
+          {
+            "name": "manual",
+            "time": 1,
+            "cost": 1
+          },
+          {
+            "name": "automated",
+            "time": 1,
+            "cost": 1
+          },
+          {
+            "name": "hybrid",
+            "time": 1,
+            "cost": 1
+          },
+          {
+            "name": "publisher",
+            "time": 1,
+            "cost": 1
+          }
+        ],
+        "signals": [
+          "no",
+          "yes"
+        ],
+        "actions": [
+          "hold",
+          "release"
+        ],
+        "scenarios": [
+          {
+            "name": "no",
+            "views": [
+              "no",
+              "no",
+              "no",
+              "no"
+            ],
+            "allow": [
+              [
+                "hold",
+                "hold",
+                "hold",
+                "hold"
+              ]
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "yes",
+            "views": [
+              "yes",
+              "yes",
+              "yes",
+              "no"
+            ],
+            "allow": [
+              [
+                "release",
+                "release",
+                "release",
+                "release"
+              ]
+            ],
+            "frequency": 1
+          }
+        ]
+      },
+      "meters": [
+        {
+          "name": "attention",
+          "peak": true,
+          "charges": [
+            11,
+            0,
+            6,
+            0
+          ],
+          "frequencies": []
+        },
+        {
+          "name": "compute",
+          "peak": true,
+          "charges": [
+            0,
+            11,
+            6,
+            0
+          ],
+          "frequencies": []
+        }
+      ],
+      "caps": [
+        6,
+        6
+      ]
+    },
+    "commonScale": false
+  }
+}

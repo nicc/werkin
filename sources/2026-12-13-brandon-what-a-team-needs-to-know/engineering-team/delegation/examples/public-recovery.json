@@ -1,0 +1,55 @@
+{
+  "kind": "public",
+  "input": {
+    "title": "Illustrative draft recovery review",
+    "actors": [
+      {
+        "name": "Device agent",
+        "checks": [
+          "render",
+          "voiceover",
+          "reopen"
+        ]
+      },
+      {
+        "name": "Storage agent",
+        "checks": [
+          "reopen",
+          "same-draft",
+          "retry"
+        ]
+      },
+      {
+        "name": "API agent",
+        "checks": [
+          "retry",
+          "saved-once"
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "name": "Present recovery",
+        "checks": [
+          "render",
+          "voiceover"
+        ]
+      },
+      {
+        "name": "Read local state",
+        "checks": [
+          "reopen",
+          "same-draft"
+        ]
+      },
+      {
+        "name": "Sync once",
+        "checks": [
+          "retry",
+          "saved-once"
+        ]
+      }
+    ],
+    "rounds": 2
+  }
+}

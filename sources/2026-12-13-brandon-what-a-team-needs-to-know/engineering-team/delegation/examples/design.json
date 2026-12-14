@@ -1,0 +1,207 @@
+{
+  "kind": "design",
+  "input": {
+    "job": {
+      "title": "A shared claim about a synthetic mark",
+      "states": [
+        {
+          "name": "durable",
+          "allow": [
+            true
+          ],
+          "next": [
+            "durable",
+            "durable"
+          ]
+        },
+        {
+          "name": "staged",
+          "allow": [
+            false,
+            true
+          ],
+          "next": [
+            "durable",
+            "absent"
+          ]
+        },
+        {
+          "name": "absent",
+          "allow": [
+            false
+          ],
+          "next": [
+            "absent",
+            "absent"
+          ]
+        }
+      ],
+      "events": [
+        "finish write",
+        "interrupt write"
+      ],
+      "readers": [
+        "live indicator",
+        "recovery helper"
+      ],
+      "sources": [
+        "input",
+        "ledger",
+        "core",
+        "journal",
+        "replay",
+        "audit"
+      ],
+      "artifacts": [
+        {
+          "name": "attempt signal",
+          "fee": 1,
+          "readers": [
+            "live indicator"
+          ],
+          "depends": [
+            "input"
+          ],
+          "values": [
+            "yes",
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "name": "pending ledger",
+          "fee": 2,
+          "readers": [
+            "recovery helper"
+          ],
+          "depends": [
+            "ledger"
+          ],
+          "values": [
+            "yes",
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "name": "durable receipt",
+          "fee": 2,
+          "readers": [
+            "live indicator",
+            "recovery helper"
+          ],
+          "depends": [
+            "core"
+          ],
+          "values": [
+            "yes",
+            "no",
+            "no"
+          ]
+        },
+        {
+          "name": "record journal",
+          "fee": 4,
+          "readers": [
+            "live indicator",
+            "recovery helper"
+          ],
+          "depends": [
+            "journal"
+          ],
+          "values": [
+            "durable",
+            "staged",
+            "absent"
+          ]
+        },
+        {
+          "name": "independent replay",
+          "fee": 6,
+          "readers": [
+            "live indicator",
+            "recovery helper"
+          ],
+          "depends": [
+            "replay"
+          ],
+          "values": [
+            "durable",
+            "staged",
+            "absent"
+          ]
+        },
+        {
+          "name": "journal rendering",
+          "fee": 5,
+          "readers": [
+            "live indicator",
+            "recovery helper"
+          ],
+          "depends": [
+            "journal"
+          ],
+          "values": [
+            "durable",
+            "staged",
+            "absent"
+          ]
+        },
+        {
+          "name": "audit sample",
+          "fee": 11,
+          "readers": [
+            "live indicator",
+            "recovery helper"
+          ],
+          "depends": [
+            "audit"
+          ],
+          "values": [
+            "durable",
+            "staged",
+            "absent"
+          ]
+        }
+      ],
+      "failures": 1,
+      "identified": false,
+      "maxBits": 2,
+      "perBit": 3
+    },
+    "trials": [
+      {
+        "reader": "live indicator",
+        "identified": [],
+        "values": [
+          "yes",
+          "yes",
+          "no",
+          "absent",
+          "staged",
+          "absent",
+          "staged"
+        ],
+        "events": [
+          "finish write"
+        ]
+      },
+      {
+        "reader": "recovery helper",
+        "identified": [],
+        "values": [
+          "yes",
+          "yes",
+          "no",
+          "absent",
+          "staged",
+          "absent",
+          "staged"
+        ],
+        "events": [
+          "interrupt write"
+        ]
+      }
+    ]
+  }
+}

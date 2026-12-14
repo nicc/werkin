@@ -1,0 +1,36 @@
+{
+  "kind": "joint",
+  "input": {
+    "tables": [
+      [
+        2500,
+        2500,
+        2500,
+        2500
+      ],
+      [
+        2500,
+        2500,
+        2500,
+        2500
+      ],
+      [
+        2500,
+        2500,
+        2500,
+        2500
+      ]
+    ],
+    "predicate": [
+      false,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true
+    ],
+    "tolerance": 0
+  }
+}

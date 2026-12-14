@@ -1,0 +1,85 @@
+{
+  "kind": "team",
+  "input": {
+    "title": "Owner alone has authority to release",
+    "deadline": 1,
+    "actors": [
+      {
+        "name": "editor",
+        "time": 1,
+        "cost": 0
+      },
+      {
+        "name": "owner",
+        "time": 3,
+        "cost": 1
+      }
+    ],
+    "signals": [
+      "no",
+      "yes"
+    ],
+    "actions": [
+      "hold",
+      "release"
+    ],
+    "scenarios": [
+      {
+        "name": "ready no · consent no",
+        "views": [
+          "no",
+          "no"
+        ],
+        "allow": [
+          [
+            "hold",
+            "hold"
+          ]
+        ],
+        "frequency": 9
+      },
+      {
+        "name": "ready no · consent yes",
+        "views": [
+          "no",
+          "yes"
+        ],
+        "allow": [
+          [
+            "hold",
+            "hold"
+          ]
+        ],
+        "frequency": 9
+      },
+      {
+        "name": "ready yes · consent no",
+        "views": [
+          "yes",
+          "no"
+        ],
+        "allow": [
+          [
+            "hold",
+            "hold"
+          ]
+        ],
+        "frequency": 1
+      },
+      {
+        "name": "ready yes · consent yes",
+        "views": [
+          "yes",
+          "yes"
+        ],
+        "allow": [
+          [
+            "hold",
+            "release"
+          ]
+        ],
+        "frequency": 1
+      }
+    ]
+  }
+}

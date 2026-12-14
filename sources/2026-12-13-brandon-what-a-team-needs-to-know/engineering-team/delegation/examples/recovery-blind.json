@@ -1,0 +1,101 @@
+{
+  "kind": "portfolio",
+  "input": {
+    "title": "Decision without access to policy",
+    "artifacts": [],
+    "probes": [
+      {
+        "name": "mark survived",
+        "actor": "agent",
+        "time": 1,
+        "cost": 0,
+        "requires": []
+      },
+      {
+        "name": "phrase plays",
+        "actor": "agent",
+        "time": 1,
+        "cost": 0,
+        "requires": []
+      }
+    ],
+    "actions": [
+      "fail",
+      "pass"
+    ],
+    "jobs": [
+      {
+        "name": "Does this recovery keep the promise?",
+        "deadline": 8,
+        "scenarios": [
+          {
+            "name": "lost · lenient",
+            "answers": [
+              false,
+              false
+            ],
+            "allow": [
+              "fail"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "lost · strict",
+            "answers": [
+              false,
+              false
+            ],
+            "allow": [
+              "fail"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "mark only · lenient",
+            "answers": [
+              true,
+              false
+            ],
+            "allow": [
+              "pass"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "mark only · strict",
+            "answers": [
+              true,
+              false
+            ],
+            "allow": [
+              "fail"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "playable · lenient",
+            "answers": [
+              true,
+              true
+            ],
+            "allow": [
+              "pass"
+            ],
+            "frequency": 1
+          },
+          {
+            "name": "playable · strict",
+            "answers": [
+              true,
+              true
+            ],
+            "allow": [
+              "pass"
+            ],
+            "frequency": 1
+          }
+        ]
+      }
+    ]
+  }
+}

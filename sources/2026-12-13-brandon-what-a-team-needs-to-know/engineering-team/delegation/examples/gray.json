@@ -1,0 +1,11 @@
+{
+  "kind": "rolling",
+  "input": {
+    "window": 7,
+    "thresholds": [
+      7,
+      3,
+      2
+    ]
+  }
+}

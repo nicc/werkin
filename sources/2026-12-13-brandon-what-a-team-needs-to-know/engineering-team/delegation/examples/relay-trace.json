@@ -1,0 +1,299 @@
+{
+  "kind": "relay",
+  "input": {
+    "team": {
+      "title": "Next-shift handoff with routing trace",
+      "deadline": 2,
+      "actors": [
+        {
+          "name": "router",
+          "time": 1,
+          "cost": 1
+        },
+        {
+          "name": "editor",
+          "time": 1,
+          "cost": 1
+        },
+        {
+          "name": "runner",
+          "time": 1,
+          "cost": 1
+        },
+        {
+          "name": "publisher",
+          "time": 1,
+          "cost": 1
+        }
+      ],
+      "signals": [
+        "0",
+        "1"
+      ],
+      "actions": [
+        "hold",
+        "go"
+      ],
+      "scenarios": [
+        {
+          "name": "000",
+          "views": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "allow": [
+            [
+              "hold",
+              "hold",
+              "hold",
+              "hold"
+            ]
+          ],
+          "frequency": 1
+        },
+        {
+          "name": "001",
+          "views": [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "allow": [
+            [
+              "hold",
+              "hold",
+              "hold",
+              "hold"
+            ]
+          ],
+          "frequency": 1
+        },
+        {
+          "name": "010",
+          "views": [
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          "allow": [
+            [
+              "go",
+              "go",
+              "go",
+              "go"
+            ]
+          ],
+          "frequency": 1
+        },
+        {
+          "name": "011",
+          "views": [
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          "allow": [
+            [
+              "go",
+              "go",
+              "go",
+              "go"
+            ]
+          ],
+          "frequency": 1
+        },
+        {
+          "name": "100",
+          "views": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "allow": [
+            [
+              "hold",
+              "hold",
+              "hold",
+              "hold"
+            ]
+          ],
+          "frequency": 1
+        },
+        {
+          "name": "101",
+          "views": [
+            "1",
+            "0",
+            "1",
+            "0"
+          ],
+          "allow": [
+            [
+              "go",
+              "go",
+              "go",
+              "go"
+            ]
+          ],
+          "frequency": 1
+        },
+        {
+          "name": "110",
+          "views": [
+            "1",
+            "1",
+            "0",
+            "0"
+          ],
+          "allow": [
+            [
+              "hold",
+              "hold",
+              "hold",
+              "hold"
+            ]
+          ],
+          "frequency": 1
+        },
+        {
+          "name": "111",
+          "views": [
+            "1",
+            "1",
+            "1",
+            "0"
+          ],
+          "allow": [
+            [
+              "go",
+              "go",
+              "go",
+              "go"
+            ]
+          ],
+          "frequency": 1
+        }
+      ]
+    },
+    "resources": [
+      "editor attention",
+      "runner slots"
+    ],
+    "initial": [
+      1,
+      1
+    ],
+    "perMessage": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "start": "triage",
+    "shifts": [
+      {
+        "name": "triage",
+        "cases": [
+          "000",
+          "001",
+          "010",
+          "011",
+          "100",
+          "101",
+          "110",
+          "111"
+        ],
+        "allowance": [
+          1,
+          1
+        ],
+        "next": "cross-check",
+        "channels": [
+          {
+            "name": "verdict",
+            "observations": [
+              "hold",
+              "hold",
+              "go",
+              "go",
+              "hold",
+              "go",
+              "hold",
+              "go"
+            ],
+            "price": [
+              0,
+              0
+            ]
+          },
+          {
+            "name": "route and verdict",
+            "observations": [
+              "editor hold",
+              "editor hold",
+              "editor go",
+              "editor go",
+              "runner hold",
+              "runner go",
+              "runner hold",
+              "runner go"
+            ],
+            "price": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "cross-check",
+        "cases": [
+          "000",
+          "011"
+        ],
+        "allowance": [
+          1,
+          1
+        ],
+        "next": "triage",
+        "channels": [
+          {
+            "name": "constant",
+            "observations": [
+              "none",
+              "none",
+              "none",
+              "none",
+              "none",
+              "none",
+              "none",
+              "none"
+            ],
+            "price": [
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

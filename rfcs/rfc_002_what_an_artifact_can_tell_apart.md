@@ -30,7 +30,7 @@ An **observation** is a function $r : X \to R$. A trace, a screen recording, a d
 This orders observations up to equivalence, and the result is a lattice: the lattice of equivalence relations on $X$. Landauer and Redmond named it the lattice of information. It is the non-probabilistic form of Shannon's, and Hunt, Sands and Stucki set it out in their section 2.
 
 - **Join.** The pair $x \mapsto (A(x), B(x))$. It tells apart whatever either one tells apart.
-- **Meet.** The most informative observation that can be computed from $A$ alone and also from $B$ alone. It is weaker than "what both can tell apart". Two things that $A$ and $B$ each distinguish are still merged in the meet if some third thing looks like the first to $A$ and like the second to $B$.
+- **Meet.** The most informative observation that can be computed from $A$ alone and also from $B$ alone. It is weaker than "what both can tell apart". Two things that $A$ and $B$ each distinguish are still merged in the meet if some third thing looks like the first to $A$ and like the second to $B$. The merging can run through a chain of any length. An answer that two readers must each reach from their own observation, without exchanging anything, has to be a function of the meet ([RFC 003](rfc_003_who_needs_which_distinction.md) section 2).
 - **Incomparable.** Most pairs. A screen recording and a database snapshot each see what the other cannot.
 
 ## 2. What the lattice does not say: cost
@@ -51,7 +51,7 @@ An observation shows. It does not say which differences matter or which behaviou
 
 Code is the same kind of object in a different role. It does not observe executions. It produces them: an implementation determines a set $I \subseteq X$. The implementation satisfies the specification when $I \subseteq S$. Lamport puts it that a specification and a system description are both just formulas, at different levels.
 
-Containment alone is weak in the same way the blank page is in section 5. Code that does nothing satisfies $I \subseteq S$. A specification also has to say that something happens.
+Containment alone is weak in the same way the blank page is in section 5. If the specification only forbids things, code that does nothing satisfies $I \subseteq S$. A specification also has to say that something happens.
 
 | Role | In these terms | Examples |
 |---|---|---|
@@ -90,7 +90,7 @@ Condition 2 implies condition 1. Condition 1 is the half that can be tested with
 
 **Where the test does not apply.** A reading the meaning is abstracted from sits above it, not below. The code, a trace and the running thing all tell apart more than the meaning does, and nothing is wrong. Take $X = \{a, b, c\}$ with $m$ merging $a$ and $b$: the trace that reports every element fails condition 1 by design.
 
-There is a third question, which is not a condition of faithfulness: **does it show enough?** A reading may merge things with different meanings. That is forgetting on purpose, and it is fine when the merged differences do not matter to the computation the reading is for.
+There is a third question, which is not a condition of faithfulness: **does it show enough?** A reading may merge things with different meanings. That is forgetting on purpose, and it is fine when the merged differences do not matter to the computation the reading is for. The exact form, for a reading used to make a decision, is in [RFC 003](rfc_003_who_needs_which_distinction.md) section 1.
 
 ## 6. Comparing two readings
 
@@ -123,11 +123,19 @@ A shared meet is not the right test for overlap either. Two meanings can determi
 - A collection of files in a repository does not form a lattice by being a collection.
 - An abstraction function between two bare sets is not automatically one half of a Galois connection.
 - A detailed artifact does not automatically refine a less detailed one.
+- The meet of two parties' observations is not their common ground ([RFC 003](rfc_003_who_needs_which_distinction.md) section 2).
+- $X$ is treated as the same for every party. What a party already knows is one more observation on it. How a party came to be informed is not part of $X$ here, and the standard accounts of knowledge among several parties say it should be.
 - $X$ is treated as fixed. In a project whose product is still being invented it is not: the thing is partly made through its readings, and a reading can change what is wanted. The account holds at one moment and says nothing about how $X$ moves.
 
-## What acceptance would change
+## What this did for the model
 
-Nothing new in the notes. The plain-language statements are already in [model.md](../notes/model.md). On acceptance this RFC is marked Accepted and stays as the place they point to. If section 6 is accepted, the sentence in drift-is-the-game about comparing readings is rewritten from it and werkin-a1n is closed.
+This RFC is in Discussion, so these say what it would do.
+
+- **Confirmed.** an-artifact-makes-some-computations-cheap: the three questions are separate, and they are linked in one direction (sections 1 to 3).
+- **Confirmed.** drift-is-the-game: a reading derived from the meaning should not show a difference the meaning does not make (section 5).
+- **Limited.** drift-is-the-game: that test applies only to readings derived from the meaning, and passing it is not enough (section 5).
+- **Not used.** The order on observations, with its join and meet (section 1). The table of roles (section 4). Several meanings as a join (section 7).
+- **Not used yet.** Comparing two readings with each other (section 6). If it is taken up, the sentence in drift-is-the-game about comparing readings is rewritten from it and werkin-a1n is closed.
 
 ## Open questions
 
@@ -138,6 +146,7 @@ Nothing new in the notes. The plain-language statements are already in [model.md
 
 ## References
 
+- Brandon Kase, a reply to an early version of the model (2026), kept in [sources](../sources/2026-12-12-brandon-representation-as-a-computational-tool.md). The starting point of this RFC: the lattice of information as the fitting structure, and the separation of information, cost and specification.
 - Shannon, "The lattice theory of information" (1953).
 - Landauer and Redmond, "A lattice of information" (1993). Cited through Hunt, Sands and Stucki; not read.
 - Hunt, Sands and Stucki, "Reconciling Shannon and Scott with a Lattice of Computable Information", POPL 2023, arXiv 2211.10099.

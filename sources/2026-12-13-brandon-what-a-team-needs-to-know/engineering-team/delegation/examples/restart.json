@@ -1,0 +1,106 @@
+{
+  "kind": "dynamic",
+  "input": {
+    "title": "Recovery with only restart and archive",
+    "states": [
+      {
+        "name": "boot fails",
+        "allow": [
+          "lost"
+        ],
+        "edges": [
+          {
+            "move": "restart",
+            "no": [
+              "negative"
+            ],
+            "yes": []
+          }
+        ]
+      },
+      {
+        "name": "boot succeeds without audio",
+        "allow": [
+          "lost"
+        ],
+        "edges": [
+          {
+            "move": "restart",
+            "no": [],
+            "yes": [
+              "negative"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "boot succeeds with audio",
+        "allow": [
+          "intact"
+        ],
+        "edges": [
+          {
+            "move": "restart",
+            "no": [],
+            "yes": [
+              "positive"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "negative",
+        "allow": [
+          "lost"
+        ],
+        "edges": [
+          {
+            "move": "restore from archive",
+            "no": [
+              "negative"
+            ],
+            "yes": []
+          }
+        ]
+      },
+      {
+        "name": "positive",
+        "allow": [
+          "intact"
+        ],
+        "edges": [
+          {
+            "move": "restore from archive",
+            "no": [],
+            "yes": [
+              "positive"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial": [
+      "boot fails",
+      "boot succeeds without audio",
+      "boot succeeds with audio"
+    ],
+    "moves": [
+      {
+        "name": "restart",
+        "actor": "agent",
+        "time": 1
+      },
+      {
+        "name": "restore from archive",
+        "actor": "operator",
+        "time": 99
+      }
+    ],
+    "actions": [
+      "lost",
+      "intact"
+    ],
+    "deadline": 2,
+    "includeController": false
+  }
+}
