@@ -30,7 +30,7 @@ Terms as we use them in this project. Alphabetical. A new term is added here in 
 
 **checking strategy** — a project's answers to three questions: how the meaning is found, how a machine checks readings against it, and how a person checks it against what they want. Part of the first conversation in a project, because it shapes what is built. See [model.md](notes/model.md#the-first-conversation).
 
-**common ground** — what the parties each take to be shared. A shared artifact is the basis for it, not the common ground itself: reading the same text is not understanding the same thing. The notion is Stalnaker's; the account of how it is built up is Clark's.
+**common ground** — what the parties each take to be shared. A shared artifact is the basis for it, not the common ground itself: reading the same text is not understanding the same thing. It is local to the parties who share an artifact: nothing has to be common to everyone on a project. The notion is Stalnaker's; the account of how it is built up is Clark's.
 
 **computation** — any operation a party performs on an artifact: checking, perceiving, feeling whether something is right, searching, executing, inferring. An artifact makes some computations cheap and others expensive, for a reader who has learned to use it, and parties differ in which they do cheaply. See [model.md](notes/model.md#an-artifact-makes-some-computations-cheap).
 

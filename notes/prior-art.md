@@ -9,7 +9,7 @@ What each reference behind [the model](model.md) says, how the model uses it, an
 | [the intent](model.md#the-intent) | Hutchins; Hollan, Hutchins and Kirsh; Kirsh and Maglio; Kase | The studies are of settled work among people who persist. Here one party forgets, and what is wanted is still being found. |
 | [a-sign-not-the-thing](model.md#a-sign-not-the-thing) | Bergson; Korzybski | Bergson counts what a sign leaves out as loss. Here it is also the value. |
 | [an-artifact-makes-some-computations-cheap](model.md#an-artifact-makes-some-computations-cheap) | Simon; Larkin and Simon; Shannon; Kase | Computation is wider than theirs: feeling and reframing are included. |
-| [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony) | Clark; Star and Griesemer; Galison | All are about people who persist. A party that forgets is this model's case. |
+| [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony) | Clark; Star and Griesemer; Galison; Kase | All are about people who persist. A party that forgets is this model's case. |
 | [meaning-and-readings](model.md#meaning-and-readings) | Elliott; Lamport; Jackson | Elliott requires mathematics. A meaning in prose is this model's extension. |
 | [few-meanings-or-many](model.md#few-meanings-or-many) | Evans; the ViewPoints papers | They divide by team or owner. Here the division is by question. |
 | [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down) | Naur, as the opposing case; Clark and Brennan | Naur says the theory cannot be written. Here writing narrows the rebuilds. |
@@ -111,6 +111,16 @@ The entries under [Distributed cognition](#distributed-cognition) were read the 
 **Departs.** It is a reply written with an AI model, not a paper, and it argues from one product. The model uses general examples in place of that product's. It puts the choice of representation at the centre. The model keeps shared meaning between parties who forget as its subject, and takes the three questions as one idea among several.
 
 **Read.** Full. Kept in [sources](../sources/2026-12-12-brandon-representation-as-a-computational-tool.md) as received.
+
+### Brandon Kase, a second reply, on who reads which artifact (2026)
+
+**Says.** No party needs to understand every artifact. Artifacts have audiences, and many will never be read by a person: source code and specifications can become intermediate forms, as a compiler's already are. Common ground is local to the parties who cooperate, and need not carry across a chain of them. Who an artifact is for, who wrote it, what it settles, who answers for it and how it is checked can each vary separately. The danger is that an agent adds meaning while working a requirement out in detail, so a system can be consistent throughout and still not be what was wanted. What has to reach a person is enough to exercise the judgment that remains theirs, including decisions made on the way. A reading that no person sees can still be worth making. The reply proposes taking the whole arrangement of people, agents, tools and representations as what does the thinking, and points to Hutchins. A note sent with it adds that a jig can draw out intent "by exposing situations that distinguish competing interpretations of that intent".
+
+**Used for.** [The intent](model.md#the-intent): this is where taking engineering as distributed cognition, and reading Hutchins, were first proposed. [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): common ground is local. [meaning-and-readings](model.md#meaning-and-readings): the role of meaning does not depend on who reads the artifact. [finding-and-using-meaning](model.md#finding-and-using-meaning): a reading that separates interpretations. [choosing-the-reading](model.md#choosing-the-reading): a reading is made for whoever has to answer the question, and that is not always a person.
+
+**Departs.** The reply compares artifacts nobody reads to a compiler's intermediate forms. A compiler's translation preserves meaning, and the reply itself says an agent's does not. So the model treats what the reply calls a danger as the condition for the rest. The reply lists five separate properties of an artifact, and the model takes one distinction from the list: who reads an artifact is separate from what it settles. The reply asks for costs to be weighed across people and machines together, and the model offers no way to weigh them. The model takes no position on how much of a project a person should read. How what an agent adds reaches the person is open (werkin-8xi).
+
+**Read.** Full. Kept in [sources](../sources/2026-12-12-brandon-who-reads-which-artifact.md), with the project's name and the message times removed.
 
 ## Information and refinement
 
