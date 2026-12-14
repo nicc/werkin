@@ -14,7 +14,7 @@ It has two intended outputs, both derived from the knowledge held here and neith
 | The model: an intent and a set of ideas | [notes/model.md](notes/model.md) |
 | What each reference says, how it was read, and where the model departs from it | [notes/prior-art.md](notes/prior-art.md) |
 | Practices from Nic's other projects, each a rule or a candidate, with sources | [notes/practices.md](notes/practices.md) |
-| A contained discussion that is not settled yet, or the exact version of something the notes say plainly | [rfcs/](rfcs/README.md) |
+| The wider material the model is drawn from: discussions not settled yet, exact accounts, formal checks | [rfcs/](rfcs/README.md) |
 | What the two outputs are meant to be like, and what follows | [notes/outputs.md](notes/outputs.md) |
 | Terms | [GLOSSARY.md](GLOSSARY.md) |
 | Unedited source material | [sources/](sources/) |
@@ -32,7 +32,8 @@ It has two intended outputs, both derived from the knowledge held here and neith
 - **No structure ahead of content.** Plain Markdown with slug headings and links. No schema, graph or tooling until a shape repeats and a use asks for it.
 - **Open questions go in bd**, not in TODO lists or a questions file. Notes cite the issue id.
 - **A discussion that needs its own scope gets an RFC.** It stays in `rfcs/` until Nic accepts it, and only then changes the notes. Don't spread an unsettled discussion across the other files.
-- **No spherical cows in a vacuum.** An idea earns its place only when it changes what someone does. True and interesting is not enough. This holds for the model, the practices and the RFCs. Prior art follows from it: it holds the references the model relies on, not everything that was read. A reference only an RFC uses goes in that RFC's own list.
+- **No spherical cows in a vacuum.** An idea earns its place in the model or the practices only when it changes what someone does. True and interesting is not enough. Prior art follows from it: it holds the references the model relies on, not everything that was read. A reference only an RFC uses goes in that RFC's own list.
+- **The model is crafted, and the RFCs support it.** The RFCs are the wider material the model is drawn from: explorations, exact accounts and formal checks. They may go further than the model and hold things it never uses. The model is not built out of them. An idea moves from an RFC into the model only through Nic's review, which stands in for use, and it is written in the model's own plain words, not carried over. The model can be read without the RFCs. Each RFC ends by saying what it did for the model ([rfcs/README.md](rfcs/README.md)).
 - **Plain register.** No hype. Say what a thing is.
 - **Comprehensible before brief.** There is no word budget. Density is good; terseness that makes a reader stop is not. Prefer the plain phrase ("while it is being found", not "meanwhile"). Say how each sentence follows from the one before, and check that a "so" really follows. Use examples anyone would recognise, not ones that need a particular project explained. Where a question is answered with examples, say that they are examples.
 - **Commit after each round of Nic's feedback has been applied.** The notes are rewritten in place, so this is the only history. The remote is `github.com/nicc/werkin` and it is public. Anything beyond a small fix goes on a branch with a pull request; don't push to `main` unasked. Nothing from a third party's private work goes in by name.
