@@ -98,11 +98,11 @@ A *ceremony* is how an artifact moves between contexts, and how each side gets e
 
 A meaning answers the third question above, "does it say what matters?". It says what the thing is, which differences matter and what should happen. It is the simplest statement that does this, it says what the thing does without saying how it is built, and when two readings disagree it settles which is wrong. A reading is any other artifact: a labelled diagram, a spec, a test, a prototype, the code.
 
-Readings relate to the meaning in one of two ways. Some are derived from it and show part of it: a diagram, a table of cases, a panel of controls. Others are the thing the meaning describes, or records of that thing, and they carry more detail than the meaning does: the code, a trace, the running program. The difference matters when checking for drift ([drift-is-the-game](#drift-is-the-game)).
+Readings relate to the meaning in one of two ways. Some are derived from it and show part of it: a diagram, a table of cases, a panel of controls. Others are the thing the meaning describes, or records of that thing, and they carry more detail than the meaning does: the code, a trace, the running program. The difference matters when checking for drift ([drift-is-the-game](#drift-is-the-game)). A reading can also be derived from the meaning and say more than it does, as a specification worked out from a requirement does. What it adds is taken up in [elaboration-adds-meaning](#elaboration-adds-meaning).
 
-The idea comes from Conal Elliott's denotational design, as used in generative-morphology (its RFC 001 and principle 7). In Elliott's method the meaning has to be a mathematical object. Whether two values are the same is defined through it, and laws follow from it. This model uses the word more widely than he does. It also calls a list of invariants or a paragraph of prose a meaning, when that statement plays the same role in a project.
+The idea comes from Conal Elliott's denotational design. In his method the meaning has to be a mathematical object. Whether two values are the same is defined through it, and laws follow from it. This model uses the word more widely than he does. It also calls a list of invariants or a paragraph of prose a meaning, when that statement plays the same role in a project.
 
-**Being a meaning is a role, and the role is held only while it is used.** Projects assign it in plain words: "specs are canonical"; "where the two disagree, the RFC is right and this file is stale". But assigning it is not enough. A document called the specification that nobody consults when two things disagree is not the meaning. Whatever they do consult is. The role also does not depend on who reads the artifact. A detailed specification that only agents read can be the meaning for the part of the system it describes. How the person stays able to judge a meaning they do not read is the subject of [elaboration-adds-meaning](#elaboration-adds-meaning).
+**Being a meaning is a role, and the role is held only while it is used.** Projects assign it in plain words: "specs are canonical"; "where the two disagree, the RFC is right and this file is stale". But assigning it is not enough. A document called the specification that nobody consults when two things disagree is not the meaning. Whatever they do consult is. The role also does not depend on who reads the artifact. A detailed specification that only agents read can be the meaning for the part of the system it describes.
 
 **How much a meaning can do depends on how precisely it is stated.**
 
@@ -149,7 +149,7 @@ The loop goes like this. Make a reading, with some expectation of what it will s
 
 A reading can also change what is wanted, not only reveal it. The thing is partly made through its readings, so "found" is partly "invented". That raises a question: if what is wanted moves, what is the change judged against? The answer is that what a person values changes far more slowly than what they want from one piece of work. The slower thing is what lets them judge the faster one.
 
-At any moment a project holds meaning in three states: written down and computed from, being found through readings, and not yet noticed. Working with agents means moving between these many times an hour. generative-morphology's principle "Meaning before representation" applies to the part that is already written down. It is not a rule about the order of a whole project.
+At any moment a project holds meaning in three states: written down and computed from, being found through readings, and not yet noticed. Working with agents means moving between these many times an hour. The practice of stating the meaning before choosing a representation ([meaning-before-representation](practices.md#meaning-before-representation)) applies to the part that is already written down. It is not a rule about the order of a whole project.
 
 ### elaboration-adds-meaning
 
@@ -163,7 +163,7 @@ The result can agree with itself all the way down. The specification follows fro
 
 This is not new. A developer working from a ticket does the same, and the questions they bring back are the additions being put up for agreement as they arise. Two things make it sharper with an agent. An agent can finish a whole elaboration without stopping, so far more is added between one look and the next. And where agents hand work to each other, every step is another elaboration, so what was added piles up along the chain ([contexts-artifact-ceremony](#contexts-artifact-ceremony)).
 
-It differs from drift in one way that matters. Drift happens over time and has to be noticed afterwards. Elaboration happens at a known moment: each time a short statement becomes a longer one. So that is when to look.
+It is not the same as drift, which is artifacts moving apart over time ([drift-is-the-game](#drift-is-the-game)). Drift has to be noticed afterwards. Elaboration happens at a known moment: each time a short statement becomes a longer one. So that is when to look.
 
 Four things follow from this.
 
@@ -185,16 +185,25 @@ Drift has two directions, and each is noticed by a different party.
 - **Intent against meaning.** Does the meaning still say what is wanted? Only a person can tell, through readings made for perception: a chart, a prototype, a jig, the running program.
 - **Meaning against readings.** Does each reading say what the meaning says? Machines check this where the form of the reading allows: types, static analysis, property tests.
 
-What follows:
+Either side can be wrong. The meaning settles a disagreement between two readings. It does not settle a disagreement between itself and what is wanted. When a reading shows that the meaning is out of date, the meaning is changed on purpose and the readings then follow it again. A reading never overrules the meaning silently.
 
-- **Either side can be wrong.** The meaning settles a disagreement between two readings. It does not settle a disagreement between itself and what is wanted. When a reading shows that the meaning is out of date, the meaning is changed on purpose and the readings then follow it again. A reading never overrules the meaning silently.
+Three things follow for checking.
+
+**A test for a reading derived from the meaning.**
+
 - **A reading should not show a difference the meaning does not make.** Suppose the meaning says two baskets holding the same items are the same basket, and a summary page shows them differently because it lists items in the order they were added. Either the page has drifted, or the order matters and the meaning should say so. Both are worth finding out. This matters most for a reading that a person judges by feel: if it can show something the meaning does not decide, what they feel about it tells them nothing about the meaning.
 - **That test has two limits.** It applies only to readings derived from the meaning. The code and a trace always carry more detail than the meaning does, and that is not drift. And passing it is not enough on its own, since a blank page shows no differences at all. How to compare two readings with each other is open (werkin-a1n).
+
+**What a check costs, and what prompts it.**
+
 - **The cost of a check belongs to the meaning and the reading together.** The meaning says what there is to check, and the form of the reading sets what checking costs. So choosing a form for a reading is partly choosing how cheaply it can be checked. generative-morphology keeps its structures as plain data because data "can be compared, generated by fast-check, and shown in an inspector".
 - **A check needs a trigger as well as a low cost.** Machine checks last because something runs them on every change. A person's check lapses unless something puts it in front of them, in a place where they already work.
+
+**What makes a check count as evidence.**
+
 - **A check written from the thing it checks agrees with it by construction.** Behaviour-driven development is the cautionary case. Its scenarios were meant to record a conversation held before the code was written. Many teams kept the scenarios, dropped the conversation and wrote the scenarios after the code. An agent that writes the meaning, the code and the tests in one turn does the same thing. When they agree, that is one author agreeing with itself. Such a check is still worth having for one thing: it shows when behaviour changes from one version to the next. It says nothing about whether the behaviour is what the meaning says.
-- **Independence can come from the person looking.** This is the way out of the previous point. A chart generated from the code agrees with the code, but the person looking at it brings their own expectation, and the chart can contradict that.
 - **Readings that share a source of error count once.** Ten checks built on one wrong definition of success are one check. Two readings from separate sources that agree are evidence. When they disagree, they do not say which of them is wrong. That takes a third reading, or the meaning.
+- **Independence can come from the person looking.** This is the way out when everything was made from one source. A chart generated from the code agrees with the code, but the person looking at it brings their own expectation, and the chart can contradict that.
 - **The chain of checks stops somewhere.** A check is itself a reading that could be wrong, so it could be checked too. This stops in one of three places: at a reference reading shaped so much like the meaning that checking it is trivial, at agreement between readings made by separate routes, or at a person looking.
 
 ## What agents change

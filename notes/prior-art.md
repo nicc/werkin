@@ -16,6 +16,7 @@ What each reference behind [the model](model.md) says, how the model uses it, an
 | [elaboration-adds-meaning](model.md#elaboration-adds-meaning) | Kase; Abadi and Lamport, as the contrasting case | The reply asks for the consequential additions to be shown. Here the one who added them cannot be relied on to say which those are. |
 | [drift-is-the-game](model.md#drift-is-the-game) | Elliott; Adzic and the BDD accounts; Ford, Parsons and Kua; Kase | Lenses prevent drift by construction. The model chooses noticing. |
 | [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down) | Naur, as the opposing case; Clark and Brennan | Naur says the theory cannot be written. Here writing narrows the rebuilds. |
+| [choosing-the-reading](model.md#choosing-the-reading) | Kase | The reply says the lasting investment is the ability to produce a representation again. Here that is paired with choosing which reading to make, and for which party. |
 
 ## How these were read
 
