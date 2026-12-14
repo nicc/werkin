@@ -10,20 +10,33 @@ Between people who stayed on the same work, much of the thinking could stay in h
 
 The person is still the one who knows what is wanted. So the work is to write down enough that an agent's understanding lands close each time, and to make a misfit cheap for the person to catch.
 
-The model is a set of ideas describing what is going on at any moment in that work, not a procedure. There are ten, and each has one line here:
+The model is a set of ideas describing what is going on at any moment in that work, not a procedure. There are ten, in four groups, and each has one line here.
+
+**What an artifact is**
 
 1. An artifact is a sign for the thing, never the thing.
 2. An artifact makes some computations cheap, for a reader who has learned to use it.
+
+**How parties work through artifacts**
+
 3. Parties differ in what they compute cheaply, so they work through artifacts they share.
 4. Some shared artifacts are given the role of meaning: they say what the thing is and settle disagreements. The rest are readings.
 5. A project can have more than one meaning, and how many is a trade-off.
-6. A written meaning is not yet a shared one. A reading shown back is the evidence that it was understood.
-7. Meaning is found by computing on readings, and once written down it lets more be computed.
-8. Whoever works a meaning out in detail adds to it, and nobody has agreed to what was added.
-9. All of it drifts, and noticing drift is one more computation.
+
+**How meaning is made and kept**
+
+6. Meaning is found by computing on readings, and once written down it lets more be computed.
+7. Whoever works a meaning out in detail adds to it, and nobody has agreed to what was added.
+8. All of it drifts, and noticing drift is one more computation.
+
+**What agents change**
+
+9. With agents the meaning has to be written down. Writing it down does not yet share it: a reading shown back is the evidence that it was understood.
 10. With an agent, making a reading is cheap. So the skill is choosing which reading to make, and what lasts is the ability to make it again.
 
-## The ideas
+## What an artifact is
+
+Two ideas about a single artifact: what it stands for, and what it is good for.
 
 ### a-sign-not-the-thing
 
@@ -58,6 +71,10 @@ Three questions can be asked of any artifact.
 | Does it say what matters? | Showing more does not say which differences matter or what should happen. That has to be stated. |
 
 The three answers are separate: knowing one does not give the others. A full execution trace tells apart more than a statechart does, and it is far worse for finding a dead end. They are linked in one direction, though. An artifact cannot make cheap what it cannot tell apart at all. And leaving things out, which reduces what it can tell apart, is the usual way to make a search cheap.
+
+## How parties work through artifacts
+
+Three ideas about artifacts shared between parties: why they are shared, which of them settle disagreements, and how many of those a project should have.
 
 ### contexts-artifact-ceremony
 
@@ -114,19 +131,9 @@ What keeps several workable:
 
 The nearest existing practices are domain-driven design's context map and the ViewPoints work on living with inconsistency. Both rely on people who remember, and who restore consistency by talking to each other. Here the written statements of authority and the index have to do that job.
 
-### the-meaning-has-to-be-written-down
+## How meaning is made and kept
 
-**With agents the meaning has to be written down. Writing it down does not yet share it.**
-
-Between people the meaning could stay in heads, for as long as the same people stayed. Naur described this arrangement and how it fails. The theory of a program lives in the people who built it, and in his cases newcomers who were handed full documentation still got it wrong. He concluded that the theory cannot be written down. This model accepts his description and not his conclusion, because with agents there is no alternative. An agent is that newcomer in every session, so whatever can be written has to be.
-
-Writing a meaning down does not transfer an understanding. Nobody receives an understanding from a text. Each reader builds their own from it. What a more precise text does is make those understandings come out closer together, whether they belong to different readers or to one agent in different sessions. That is the whole of what writing achieves, and it is enough to be worth doing.
-
-A written meaning also does not carry everything. It says what the thing is. It does not say why each part of the code is as it is. Where that remainder is kept is open (werkin-gus).
-
-A written meaning is not yet a shared one. It is shared when there is evidence that it was understood. The evidence is a reading derived from it and shown back, which the person can accept or reject. Between people that evidence came cheaply, as a by-product of working side by side. With an agent it has to be asked for. What form the asking should take, and how often, is open (werkin-ynj).
-
-Writing it down is also not the same as knowing it first. A meaning is still found gradually ([finding-and-using-meaning](#finding-and-using-meaning)). What changes is that it cannot stay unwritten while it is being found. Each piece is written down when it is found, rough and provisional if need be, and revised as the understanding moves.
+Three ideas about meaning over time: how it is found, how it grows when it is worked out in detail, and how it comes apart from the thing.
 
 ### finding-and-using-meaning
 
@@ -189,6 +196,24 @@ What follows:
 - **Independence can come from the person looking.** This is the way out of the previous point. A chart generated from the code agrees with the code, but the person looking at it brings their own expectation, and the chart can contradict that.
 - **Readings that share a source of error count once.** Ten checks built on one wrong definition of success are one check. Two readings from separate sources that agree are evidence. When they disagree, they do not say which of them is wrong. That takes a third reading, or the meaning.
 - **The chain of checks stops somewhere.** A check is itself a reading that could be wrong, so it could be checked too. This stops in one of three places: at a reference reading shaped so much like the meaning that checking it is trivial, at agreement between readings made by separate routes, or at a person looking.
+
+## What agents change
+
+Two ideas about what is different with an agent. An agent starts each session with only what is written, and it makes a reading in a turn.
+
+### the-meaning-has-to-be-written-down
+
+**With agents the meaning has to be written down. Writing it down does not yet share it.**
+
+Between people the meaning could stay in heads, for as long as the same people stayed. Naur described this arrangement and how it fails. The theory of a program lives in the people who built it, and in his cases newcomers who were handed full documentation still got it wrong. He concluded that the theory cannot be written down. This model accepts his description and not his conclusion, because with agents there is no alternative. An agent is that newcomer in every session, so whatever can be written has to be.
+
+Writing a meaning down does not transfer an understanding. Nobody receives an understanding from a text. Each reader builds their own from it. What a more precise text does is make those understandings come out closer together, whether they belong to different readers or to one agent in different sessions. That is the whole of what writing achieves, and it is enough to be worth doing.
+
+A written meaning also does not carry everything. It says what the thing is. It does not say why each part of the code is as it is. Where that remainder is kept is open (werkin-gus).
+
+A written meaning is not yet a shared one. It is shared when there is evidence that it was understood. The evidence is a reading derived from it and shown back, which the person can accept or reject. Between people that evidence came cheaply, as a by-product of working side by side. With an agent it has to be asked for. What form the asking should take, and how often, is open (werkin-ynj).
+
+Writing it down is also not the same as knowing it first. A meaning is still found gradually ([finding-and-using-meaning](#finding-and-using-meaning)). What changes is that it cannot stay unwritten while it is being found. Each piece is written down when it is found, rough and provisional if need be, and revised as the understanding moves.
 
 ### choosing-the-reading
 

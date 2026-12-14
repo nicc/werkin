@@ -17,13 +17,17 @@ The first is not built. The second exists as a file of notes, extracted from fou
 
 **Engineering is distributed cognition.** The thinking in a project is not done in one head. It is spread across people, agents and the artifacts between them, and that includes working out what is wanted as well as building it.
 
-The model follows that through in ten ideas.
+The model follows that through in ten ideas, in four groups.
 
-An artifact is [a sign for the thing and never the thing](notes/model.md#a-sign-not-the-thing), so completeness is not its aim. What an artifact does is [make some computations cheap](notes/model.md#an-artifact-makes-some-computations-cheap) for a reader who has learned to use it. Parties differ in what they compute cheaply, and that is why [they work through artifacts they share](notes/model.md#contexts-artifact-ceremony).
+**What an artifact is.** An artifact is [a sign for the thing and never the thing](notes/model.md#a-sign-not-the-thing), so completeness is not its aim. What it does is [make some computations cheap](notes/model.md#an-artifact-makes-some-computations-cheap) for a reader who has learned to use it.
 
-Some shared artifacts are given the role of [meaning](notes/model.md#meaning-and-readings): they say what the thing is and settle disagreements. The rest are readings. A project can have [more than one meaning](notes/model.md#few-meanings-or-many), and how many is a trade-off. [Writing a meaning down](notes/model.md#the-meaning-has-to-be-written-down) does not yet share it. A reading shown back is the evidence that it was understood. Meaning is [found by computing on readings](notes/model.md#finding-and-using-meaning), and once written down it lets more be computed. Whoever [works a meaning out in detail](notes/model.md#elaboration-adds-meaning) adds to it, and nobody has agreed to what was added. And [all of it drifts](notes/model.md#drift-is-the-game), so noticing drift cheaply is part of the work.
+**How parties work through artifacts.** Parties differ in what they compute cheaply, and that is why [they work through artifacts they share](notes/model.md#contexts-artifact-ceremony). Some of those artifacts are given the role of [meaning](notes/model.md#meaning-and-readings): they say what the thing is and settle disagreements. The rest are readings. A project can have [more than one meaning](notes/model.md#few-meanings-or-many), and how many is a trade-off.
 
-With an agent, [making a reading is cheap](notes/model.md#choosing-the-reading). So the skill is choosing which reading to make, and what lasts is the ability to make it again. Agents also change how much can stay in heads. An agent starts each session with only what is written, and it produces faster than a person can read. So more has to be decided on purpose: which differences have to be kept, who needs to be able to see them and when, and what can safely be forgotten.
+**How meaning is made and kept.** Meaning is [found by computing on readings](notes/model.md#finding-and-using-meaning), and once written down it lets more be computed. Whoever [works a meaning out in detail](notes/model.md#elaboration-adds-meaning) adds to it, and nobody has agreed to what was added. And [all of it drifts](notes/model.md#drift-is-the-game), so noticing drift cheaply is part of the work.
+
+**What agents change.** An agent starts each session with only what is written, so [the meaning has to be written down](notes/model.md#the-meaning-has-to-be-written-down). Writing it down does not yet share it: a reading shown back is the evidence that it was understood. An agent also makes a reading cheaply. So the skill is [choosing which reading to make](notes/model.md#choosing-the-reading), and what lasts is the ability to make it again.
+
+Both changes mean more has to be decided on purpose: which differences have to be kept, who needs to be able to see them and when, and what can safely be forgotten.
 
 The model itself is [notes/model.md](notes/model.md). It is a set of ideas describing what is going on at any moment in the work, not a procedure.
 
