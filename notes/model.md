@@ -20,7 +20,7 @@ The model is a set of ideas describing what is going on at any moment in that wo
 6. A written meaning is not yet a shared one. A reading shown back is the evidence that it was understood.
 7. Meaning is found by computing on readings, and once written down it lets more be computed.
 8. All of it drifts, and noticing drift is one more computation.
-9. With an agent the parts are the same as between people. What changes is who pays.
+9. With an agent, making a reading is cheap. So the skill is choosing which reading to make, and what lasts is the ability to make it again.
 
 ## The ideas
 
@@ -165,17 +165,16 @@ What follows:
 
 ### agents-change-the-ceremony
 
-**With an agent the parts are the same as between people. What changes is who pays.**
+**With an agent, making a reading is cheap. So the skill is choosing which reading to make, and what lasts is the ability to make it again.**
 
-Between people, the mindsets a problem needs (design, review, specialist views) are split across heads. So the work is arranged in a sequence, and someone orchestrates the sequence. An agent holds more of those mindsets at once, so less of the work has to be arranged that way. Reviews and specialist passes still happen, mostly inside the agent's turn.
+Between people a reading was costly. Someone had to draw the diagram, keep the specification current and remember what went stale when the code changed. So few readings were made, and the ones that were made were kept. An agent makes one in a turn. A reading can now be made for the question being asked at this moment, for whoever has to answer it, looked at for thirty seconds and thrown away. Two things follow.
 
-Producing is now close to free, and that saving is on the agent's side. Reading and understanding are not free, and that cost is on the person's side, where there is now more to read. The person's attention is what the arrangement runs on. It is also where a check gets skipped.
+- **Choosing the reading is the skill.** Making it is no longer the hard part. The hard part is seeing which reading would make the present question easy, and for which party: a chart for the person who has to judge, a table of cases for the agent that has to build, a small model for the checker that has to search. This is the same choice as in [an-artifact-makes-some-computations-cheap](#an-artifact-makes-some-computations-cheap), made many times a day where it used to be made a few times a project.
+- **What lasts is the ability to make a reading again**, not the reading itself: stable ids that let readings refer to the same things, deterministic replay, structured data, reusable generators, recorded examples. Each of these makes the next reading cheaper to make. Whether to keep a particular artifact then depends on how stable the knowledge in it is and what it would cost to recover, not on its medium. A spec can hold yesterday's misunderstanding as firmly as code can.
 
-Because producing is cheap, a reading can be made for the question being asked now, looked at for thirty seconds and thrown away. Three things follow.
+The parts are otherwise the same as between people, arranged differently. Between people, the mindsets a problem needs (design, review, specialist views) are split across heads. So the work is arranged in a sequence, and someone orchestrates the sequence. An agent holds more of those mindsets at once, so less of the work has to be arranged that way. Reviews and specialist passes still happen, mostly inside the agent's turn.
 
-- **The durable investment is often the ability to produce a reading again**, not the reading itself: stable ids that let readings refer to the same things, deterministic replay, structured data, reusable generators, recorded examples.
-- **Whether to keep an artifact depends on how stable the knowledge in it is** and what it would cost to recover, not on its medium. A spec can hold yesterday's misunderstanding as firmly as code can.
-- **Choosing the reading is now the skill, because making it is cheap.** The measure for the choice is the person's attention. A reading is worth making when it saves the person more attention than it costs them to read.
+The person's part does not get cheaper. Reading and understanding still take a person's attention, and there is now more to read. The person's attention is what the arrangement runs on. It is also where a check gets skipped.
 
 Two parts of this are not worked out.
 
