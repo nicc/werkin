@@ -20,7 +20,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** A glossary of terms "as we use them in this project", not their full breadth. Restate loose terms in glossary language, ask when a term is ambiguous, propose a definition before using a new one. Words from the domain keep their domain sense ("a node is where leaves attach, not a tree-data-structure node"). Close ideas get a "words to keep apart" note, reworked together when a real collision turns up, not one at a time.
 **Seen in.** GM `GLOSSARY.md`, `CLAUDE.md` (Use the glossary); SYN `GLOSSARY.md` plus a per-lens glossary; MPC `GLOSSARY.md`.
-**Serves.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): the cheapest shared artifact.
+**Serves.** [parties-meet-in-artifacts](model.md#parties-meet-in-artifacts): the cheapest shared artifact.
 **Cue.** The same word is used a second time in a slightly different sense; a domain word is about to become an identifier.
 **Varies.** Which domain's sense wins (botanical, musical). SYN splits project terms from visual-element terms.
 
@@ -76,7 +76,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** Before designing a control or behaviour, describe what the person does and perceives, in order. If that cannot be written, the intent is not known yet: ask. RFC summaries start with what someone using the work will notice; commit messages lead with the product change.
 **Seen in.** MPC `CLAUDE.md` (ground rule), `rfcs/README.md` (The player's experience); GM `rfcs/README.md` (Summary); SYN `CLAUDE.md` (commit messages); the owner's user-level agent instructions.
-**Serves.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): speak in intent, read in implementation.
+**Serves.** [parties-meet-in-artifacts](model.md#parties-meet-in-artifacts): speak in intent, read in implementation.
 **Cue.** Experience, feel or flow language, especially repeated.
 
 ### meaning-before-representation
@@ -163,7 +163,7 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 
 **Rule.** A change is reviewed by a separate agent that has the work and a written description of it, and not the conversation that produced it. The description therefore carries what the conversation decided: intent, behaviour changes, pertinent principles and specs, decisions and deliberate exceptions. The review is advisory. Its observations are evidence and its interpretations are claims to check. Stop when a round raises nothing worth acting on, or after three. Never drop a finding silently. If the review is noisy, edit its brief.
 **Seen in.** GM and SYN `CLAUDE.md` (Finishing work), `.github/pr-review.md`, `.github/pull_request_template.md`; SYN bd memory `analyst-findings-filter`; MPC, conditional on a remote.
-**Serves.** [contexts-artifact-ceremony](model.md#contexts-artifact-ceremony): a review ceremony rebuilt for an agent, with the description as the artifact between two contexts.
+**Serves.** [parties-meet-in-artifacts](model.md#parties-meet-in-artifacts): a review ceremony rebuilt for an agent, with the description as the artifact between two contexts.
 **Cue.** A change is about to be called done.
 **Varies.** Where it runs. In GM and SYN it is a GitHub Action on a pull request, which needs a remote, a protected branch and a token. It need not be tied to a repo host: running it locally as a workflow is a candidate, not yet tried. The rule above does not depend on which.
 

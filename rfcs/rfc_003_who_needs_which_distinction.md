@@ -6,7 +6,7 @@ Date: 2026-12-13
 ### Related
 
 - [RFC 002](rfc_002_what_an_artifact_can_tell_apart.md): the lattice this builds on
-- [model.md](../notes/model.md): the intent, contexts-artifact-ceremony, drift-is-the-game, the-first-conversation
+- [model.md](../notes/model.md): the intent, parties-meet-in-artifacts, drift-is-the-game, the-first-conversation
 - bd: werkin-47r (this RFC), werkin-l7u (whether the model selects practices)
 
 ## Summary
@@ -123,7 +123,7 @@ This RFC is in Discussion, so these say what it would do.
 - **Introduced.** One question in the-first-conversation: which two cases would look the same to whoever acts next, and should they be treated differently? It is section 1 in plain words. The candidate practice two-cases-it-shows-alike carries the detail.
 - **Introduced.** drift-is-the-game: readings that share a source of error count once (section 5).
 - **Limited.** drift-is-the-game: a check written from the thing it checks says nothing about the meaning, and the model now says what it is still good for, which is showing that behaviour changed (section 5).
-- **Confirmed.** contexts-artifact-ceremony: a shared artifact is a basis for common ground and is not the common ground itself (section 2).
+- **Confirmed.** parties-meet-in-artifacts: a shared artifact is a basis for common ground and is not the common ground itself (section 2).
 - **Corrected.** The entry for Clark in prior-art.md: a basis has to show each party that the other has it too (section 2).
 - **Not used.** That checking pairs of cases is not enough, and that there is no single least reading (section 1). What two readers who cannot confer can both settle (section 2). What a record has to keep, and the two strengths of producing a reading again (section 3). What a brief cannot supply (section 4). The conditions and the cost of leaving a distinction to someone else (section 6). They are here if a practice later needs them.
 
