@@ -101,6 +101,14 @@ MPC was set up from GM on 2026-11-15, so agreement between those two is one deci
 **Serves.** [drift-is-the-game](model.md#drift-is-the-game), intent side: gets something in front of the person early.
 **Cue.** A second document is about to be written before anything runs.
 
+### two-cases-it-shows-alike
+
+**Candidate.** When someone says a report, a dashboard, a summary or a brief is sufficient, try to build two cases that it would show identically and that call for different treatment. If the pair can be built, show it to the person who owns the decision before changing anything.
+**Not yet a rule because.** No project here has used it. It is the main recommendation of a formal study ([prior-art.md](prior-art.md#knowledge-among-several-parties)), which measured no team.
+**Seen in.** Not yet seen in the source projects.
+**Serves.** [enough-for-a-decision](model.md#enough-for-a-decision): the test for whether a reading is enough.
+**Cue.** "That should be enough context", or a handoff is about to be written.
+
 ### trial-with-a-review-date
 
 **Candidate.** A new process requirement is adopted on trial, with the date, the condition for reviewing it and the question the review will ask (did it catch anything the other checks did not), then kept, changed or dropped.

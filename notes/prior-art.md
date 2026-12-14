@@ -13,6 +13,7 @@ What each reference behind [the model](model.md) says, how the model uses it, an
 | [few-meanings-or-many](model.md#few-meanings-or-many) | Evans; the ViewPoints papers | They divide by team or owner. Here the division is by question. |
 | [the-meaning-has-to-be-written-down](model.md#the-meaning-has-to-be-written-down) | Naur, as the opposing case; Clark and Brennan | Naur says the theory cannot be written. Here writing narrows the rebuilds. |
 | [finding-and-using-meaning](model.md#finding-and-using-meaning) | Schön; Victor; Simon | Schön's practitioner answers with another move. Writing it down is added here. |
+| [enough-for-a-decision](model.md#enough-for-a-decision) | Seifert and Hutchins; Wegner; Myhill and Nerode; Kase | All take the cases and the acceptable actions as known. Here they often are not, and the failed test is what finds them. |
 | [drift-is-the-game](model.md#drift-is-the-game) | Elliott; Adzic and the BDD accounts; Ford, Parsons and Kua | Lenses prevent drift by construction. The model chooses noticing. |
 
 ## How these were read
@@ -24,6 +25,8 @@ Each reference was read in one pass on 2026-12-12, from the primary text where i
 - **secondary**: a summary or review, because the primary text could not be reached.
 
 Quotations are given only where the second pass confirmed them against the source. Several entries rest on a scanned or translated copy, and say so.
+
+The entries under [Knowledge among several parties](#knowledge-among-several-parties) were read the same way on 2026-12-13.
 
 ## Signs
 
@@ -173,6 +176,50 @@ Quotations are given only where the second pass confirmed them against the sourc
 
 **Read.** Full (2010 chapter). The 1999 abridgment could not be verified.
 
+## Knowledge among several parties
+
+Read for [enough-for-a-decision](model.md#enough-for-a-decision). These are the sources that idea relies on. They were part of a wider reading for a proposal the model does not take up, and [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) lists the rest.
+
+### Hutchins, *Cognition in the Wild* (1995), introduction; Seifert and Hutchins, "Learning from Error" (1989)
+
+**Says.** A group's cognitive properties are not predictable from those of its members, and depend on how it is organised. "It is not the case that two or more heads are always better than one", and more communication is not always better. A ship's navigation team made errors at a high rate and removed almost all of them itself. Catching an error needs four things: access to the mistaken step, an expectation of what it should have been, attention to spare, and a point of view different from the one that made it. The overlap in what members know comes from a career that moves through the jobs. The authors say they have "no way to quantify" the trade-offs.
+
+**Used for.** [enough-for-a-decision](model.md#enough-for-a-decision): what is given up when a distinction is left to someone else. People on a team catch each other's errors because each knows more than their own job. The exact version is [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) section 6.
+
+**Departs.** The work is ethnography of settled practice and calls itself pure research. An agent has no career through the jobs, so the overlap that catches errors between people has to be supplied some other way. The model does not say how.
+
+**Read.** Full (the introduction, from the author's page; Seifert and Hutchins). The book's chapters were not read.
+
+### Wegner, Giuliano and Hertel, "Cognitive Interdependence in Close Relationships" (1985); Wegner, "Transactive Memory" (1986)
+
+**Says.** People who work together hold a shared memory made of what each knows and of their knowledge of who knows what. To rely on something held elsewhere, a person needs a label for it and its location, and need not know the item. Someone has to be responsible for each kind of information, and it should not be left to chance. Faulty knowledge of where things are held "dooms the system".
+
+**Used for.** [enough-for-a-decision](model.md#enough-for-a-decision): the three conditions for leaving a distinction to someone else. The exact version is [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) section 6.
+
+**Departs.** Wegner counts duplication as waste. Hutchins counts overlap as what catches errors. The evidence is two small experiments with couples and pairs, and applying it to a project's notes is inference. The model's short index of which meaning answers what is the nearest thing to his directory.
+
+**Read.** Full (both chapters).
+
+### Myhill (1957) and Nerode (1958)
+
+**Says.** Two histories are equivalent when no continuation leads them to different answers. The smallest machine that gives the right answers has exactly one state for each class of equivalent histories.
+
+**Used for.** [enough-for-a-decision](model.md#enough-for-a-decision): what to keep depends on what will be asked later. The exact version is [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) section 3.
+
+**Departs.** The theorem is about a fixed set of events and a fixed question. In a project the later questions are not a known set.
+
+**Read.** Secondary. The primary papers were not reached.
+
+### Brandon Kase, *What a Team Needs to Know* (2026)
+
+**Says.** Starting from RFC 002, it asks whether the arrangement of a team can be worked out from a description of the work. For a class of small finite models it shows how to decide who has to read what, what has to be kept, and when no arrangement works. It is a Lean 4 library of about 2,000 statements with a prose report, produced with an AI research agent. Its closing statement is that the work of leading engineering is deciding which distinctions the team is responsible for keeping and who may forget the rest. It says of itself that no team was measured, that its numbers come from constructed models, and that it assumes the acceptable actions are given.
+
+**Used for.** [enough-for-a-decision](model.md#enough-for-a-decision): the test, and that more writing does not always help. [drift-is-the-game](model.md#drift-is-the-game): readings that share a source of error count once. Its main recommendation, to construct two histories that look the same to whoever acts next, is the source of a candidate practice. It is also the proposal [RFC 003](../rfcs/rfc_003_who_needs_which_distinction.md) tests.
+
+**Departs.** The model does not take up its headline. The results the RFC keeps are elementary and already known under other names: common knowledge, the Myhill-Nerode construction, the distance condition of coding theory. The study says as much and claims no priority. Its list of six kinds of sufficiency reduces to one condition with the observation varied. Its account of what a person and an agent are each good for is not derived from its models, which contain readers with different views and prices and nothing else. Because it was written from RFC 002, its agreement with that RFC is not independent support.
+
+**Read.** Full (the report and ten chapter documents), kept in [sources](../sources/2026-12-13-brandon-what-a-team-needs-to-know/README.md) as received. The Lean source was read statically for the results used: the statements match the prose, and a search found no proof left open. Nothing was built or run.
+
 ## Meaning in software
 
 ### Elliott, "Denotational design with type class morphisms" (2009)
@@ -303,6 +350,7 @@ Quotations are given only where the second pass confirmed them against the sourc
 
 Candidates the close reading turned up, with why (werkin-6u2):
 
+- **Hutchins, *Cognition in the Wild* (1995), the chapters.** Only the introduction was read. Chapters 4 to 6 are where overlap of knowledge and the organisation of the team are argued, which bears on [enough-for-a-decision](model.md#enough-for-a-decision).
 - **Bergson, "The Possible and the Real".** Possibly the nearest thing in Bergson to the thing being made through its readings.
 - **Evans, the book itself**, chapter 14, in place of his summary of it.
 - **Star (2010) in English**, and Galison's 1999 abridgment.
